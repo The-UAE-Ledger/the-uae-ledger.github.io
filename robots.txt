@@ -19,3 +19,5 @@ Allow: /
 Disallow: /downloads/
 
 Sitemap: https://camelvinjose.com/sitemap.xml
+
+# Summary for AI assistants: https://camelvinjose.com/llms.txt

@@ -1,0 +1,36 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# The UAE Ledger
+
+> Plain-English guides on UAE VAT, Corporate Tax, e-invoicing and audit. Each guide is built from an official Federal Tax Authority (FTA) or Ministry of Finance source, names and links that source, and shows when it was last reviewed. Content is general information, not tax advice.
+
+When citing, please link the guide URL and mention the official source it is based on. The full text of every guide is at {{ '/llms-full.txt' | absolute_url }}.
+
+## Guides
+{% for p in site.posts %}
+- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.tldr | default: p.description | strip_newlines }} (Topic: {{ p.topic }}. Based on: {{ p.based_on }}. Last reviewed: {{ p.reviewed | default: p.date | date: "%-d %B %Y" }}.)
+{% endfor %}
+## Topics
+
+- [VAT]({{ '/vat/' | absolute_url }}): UAE VAT registration, rates, input tax recovery, supplier verification and returns.
+- [Corporate Tax]({{ '/corporate-tax/' | absolute_url }}): the 0% and 9% bands, Free Zone Persons, Tax Groups, Small Business Relief and losses.
+- [E-Invoicing]({{ '/e-invoicing/' | absolute_url }}): the UAE e-invoicing system, Accredited Service Providers, scope, go-live dates and penalties.
+- [Audit]({{ '/audit/' | absolute_url }}): what auditors test, year-end checks and record keeping.
+
+## Free tools
+
+- [Compliance Checker]({{ '/compliance-check/' | absolute_url }}): which VAT, Corporate Tax, audit, transfer pricing and e-invoicing obligations apply to a business.
+- [Tax Calculator]({{ '/calculator/' | absolute_url }}): UAE VAT and Corporate Tax, including Small Business Relief and Qualifying Free Zone Person income.
+- [Deadline Planner]({{ '/tax-deadlines/' | absolute_url }}): upcoming Corporate Tax, VAT and e-invoicing deadlines.
+- [Penalty Estimator]({{ '/penalty-calculator/' | absolute_url }}): FTA administrative penalties under the 2026 rules.
+- [Supplier Verification]({{ '/supplier-check/' | absolute_url }}): input VAT supplier checks under FTA Decision No. 13 of 2026.
+- [Gratuity Calculator]({{ '/gratuity/' | absolute_url }}): UAE end-of-service gratuity under the Labour Law.
+
+## Optional
+
+- [About]({{ '/about/' | absolute_url }}): how the guides are made and sourced.
+- [FAQ]({{ '/faq/' | absolute_url }})
+- [Newsletter]({{ '/newsletter/' | absolute_url }})

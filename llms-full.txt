@@ -1,0 +1,35 @@
+---
+layout: null
+permalink: /llms-full.txt
+sitemap: false
+---
+# The UAE Ledger: full text of all guides
+
+> Plain-English guides on UAE VAT, Corporate Tax, e-invoicing and audit, each built from an official FTA or Ministry of Finance source. General information, not tax advice. When citing, link the guide URL below each title.
+{% for p in site.posts %}
+---
+
+## {{ p.title }}
+
+URL: {{ p.url | absolute_url }}
+Topic: {{ p.topic }}
+Published: {{ p.date | date: "%-d %B %Y" }}
+Last reviewed: {{ p.reviewed | default: p.date | date: "%-d %B %Y" }}
+Based on: {{ p.based_on }}{% if p.based_on_date %} ({{ p.based_on_date }}){% endif %}{% if p.based_on_url %}, {{ p.based_on_url }}{% endif %}
+
+In short: {{ p.tldr | default: p.description | strip_newlines }}
+
+{{ p.content | replace: '</p>', '
+
+' | replace: '</li>', '
+' | replace: '<li>', '- ' | replace: '</h2>', '
+
+' | replace: '</h3>', '
+
+' | strip_html | strip }}
+{% if p.faq %}
+Common questions:
+{% for f in p.faq %}
+Q: {{ f.q }}
+A: {{ f.a }}
+{% endfor %}{% endif %}{% endfor %}
