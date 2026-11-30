@@ -25,7 +25,7 @@ Small Business Relief (SBR) was due to end with tax periods finishing on 31 Dece
 
 For a small business that qualifies, SBR means it's treated as having **no taxable income** for the period. The catch is in the word "qualifies".
 
-### Who can elect it
+### Who can claim Small Business Relief in the UAE?
 
 A business can elect SBR for a tax period if all of these are true:
 
@@ -37,7 +37,7 @@ A business can elect SBR for a tax period if all of these are true:
 
 Revenue here is total revenue under the accounting standards you use, from all sources. It's a **revenue** test, not a profit test.
 
-### The test that looks back
+### How does the AED 3 million revenue test work?
 
 ![The AED 3 million Small Business Relief test applies to every previous tax period: one period over the line ends the relief](/assets/images/sbr/sbr-test.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -45,7 +45,7 @@ The FTA's own example: a business had revenue of AED 4.3 million for the year to
 
 So the extension to 2029 doesn't help a business that crossed AED 3 million in 2024 or 2025. It helps those that have **stayed under** the line every year since their first tax period, and it makes that history worth protecting. A one-off contract that takes revenue to AED 3.1 million costs more than the tax on that year: it closes SBR for every year after.
 
-### What you give up by electing
+### What do you give up by electing Small Business Relief?
 
 SBR isn't free. In a period where you elect it:
 
@@ -55,11 +55,11 @@ SBR isn't free. In a period where you elect it:
 
 For most small businesses with a profit, electing is still the right call. For a business making a loss that expects to grow past AED 3 million, it can be better **not** to elect and keep the loss for later. Run both numbers before you file.
 
-### Splitting the business doesn't work
+### Can you split a business to stay under AED 3 million?
 
 If the FTA finds that a business was **artificially separated** into smaller entities to keep each one under AED 3 million, SBR is denied. Several related companies each just under the line, doing the same work for the same customers, is exactly what this rule targets.
 
-### How to claim it
+### How do you claim Small Business Relief?
 
 SBR is **not automatic**. You must:
 
@@ -69,7 +69,7 @@ SBR is **not automatic**. You must:
 
 Keep the evidence of revenue for every period, including the earlier ones the test looks back at. A business that elects SBR but can't show its earlier revenue is exposed if the FTA asks.
 
-### What it's worth
+### How much does Small Business Relief save?
 
 Without SBR, Corporate Tax is 0% on the first AED 375,000 of taxable income and 9% above that. A business with taxable income of AED 600,000 would pay **AED 20,250** (9% of AED 225,000). With SBR, it pays nothing. Over the three extra years to 2029, that's up to about **AED 60,750** for a business at that level.
 

@@ -23,7 +23,7 @@ The question we hear most about e-invoicing is "does this even apply to us?" Usu
 
 Short answer: if you do business in the UAE, assume you're in scope until you find a specific exclusion.
 
-### Who is in scope
+### Who must comply with UAE e-invoicing?
 
 ![What is in and out of scope for UAE e-invoicing](/assets/images/e-invoicing/ei-scope-who.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -36,7 +36,7 @@ A few cases the guidelines settle:
 - **Non-residents** that must issue UAE tax invoices under the VAT law must issue them as e-invoices.
 - **Businesses with no VAT registration** need a **Tax Identification Number (TIN)**, the 10-digit number at the start of a TRN. If you're not registered for any tax, you generate one through EmaraTax.
 
-### What is excluded
+### Which transactions are excluded from UAE e-invoicing?
 
 - **Supplies to consumers (B2C)**, and sales by individuals who aren't in business. You keep issuing normal VAT invoices or receipts to consumers.
 - **Sovereign government activities** that don't compete with the private sector.
@@ -48,7 +48,7 @@ A few cases the guidelines settle:
 
 One trap: the FTA's existing administrative exceptions for tax invoices (for example, approvals to issue simplified invoices) **don't carry over** to e-invoices.
 
-### Which phase you're in
+### When does UAE e-invoicing start for my business?
 
 ![UAE e-invoicing phases: ASP appointment and go-live dates](/assets/images/e-invoicing/ei-scope-phases.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -64,7 +64,7 @@ One trap: the FTA's existing administrative exceptions for tax invoices (for exa
 
 **Going early.** Anyone can start voluntarily before their date. Voluntary e-invoices must meet the full technical rules, but [penalties]({% post_url 2026-11-16-uae-e-invoicing-penalties-cabinet-decision-173-2026 %}) only apply from your mandatory date.
 
-### If you're a Phase 1 business
+### What should a Phase 1 business do now?
 
 The deadline to appoint an ASP was **30 October 2026**, and go-live is about six weeks away. If you haven't appointed one, that's the first job this week. Not having an ASP falls within the "failure to implement" penalty, which starts at AED 5,000.
 

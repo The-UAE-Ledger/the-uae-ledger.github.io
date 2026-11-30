@@ -23,7 +23,7 @@ If you run two or more UAE companies under common ownership, you've probably bee
 
 This is Part 1 of a 6-part series based on the FTA's updated **Corporate Tax Guide on Tax Groups (CTGTGR1, November 2026)**. The series uses the FTA's own worked examples throughout.
 
-### What a Tax Group is
+### What is a UAE Corporate Tax Group?
 
 A Tax Group is two or more UAE resident companies that the FTA treats as a **single Taxable Person** under Article 40 of the Corporate Tax Law. The Parent Company files one Tax Return for all of them, based on one set of **Aggregated Financial Statements**.
 
@@ -35,7 +35,7 @@ Three things to know up front:
 
 There's no cap on the number of members. Each company can be in only one Tax Group at a time, though, and a Parent Company can't split its subsidiaries into several groups.
 
-### What you gain, and what you give up
+### What are the benefits and drawbacks of a Tax Group?
 
 ![Comparison table: separate filing vs a Tax Group](/assets/images/tax-groups/tg1-separate-vs-group.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -51,7 +51,7 @@ There's no cap on the number of members. Each company can be in only one Tax Gro
 
 The decision usually comes down to whether the pooled losses and eliminated intra-group charges are worth more than the extra 0% bands you give up, plus the cost of the audit.
 
-### What the Parent Company takes on
+### What does the Parent Company of a Tax Group have to do?
 
 ![Six duties of the Parent Company of a Tax Group](/assets/images/tax-groups/tg1-parent-duties.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -62,7 +62,7 @@ Registration works like this:
 - Once the FTA approves, the group gets a **separate TRN**.
 - Members are **not deregistered**. They keep their own TRNs, which they'll need again if they ever leave.
 
-### The trade-off nobody mentions: joint liability
+### Are Tax Group members jointly liable for the group's tax?
 
 ![Joint and several liability, penalties and limitation](/assets/images/tax-groups/tg1-liability.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -74,7 +74,7 @@ This is the part that should change how you think about grouping:
 
 **Why this matters in a deal:** if you're buying a company that has ever been in a Tax Group, the group's unpaid tax for those years is a liability of the company you're buying. Put it on the due diligence checklist.
 
-### Should you form one?
+### Should you form a UAE Tax Group?
 
 It's usually worth a serious look when:
 - one company makes losses (a start-up arm, a new branch) and another makes steady profits,

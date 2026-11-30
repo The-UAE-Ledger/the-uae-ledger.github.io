@@ -23,7 +23,7 @@ That is no longer the whole story. Since **1 October 2026**, holding a valid tax
 
 This is Part 1 of a 5-part series on **FTA Decision No. 13 of 2026** and the FTA's **Public Clarification VATP048**. By the end of the series you will know every check the FTA expects, all eight worked examples it published, and what to do about it this quarter.
 
-### What changed
+### What did FTA Decision No. 13 of 2026 change for input VAT?
 
 ![Timeline: Decision No. 13 issued 22 July 2026, in force 1 October 2026](/assets/images/fta-decision-13/p1-timeline.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -36,7 +36,7 @@ Two pieces fit together:
 
 **The one-line version:** your input VAT claim is now only as clean as your supplier.
 
-### The test that decides your claim
+### What test decides whether you can recover input VAT?
 
 ![Flowchart of the 'should have been aware' test](/assets/images/fta-decision-13/p1-test.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -49,7 +49,7 @@ If the FTA establishes tax evasion somewhere in your supply chain, **did you fol
 
 The checks *are* your evidence. Without them, you are defending your claim from memory, and memory doesn't hold up well in a tax audit.
 
-### Who has to prove what
+### Who has to prove what in an input VAT claim?
 
 ![The FTA proves evasion; you prove verification](/assets/images/fta-decision-13/p1-burden.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -62,7 +62,7 @@ And one more nuance: **the checks are not mandatory for every purchase.** VATP04
 
 That sounds like relief. It isn't. You can't know in advance which of your suppliers will turn out to be part of an evasion chain. The only workable approach is to build the checks into normal purchasing, so the evidence already exists when you need it.
 
-### What the checks look like
+### What supplier checks does the FTA expect?
 
 Decision No. 13 has three pillars:
 

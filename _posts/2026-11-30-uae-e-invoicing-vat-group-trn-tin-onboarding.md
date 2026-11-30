@@ -25,7 +25,7 @@ faq:
 
 Onboarding a single company for e-invoicing is simple: one TRN, one TIN, one Peppol ID. A **VAT Group** is where onboarding goes wrong. The group files one VAT return under one TRN, so teams assume the whole group needs one e-invoicing identity. It doesn't.
 
-### The rule in one line
+### Which TRN and TIN does a VAT Group member use for e-invoicing?
 
 **The group TRN goes on the invoice. Each member's own TIN identifies it on the network.**
 
@@ -33,7 +33,7 @@ The Ministry of Finance's FAQ says each VAT Group member should have an endpoint
 
 The UAE Electronic Invoicing Guidelines add the second half: even if you are part of a Tax Group, **your TIN is the first 10 digits of your own TRN**, not the first 10 digits of the representative member's TRN.
 
-### What to enter for each member
+### What do you enter for each VAT Group member?
 
 ![For UAE e-invoicing, a VAT Group member uses the group TRN on the invoice and its own TIN and Peppol ID](/assets/images/e-invoicing/vg-fields.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -60,13 +60,13 @@ When you onboard **Member A**:
 
 Repeat this for Member B, Member C and every other member, each with **its own** TIN and Peppol ID. Use the representative member's TIN **only** when the company being onboarded *is* the representative member.
 
-### Why it matters
+### Why does each member need its own TIN?
 
 The TRN tells the FTA who accounts for the VAT. The TIN tells the network **which company** sent or received the invoice. If every member used the representative's TIN, every invoice would appear to come from one company and route to one inbox. Customers sending invoices to Member B would reach the representative instead, and nothing would match.
 
 It also affects your **customers' and suppliers' master data**. When you buy from a company that is in a VAT Group, its invoices carry the group TRN, but its Peppol ID uses its own TIN. Ask each such supplier and customer for the **member-level TIN**, not just the TRN on their invoice.
 
-### Onboarding each member
+### How do you onboard each VAT Group member?
 
 Each member is onboarded **separately**, through EmaraTax, with an ASP. Members don't have to use the same ASP, though many groups use one provider for simplicity and better terms.
 
@@ -79,7 +79,7 @@ Each member is onboarded **separately**, through EmaraTax, with an ASP. Members 
 
 **If the member's TIN isn't visible:** TallyHelp notes the FTA may suspend a member's individual registration under a Group VAT registration. In that case, log in to the group account on EmaraTax, select the member from **Taxable Persons Details**, and view its TIN there.
 
-### In TallyPrime
+### How do you register a VAT Group member in TallyPrime?
 
 Tally's own help pages describe the group process. In short:
 
@@ -93,7 +93,7 @@ Tally's own help pages describe the group process. In short:
 
 Tally confirms registration has to be completed **separately for each TIN**. Once it succeeds, the Peppol ID is generated for that member.
 
-### What doesn't change
+### What stays the same for VAT Groups?
 
 - **Intra-group invoices** get a 24-month grace period from 1 January 2027 under the e-invoicing rules for VAT Groups. See [the five changes in Ministerial Decision 197]({% post_url 2026-11-16-uae-e-invoicing-ministerial-decision-197-2026 %}).
 - **Go-live dates** follow each member's own revenue test and deadline. See [who must comply and when]({% post_url 2026-11-16-uae-e-invoicing-who-must-comply %}).

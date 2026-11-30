@@ -21,7 +21,7 @@ Parts [2]({% post_url 2026-11-14-supplier-verification-identity-premises-red-fla
 
 A check you did but can't show is, for the FTA's purposes, a check you didn't do.
 
-### Why bother: FTA Example 8
+### Why does documentation decide input VAT claims? (FTA Example 8)
 
 ![Example 8: followed every check, evasion found later, not aware, input tax stands](/assets/images/fta-decision-13/p5-ex8.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -40,7 +40,7 @@ Same evasion in the chain as the businesses that lost. The difference is the fil
 
 Look at the four that lost: no ID, an ignored red flag, no reason for foreign accounts, an unquestioned price. **None of them needed expensive tools.** Every one could have been avoided with a few minutes of checking and a note on file.
 
-### What goes in the file
+### What evidence should a supplier file contain under Decision No. 13?
 
 ![Evidence file per supplier and supply, and the written verification policy](/assets/images/fta-decision-13/p5-evidence.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 

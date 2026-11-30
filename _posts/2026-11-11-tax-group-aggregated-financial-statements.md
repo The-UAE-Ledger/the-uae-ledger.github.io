@@ -23,7 +23,7 @@ A Tax Group has one Taxable Income, and it starts from one number: the profit in
 
 This is Part 4. Parts [2]({% post_url 2026-11-11-tax-group-95-percent-conditions %}) and [3]({% post_url 2026-11-11-tax-group-joining-leaving-timing-rules %}) covered who's in the group; this part covers how their results are combined.
 
-### How they're built
+### How are a Tax Group's aggregated financial statements prepared?
 
 ![Six steps to prepare Aggregated Financial Statements](/assets/images/tax-groups/tg4-flow.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -50,7 +50,7 @@ Keeping both the investment and the equity grosses up the balance sheet. That's 
 
 **Example 18** follows on. If J impairs the AED 10m loan to K, that impairment is **eliminated too**. A loan write-off between members doesn't reduce the group's tax.
 
-### Aggregated is not consolidated
+### Are aggregated financial statements the same as consolidated ones?
 
 ![Aggregated vs consolidated: the differences](/assets/images/tax-groups/tg4-vs-consolidation.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -60,13 +60,13 @@ In short: only Tax Group members go in, goodwill and fair value uplifts from buy
 
 If you have subsidiaries that aren't in the Tax Group, like a QFZP or a foreign company, transactions with them are **not** eliminated and their accounts are **not** added in.
 
-### The exception for losses claimed before joining
+### What happens to losses a member claimed before joining?
 
 Normally every intra-group transaction is eliminated. But if a member **deducted a loss before joining the group**, for example by impairing a loan to another member, then a later reversal of that loss **isn't** eliminated. It's taxed in the group, up to the amount originally deducted.
 
 This works one way only. Further impairments after joining are still eliminated and give no deduction. Only the reversal of the earlier deduction is taxed.
 
-### Other points that change the number
+### What else changes a Tax Group's taxable income?
 
 - **Subsidiaries with minority shareholders.** All of the subsidiary's income goes into the group's Taxable Income, not just the Parent's share.
 - **Deductible expenses are judged across the group.** A cost one member incurs for another member's business can be deductible. A cost incurred for a non-member's business, like a foreign parent's, isn't.

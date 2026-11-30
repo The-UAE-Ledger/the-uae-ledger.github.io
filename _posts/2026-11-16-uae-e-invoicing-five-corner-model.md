@@ -21,7 +21,7 @@ faq:
 
 From go-live, emailing a PDF doesn't count as issuing an invoice. The invoice has to travel as structured data through two service providers, with the tax data reported to the FTA on the way. Here's how that works, based on the Ministry of Finance's **Electronic Invoicing Guidelines v2.0**.
 
-### The five corners
+### What is the UAE e-invoicing five-corner model?
 
 ![The five-corner e-invoicing model](/assets/images/e-invoicing/ei-five-corner.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -38,11 +38,11 @@ Two things to take from this:
 - **You stay responsible.** The ASP does the sending, but the guidelines are clear that the obligation remains with the supplier. You calculate every value on the invoice. A wrong VAT figure is your error, not your ASP's.
 - **There's no PDF and no QR code.** The legal e-invoice is the XML. You can still send a PDF copy for convenience, but it doesn't replace the e-invoice.
 
-### Your Peppol address
+### What is a Peppol ID in the UAE?
 
 Every business on the system gets a **Participant Identifier**: **0235** followed by its 10-digit **TIN**, the first 10 digits of its TRN. That's the address invoices are sent to. Each member of a VAT group has its own TIN and identifier, based on its own TRN, not the group representative's.
 
-### What an e-invoice has to contain
+### What does a UAE e-invoice have to contain?
 
 The Ministry's mandatory fields list sets out **51 mandatory fields** under PINT-AE, plus conditional ones. The data falls into a few groups:
 
@@ -62,7 +62,7 @@ Some points from the clarifications in the guidelines (v2.1):
 
 The practical point: **most ERPs don't capture all of this today**, especially buyer legal registration details. That data gap is usually the biggest piece of work in a project, not the connection to the ASP.
 
-### When your customer isn't ready
+### What if your customer isn't ready for e-invoicing?
 
 ![What to do when your customer isn't on the e-invoicing system](/assets/images/e-invoicing/ei-buyer-not-ready.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -72,7 +72,7 @@ Phases go live at different times, so you'll often be live before some customers
 - **An overseas customer with no Peppol ID:** you still issue an e-invoice, using the placeholder endpoint **0235:9900000099**.
 - **A consumer:** no e-invoice. B2C is outside the system for now.
 
-### Timing
+### How quickly must an e-invoice be issued and transmitted?
 
 The decisions require e-invoices and credit notes to be issued and transmitted **within 14 business days** of the transaction. VAT timing rules still apply alongside that. [Ministerial Decision No. 197 of 2026]({% post_url 2026-11-16-uae-e-invoicing-ministerial-decision-197-2026 %}) has the detail.
 

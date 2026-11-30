@@ -21,7 +21,7 @@ faq:
 
 The answer comes down to three numbers. Get them wrong and you either over-check every AED 300 stationery order, or under-check the supplier who actually matters.
 
-### The three tiers
+### How deep should you verify a supplier at AED 10K, 100K and 375K?
 
 ![Spend ladder: under AED 10,000, standard, over AED 375,000](/assets/images/fta-decision-13/p3-ladder.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -38,7 +38,7 @@ Everything above, **plus**:
 
 The key word in all three: **supplier**. The tests look at cumulative spend per supplier, not the size of an individual invoice.
 
-### Why splitting invoices doesn't help
+### Does splitting invoices avoid the verification thresholds?
 
 ![Illustrative chart: AED 9,500 monthly invoices cross AED 100,000 by month 11](/assets/images/fta-decision-13/p3-split-trap.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -53,7 +53,7 @@ The same forward-looking logic applies at AED 375,000. An expected contract valu
 
 **Practical takeaway:** your AP system needs a running 12-month spend total per supplier, plus a flag for known contract values. Invoice-level controls won't catch this.
 
-### When to verify: four triggers
+### When do you need to verify or re-verify a supplier?
 
 ![Four verification triggers: first dealing, every supply, every 12 months, continuously](/assets/images/fta-decision-13/p3-frequency.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -64,7 +64,7 @@ The same forward-looking logic applies at AED 375,000. An expected contract valu
 
 The trap is trigger 3. Long-standing suppliers feel safe, so nobody re-checks them. The FTA's own Example 7 (Part 4) shows a clinic reviewing its *usual* wholesaler's licence every year. **Familiarity is not verification.**
 
-### Set it up in your books
+### How do you set up supplier verification in your accounting system?
 
 If you run Tally or any ERP, three fields on the vendor master do most of the work:
 

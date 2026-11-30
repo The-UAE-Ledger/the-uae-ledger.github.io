@@ -21,7 +21,7 @@ faq:
 
 [Part 1]({% post_url 2026-11-11-uae-corporate-tax-group-explained %}) covered what a Tax Group gets you. This part covers who qualifies. Most groups that fail don't fail on the obvious conditions. They fail on how "95%" is measured.
 
-### The nine conditions
+### What are the conditions to form a UAE Tax Group?
 
 ![Nine conditions to form a Tax Group](/assets/images/tax-groups/tg2-nine-conditions.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -39,7 +39,7 @@ Under Article 40(1) of the Corporate Tax Law, the Parent Company and every Subsi
 
 And the rule that catches people out: **every condition must be met continuously for the whole Tax Period.** Miss one for a single day and that company is out of the group from the start of the year (Part 3).
 
-### Trap 1: indirect ownership only counts through Subsidiaries
+### Does indirect ownership count towards the 95% test?
 
 ![FTA Examples 6 and 7: indirect ownership chains](/assets/images/tax-groups/tg2-indirect.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -50,7 +50,7 @@ Indirect holdings count, but **only through companies that are themselves in the
 
 It also means one non-qualifying company in the middle breaks the chain for everything below it. **In Example 4**, the middle company P is a Qualifying Free Zone Person. So N can group with neither P nor P's 100% subsidiary Q.
 
-### Trap 2: a foreign parent can't be in the group
+### Can a foreign parent company be in a UAE Tax Group?
 
 ![FTA Example 1: foreign parent with two UAE sub-groups](/assets/images/tax-groups/tg2-foreign-parent.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -60,7 +60,7 @@ In Example 1, foreign Company F owns two separate UAE holding companies, E and D
 
 **What to do about it:** if you want one UAE group, you need one UAE holding company above all the UAE entities.
 
-### Trap 3: how "95%" is measured
+### How is the 95% ownership test measured?
 
 ![FTA Examples 2, 3 and 9: ownership traps](/assets/images/tax-groups/tg2-share-traps.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -70,7 +70,7 @@ In Example 1, foreign Company F owns two separate UAE holding companies, E and D
 
 Also: convertible loans, warrants and options don't count as share capital. On voting rights, non-voting shares are excluded, but a minority holder's right to appoint a director doesn't break the test by itself as long as the Parent keeps at least 95% of shareholder votes.
 
-### Fixing a Financial Year mismatch
+### What if group companies have different financial years?
 
 If everything else lines up but the year-ends don't, a company can apply to the FTA to change its Tax Period. The adjusted period can't be shorter than **6 months** or longer than **18 months**. In Example 10, P (December year-end) buys Q (August year-end) in May 2024. They can align either way: P moves to August and they group from 1 September 2025, or Q moves to December and they group from 1 January 2025.
 

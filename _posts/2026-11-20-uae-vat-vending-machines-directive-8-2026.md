@@ -25,13 +25,13 @@ On 19 November 2026 the FTA issued **Directive on Tax Transactions No. 8 of 2026
 ![FTA Directive No. 8 of 2026: no tax invoice, minimum records, and timing when a third party operates the vending machine]({{ '/assets/images/vat/vm-rules.webp' | relative_url }})
 {: width="1600" height="900" loading="lazy" decoding="async"}
 
-### 1. No tax invoice for vending machine sales
+### 1. Do vending machine sales need a tax invoice in the UAE?
 
 A Taxable Person supplying goods or services through a vending machine **doesn't have to issue a tax invoice** for those supplies. The condition: it must **keep sufficient records to substantiate the details of the supplies**.
 
 So the obligation moves from the invoice to the records. The VAT is still due. What goes away is the paperwork per sale.
 
-### 2. The minimum records
+### 2. What records must a vending machine operator keep?
 
 The directive sets the minimum. Your records must show:
 
@@ -41,13 +41,13 @@ The directive sets the minimum. Your records must show:
 
 If your machines report sales electronically, that report is likely to be the core of these records. If they don't, you need another reliable way to capture what was sold and when the money was collected.
 
-### 3. What counts as a vending machine
+### 3. What counts as a vending machine for UAE VAT?
 
 The directive defines a vending machine as **an automated self-service device** used to supply goods or services **automatically and immediately**, as a result of **direct physical interaction by the customer**, **without any human intervention by the supplier**.
 
 Running, maintaining, monitoring or restocking the machine **doesn't** count as human intervention. So a machine that staff refill each morning still qualifies. A sale where a staff member takes the order or hands over the goods doesn't.
 
-### 4. When someone else runs the machine
+### 4. When is VAT due if an operator runs the machine?
 
 Many businesses place machines with an operator who collects the money and reports back. For that case, the directive fixes the date the consideration is treated as collected through the machine, for Article 26(2). It's the **earlier** of:
 

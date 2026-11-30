@@ -24,7 +24,7 @@ faq:
 
 On 2 October 2026 the FTA published **Public Clarification TAXP010, Free Zones and Designated Zones for Tax Purposes**. Its point is simple: Corporate Tax, VAT and Excise Tax each define these zones differently, and **you must check your location against each law separately.**
 
-### Four tests, not one
+### What is the difference between a Free Zone and a Designated Zone in the UAE?
 
 TAXP010 names four categories:
 
@@ -38,13 +38,13 @@ One business can be in a Corporate Tax Free Zone without being in a VAT Designat
 ![FTA TAXP010: the four Free Zone and Designated Zone tests for Corporate Tax, Excise Tax and VAT]({{ '/assets/images/free-zones/dz-four.webp' | relative_url }})
 {: width="1600" height="900" loading="lazy" decoding="async"}
 
-### 1. Corporate Tax Free Zone
+### 1. What is a Corporate Tax Free Zone?
 
 A **Free Zone** for Corporate Tax is a defined geographic area in the UAE named in a **Cabinet Decision**, issued on the Minister's suggestion.
 
 This is the starting point for the 0% regime. A **Qualifying Free Zone Person** must be incorporated, established or registered in a Free Zone, and operate from it, to get 0% on its Qualifying Income.
 
-### 2. Corporate Tax Designated Zone
+### 2. What is a Corporate Tax Designated Zone?
 
 This is the one the clarification is really about. A **Designated Zone** for Corporate Tax is a zone that is a Designated Zone under the VAT Law **and** included as a Free Zone under the Corporate Tax Law.
 
@@ -52,7 +52,7 @@ This is the one the clarification is really about. A **Designated Zone** for Cor
 
 TAXP010 tells taxpayers to confirm with their **free zone authority** whether they are in a Free Zone or a Designated Zone for Corporate Tax.
 
-### 3. Excise Tax Designated Zone
+### 3. What is an Excise Tax Designated Zone?
 
 For Excise Tax, a Designated Zone is either:
 
@@ -61,7 +61,7 @@ For Excise Tax, a Designated Zone is either:
 
 To confirm, ask your **free zone authority**, or the **Warehouse Keeper** whether the FTA has approved the area.
 
-### 4. VAT Designated Zone
+### 4. What is a VAT Designated Zone?
 
 A **VAT Designated Zone** is a fenced area listed in **Cabinet Decision No. 59 of 2017** (as amended). Being on that list is not the whole test: under **Article 51(1) of the VAT Executive Regulation**, it is only treated as outside the UAE for VAT if:
 
@@ -71,7 +71,7 @@ A **VAT Designated Zone** is a fenced area listed in **Cabinet Decision No. 59 o
 
 So TAXP010 asks for **two checks**: find your zone on the FTA's published list, then confirm with the free zone authority that **the specific area where you're based** meets Article 51(1).
 
-### Why distributors should care most
+### Why does the zone matter most for distributors?
 
 Under **Ministerial Decision No. 229 of 2025**, one of the Qualifying Activities for a Qualifying Free Zone Person is **distribution of goods or materials in or from a Designated Zone**. Being in a free zone isn't enough for this activity. The distribution itself has to run in or from a **Corporate Tax Designated Zone**, and it has to meet every condition:
 

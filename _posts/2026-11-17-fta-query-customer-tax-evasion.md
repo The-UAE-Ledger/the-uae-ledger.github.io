@@ -42,7 +42,7 @@ Without those records, the same email could have become a much longer review of 
 
 > You don't control who your customers are or what they do. You control whether your side of every transaction is documented.
 
-### What to have ready for every sale
+### What records should you keep for every sale?
 
 ![What to have ready for every sale](/assets/images/audit/ac-sales-file.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -63,7 +63,7 @@ Without those records, the same email could have become a much longer review of 
 
 Keep these for the full record-keeping period, generally five years.
 
-### If you receive a request like this
+### What should you do if the FTA asks about your customer?
 
 ![Five steps when the FTA asks for the detail behind your returns](/assets/images/audit/ac1-respond.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -75,7 +75,7 @@ Keep these for the full record-keeping period, generally five years.
 
 If the request is unclear or covers a large volume, get help early rather than close to the deadline.
 
-### The purchase side is now stricter too
+### What has changed on the purchase side?
 
 This case was about sales. On purchases, the bar has risen: since 1 October 2026, FTA Decision No. 13 lets the FTA reject your input VAT if a supplier in your chain evaded tax and you should have been aware of it. The [five-part Decision No. 13 series]({% post_url 2026-11-14-tax-invoice-no-longer-enough-fta-decision-13 %}) covers the checks, and the [Supplier Verification tool]({{ '/supplier-check/' | relative_url }}) builds the record for each supplier.
 

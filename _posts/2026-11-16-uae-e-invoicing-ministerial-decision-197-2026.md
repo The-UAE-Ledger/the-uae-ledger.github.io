@@ -23,7 +23,7 @@ Six weeks before mandatory e-invoicing starts, the Ministry of Finance has chang
 
 Most of it makes life easier. One part, the new Tax Group exclusion, is narrower than the headlines suggest.
 
-### The five changes at a glance
+### What did Ministerial Decision No. 197 of 2026 change?
 
 ![Five changes made by Ministerial Decision No. 197 of 2026](/assets/images/e-invoicing/md197-changes.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -35,7 +35,7 @@ Most of it makes life easier. One part, the new Tax Group exclusion, is narrower
 
 The decision also adds two definitions, **Tax Group** and **Taxable Person**, both tied to the VAT Law. The first is the one that matters.
 
-### The exclusion follows the VAT group, not the Corporate Tax group
+### Does the intra-group exclusion follow the VAT Group or the Corporate Tax Group?
 
 ![Which intra-group transactions the exclusion covers](/assets/images/e-invoicing/md197-tax-group.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -49,7 +49,7 @@ A **Corporate Tax Group** is a separate registration with separate conditions (s
 
 If your ERP project team has been told "intra-group is out", check which group they mean.
 
-### It's a deferral, not an exemption
+### Is the intra-group e-invoicing relief an exemption or a deferral?
 
 ![Key dates: 1 Oct 2026, 1 Jan 2027, 1 Jan 2029](/assets/images/e-invoicing/md197-timeline.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -62,7 +62,7 @@ Two practical points:
 - **Build the logic now.** Your ERP needs to flag intra-VAT-group invoices and route them differently. If that flag can be switched off in 2029, the change is configuration, not a new project.
 - **You can opt in.** Clause 3 of the new Article 4 lets you issue and exchange e-invoices voluntarily for Excluded Transactions. If you do, the rules apply to you in full, **except the penalty provisions**. That makes it a low-risk way to test intra-group invoicing before it becomes mandatory.
 
-### The other changes, in practice
+### How do the other Decision 197 changes work in practice?
 
 **The 14-business-day deadline.** Count it in business days and build it into your billing cut-off. Clause 4 of Article 6 still applies, so where the VAT Law has its own timing rules, check those too. Don't treat 14 business days as a blanket extension.
 
@@ -70,7 +70,7 @@ Two practical points:
 
 **System failures.** There's no longer a notice to file within two business days. But the deadline to issue and transmit hasn't moved. An outage doesn't stop the 14-day clock. Keep your own outage log and a plan for catching up.
 
-### Unchanged, but worth repeating
+### What did Decision 197 not change?
 
 The other exclusions in Article 4 stay as they were:
 - sovereign government activities that don't compete with the private sector,

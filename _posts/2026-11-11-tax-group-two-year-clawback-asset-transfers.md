@@ -23,7 +23,7 @@ Inside a Tax Group, moving an asset from one company to another has no tax effec
 
 This is Part 5.
 
-### The rule
+### What is the two-year clawback on asset transfers in a Tax Group?
 
 If either the **transferor or the transferee leaves the group within 2 years** of an intra-group transfer, the gain or loss that was eliminated is **brought back into tax**. It's measured at **market value at the date of the transfer** and taxed in the group on the date the company leaves.
 
@@ -46,14 +46,14 @@ T, U and W are in a Tax Group. The asset has a book value of AED 1m throughout.
 
 The later market value applies, not the original AED 1.2m, because the 2025 transfer is the one being clawed back. Note too that leaving from 1 January 2027 put U inside the 2-year window, even though the sale happened in February.
 
-### Mergers inside the group
+### Does the clawback apply to mergers inside the group?
 
 When a member merges into another member and ceases to exist, it leaves the group on that date. **FTA Example 13** shows two things:
 
 - **The merger itself:** if it meets the conditions for Business Restructuring Relief, the merger gain isn't taxed.
 - **Earlier transfers:** X had transferred an asset to Y a year earlier. X then leaving within 2 years would have clawed back Qualifying Group Relief, so that earlier gain **is** taxed, at its market value at the transfer date.
 
-### Leaving? You take the group's values with you
+### What happens to transferred assets when a company leaves the group?
 
 ![FTA Example 14: tax value of 100 vs 120 depending on timing](/assets/images/tax-groups/tg5-ex14.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -62,7 +62,7 @@ In **FTA Example 14**, A sells B a non-depreciable asset for AED 120 when its bo
 - **B leaves after 2 years:** B has to use **AED 100** as the asset's tax value, even though its own books say 120. If B later sells it, the taxable gain is measured from 100.
 - **B leaves within 2 years:** the AED 20 gain is clawed back into the group's income, and B's tax cost steps up to **AED 120**.
 
-### Decisions that follow a company out of the group
+### Which group decisions follow a company out of the Tax Group?
 
 ![Six decisions that stay with a former member](/assets/images/tax-groups/tg5-sticky.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 

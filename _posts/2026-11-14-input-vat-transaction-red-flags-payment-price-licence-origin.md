@@ -30,7 +30,7 @@ There are six supply checks:
 
 The FTA illustrates four of these with worked examples. Two businesses lost; two got it right.
 
-### Red flag 1: the payment doesn't make sense (Example 4)
+### When does a payment arrangement put input VAT at risk? (Example 4)
 
 ![Example 4: one AED 60,000 order split into three invoices from three companies to three foreign bank accounts](/assets/images/fta-decision-13/p4-ex4.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -48,7 +48,7 @@ The payment rules in plain terms:
 
 **Accounts payable is your last line of defence.** A change of payee, a foreign account or a split invoice should trigger a documented query *before* payment, not after.
 
-### Red flag 2: the price is too good (Example 5)
+### Can a price that is too low cost you input VAT? (Example 5)
 
 ![Example 5: bed sheets offered at AED 200 against a market range of AED 400 to 800](/assets/images/fta-decision-13/p4-ex5.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -58,7 +58,7 @@ A hotel needs **200 branded bed sheet sets**. The wholesale market price is **AE
 
 Half the bottom of the market range is not a bargain. It's a flag. A big discount can be legitimate (clearance stock, a closing business), but you need that reason **in writing, before you buy**.
 
-### Checks that worked: licence scope and goods origin (Examples 6 and 7)
+### Which checks protect input VAT? Licence scope and goods origin (Examples 6 and 7)
 
 ![Example 6: shisha seller licensed only for consulting, IT and marketing. Example 7: clinic verifies device origin](/assets/images/fta-decision-13/p4-ex6-ex7.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 

@@ -29,14 +29,14 @@ faq:
 
 The 0% rate belongs to a **Qualifying Free Zone Person (QFZP)**, not to the licence or the zone. A company has to earn it by meeting every condition, in every tax period. And the 0% only applies to **Qualifying Income**. Anything else it earns is taxed at 9%.
 
-### First: it's the company that qualifies, not the zone
+### Is my free zone a qualifying free zone?
 
 People search for "is my free zone a qualifying free zone". There's no such category. Two separate things have to be true:
 
 1. **The zone** must be a Free Zone for Corporate Tax purposes. Your free zone authority can confirm it. ([The four zone tests]({% post_url 2026-11-19-free-zone-vs-designated-zone-uae-tax %}))
 2. **The company** must meet the QFZP conditions below.
 
-### The six conditions
+### What are the conditions to be a Qualifying Free Zone Person?
 
 ![The six conditions to be a Qualifying Free Zone Person under Article 18 of the Corporate Tax Law]({{ '/assets/images/free-zones/qfzp-conditions.webp' | relative_url }})
 {: width="1600" height="900" loading="lazy" decoding="async"}
@@ -48,7 +48,7 @@ People search for "is my free zone a qualifying free zone". There's no such cate
 5. **It follows transfer pricing rules.** Related-party transactions at arm's length, with a Master File and Local File where the thresholds require them.
 6. **It prepares audited financial statements.** Ministerial Decision No. 229 of 2025 requires them for every QFZP, in line with **Ministerial Decision No. 84 of 2025**, regardless of revenue.
 
-### Which activities qualify, and which never do
+### Which activities qualify for 0%, and which are excluded?
 
 **Ministerial Decision No. 229 of 2025** replaced the 2023 list in September 2025, with effect from 1 June 2023.
 
@@ -78,7 +78,7 @@ People search for "is my free zone a qualifying free zone". There's no such cate
 - owning or operating immovable property, except commercial property in a free zone transacted with Free Zone Persons
 - activities ancillary to these
 
-### The traps that cost the 0%
+### What mistakes cost a free zone company its 0% rate?
 
 **Selling to individuals.** A free zone trader whose customers include walk-in or online retail buyers is dealing with individuals. That revenue is non-qualifying, and it counts against the de minimis limit.
 
@@ -90,7 +90,7 @@ People search for "is my free zone a qualifying free zone". There's no such cate
 
 **Skipping the audit.** No audited financial statements, no QFZP status, however clean the activities are.
 
-### The cost of failing: five years, not one
+### What happens if a company fails a QFZP condition?
 
 If a QFZP fails any condition at any point in a tax period, it **stops being a QFZP from the start of that tax period and for the next four**. That's five tax periods at the standard rates.
 

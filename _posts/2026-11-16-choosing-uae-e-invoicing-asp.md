@@ -23,7 +23,7 @@ Every business in scope needs an **Accredited Service Provider (ASP)**: the comp
 
 The Ministry has published its own guidance on what to look at. Here it is, turned into questions to ask, plus the contract points it doesn't cover.
 
-### The ground rules
+### What is an Accredited Service Provider (ASP) in UAE e-invoicing?
 
 - **One ASP, both directions.** You appoint a single ASP for sending (sales) and receiving (purchases). You can't split them.
 - **Group companies can differ.** Each member of a VAT Tax Group can use a different ASP, but most groups standardise on one.
@@ -31,7 +31,7 @@ The Ministry has published its own guidance on what to look at. Here it is, turn
 - **You start onboarding.** Onboarding begins from the **e-invoicing tile in EmaraTax**, not from the ASP's side.
 - **Phase 1 is already late.** Businesses with revenue of AED 50 million or more had to appoint by **30 October 2026**. Smaller businesses have until **31 March 2027**. ([Which phase are you in?]({% post_url 2026-11-16-uae-e-invoicing-who-must-comply %}))
 
-### Six things the Ministry says to check
+### What should you check before choosing a UAE e-invoicing ASP?
 
 ![Six ASP selection criteria from the Ministry of Finance](/assets/images/e-invoicing/ei-asp-checklist.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -47,7 +47,7 @@ The Ministry has published its own guidance on what to look at. Here it is, turn
 
 **6. Price.** Per-invoice or subscription? Are there set-up, integration or archive fees? The Ministry recommends that contracts include **100 free e-invoices a year**. Ask whether yours does.
 
-### Contract points the guidance doesn't spell out
+### What should an ASP contract cover?
 
 These come from how the rules work, not from the Ministry's checklist:
 
@@ -56,7 +56,7 @@ These come from how the rules work, not from the Ministry's checklist:
 - **Rejections.** Agree in writing who monitors failed invoices, how you're told, and how fast fixes happen. The 14-business-day issuing deadline doesn't stop while an invoice sits in an error queue.
 - **Data-change notices.** Not telling your ASP about changes to your FTA-registered details costs [AED 250 a day]({% post_url 2026-11-16-uae-e-invoicing-penalties-cabinet-decision-173-2026 %}). Make it part of your licence-renewal checklist.
 
-### Four steps to go-live
+### What are the steps from choosing an ASP to go-live?
 
 ![Four steps from now to go-live](/assets/images/e-invoicing/ei-asp-steps.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -67,7 +67,7 @@ The guidelines set out the path:
 3. **Test.** Agree the data format with the ASP, then test sending, receiving and FTA reporting end to end with real invoice scenarios: credit notes, advances, foreign currency, zero-rated sales.
 4. **Go live.** Agree roles for monitoring and error fixing, start exchanging, and keep the ASP updated when your details change.
 
-### A practical shortlist method
+### How do you shortlist e-invoicing providers?
 
 - Start with 3 providers that already connect to **your** ERP.
 - Ask each for a live demo using **your own** invoices, including a credit note and an advance-payment invoice.

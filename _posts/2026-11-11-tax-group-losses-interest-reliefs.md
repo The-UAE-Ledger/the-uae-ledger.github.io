@@ -23,7 +23,7 @@ Pooling profits and losses is the main reason most groups form a Tax Group ([Par
 
 This is the final part of the series.
 
-### What's shared and what's ring-fenced
+### Which losses and reliefs does a Tax Group share?
 
 ![Table: shared vs ring-fenced items in a Tax Group](/assets/images/tax-groups/tg6-shared.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -39,7 +39,7 @@ This is the final part of the series.
 - **Restricted losses**: the group's own losses when a new member joins.
 - **Pre-Grouping interest** carried forward.
 
-### Using a member's pre-Grouping loss
+### Can a Tax Group use a member's loss from before it joined?
 
 To use a member's old losses, the group has to **work out the Taxable Income attributable to that member**, as if it were filing alone. The loss can only be set against that income, and the usual **75% cap** applies to the **group's** Taxable Income.
 
@@ -55,7 +55,7 @@ Pre-Grouping losses are used **before** the group's own losses, and transferred-
 
 **Use it or lose it.** If the group has room to use a member's pre-Grouping loss but doesn't attribute income to that member, **the whole pre-Grouping loss is forfeited** (Example 37). The same applies to pre-Grouping interest.
 
-### When a new member joins a group that has losses
+### What happens to group losses when a new member joins?
 
 The group's existing losses become **restricted**. They can't be used against income that belongs to the newcomer.
 
@@ -67,13 +67,13 @@ In **FTA Example 39**:
 - The income attributable to the newcomers is S's AED 1.0m less T's AED 0.5m loss, so **AED 0.5m**.
 - The restricted group loss can be used against at most 75% × (AED 1.0m − AED 0.5m) = **AED 0.375m** in 2025. The unused balance carries forward.
 
-### The 50% ownership test is applied at the Parent
+### Where is the 50% ownership test for losses applied?
 
 Losses carry forward only if the same owners keep at least 50% of the business, or the same or a similar business continues. For a Tax Group, **the test is applied to who owns the Parent Company**. In Example 24, one shareholder holds 54% of the members through direct stakes (49% of the Parent plus 5% of the Subsidiary), but the other 51% of the Parent's shares change hands. That's a change of more than 50% at the Parent, so the ownership test fails. The business continuity test then has to be met instead.
 
 On the other hand, members joining or leaving doesn't by itself fail the ownership test.
 
-### Transferring a loss between two Tax Groups
+### Can a loss be transferred between two Tax Groups?
 
 ![FTA Example 22: 75% test between two Tax Groups](/assets/images/tax-groups/tg6-ex22.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 

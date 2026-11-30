@@ -23,7 +23,7 @@ Groups change. Companies are bought, sold, merged and set up. Under the Tax Grou
 
 This is Part 3. [Part 2]({% post_url 2026-11-11-tax-group-95-percent-conditions %}) covered the conditions; this part covers what happens when they stop being met.
 
-### The core rule: whole periods, not days
+### When does a company join or leave a UAE Tax Group?
 
 A company has to meet every condition **continuously throughout the Tax Period**. There's no apportionment. If it fails for part of a year, it's treated as outside the group for the **whole** year.
 
@@ -38,7 +38,7 @@ A company has to meet every condition **continuously throughout the Tax Period**
 
 **The lesson:** run any share movement involving a group member past the tax team first. That includes "temporary" transfers, nominee changes and new share issues.
 
-### When each change takes effect
+### When does each Tax Group change take effect?
 
 ![Table of Tax Group events, deadlines and effective dates](/assets/images/tax-groups/tg3-events.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -49,7 +49,7 @@ A company has to meet every condition **continuously throughout the Tax Period**
 
 FTA approval also isn't a permanent green light. If the conditions aren't met throughout the group's **first** period, the FTA treats the group, or that member, as **never having been formed** for that period, even though it approved the application.
 
-### Selling a subsidiary
+### What happens when you sell a subsidiary in a Tax Group?
 
 When a member is sold to a buyer outside the group:
 - it leaves **from the start of the Tax Period** in which the sale happens, and so do any subsidiaries below it,
@@ -57,7 +57,7 @@ When a member is sold to a buyer outside the group:
 
 On timing: for the share capital test, the seller remains the owner **until legal title passes**. Signing the share purchase agreement isn't enough. For the profits and net assets test, the buyer is generally treated as entitled once the agreement becomes **unconditional**.
 
-### When the Parent Company changes
+### What happens when the Parent Company changes?
 
 A group can carry on under a new Parent Company in two situations:
 1. the new Parent meets all the conditions in relation to the old Parent, for example a holding company above it that becomes eligible, or
@@ -76,14 +76,14 @@ You apply before the end of the relevant Tax Period, and you can do so while the
 
 Two returns for one calendar year, from one surviving company.
 
-### After a company leaves
+### What happens after a company leaves a Tax Group?
 
 - It **keeps its own TRN**. It doesn't deregister, and it files standalone returns from then on.
 - It **stays jointly liable** for the group's tax for the years it was a member, unless that liability was limited.
 - If it ceases to exist (dissolved or liquidated, rather than merged into another member), it must apply to **deregister within 3 months**.
 - A company or group that has left can **rejoin or re-form** in a later period by applying again.
 
-### Get it wrong and the cost compounds
+### What does getting the timing wrong cost?
 
 If nobody spots that a member dropped out, the group's return is wrong and has to be corrected. The Parent carries the penalties for that. The member that dropped out may **also** face penalties for not filing its own return. Keep a monthly check of who owns what for every group member.
 

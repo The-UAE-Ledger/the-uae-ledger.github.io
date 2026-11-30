@@ -21,7 +21,7 @@ In [Part 1]({% post_url 2026-11-14-tax-invoice-no-longer-enough-fta-decision-13 
 
 For many SMEs, the honest answer is "a phone number and a TRN." Article 3 of Decision No. 13 asks for three things more.
 
-### Check 1: Who are they?
+### How do you verify a supplier's identity?
 
 What you need depends on whether the supplier is an individual or a company.
 
@@ -36,7 +36,7 @@ What you need depends on whether the supplier is an individual or a company.
 
 The common SME gap is freelancers and small contractors sourced online, with no ID on file. A two-minute video call and an ID copy closes it.
 
-### Check 2: Do they actually exist somewhere?
+### How do you check a supplier's place of business?
 
 This applies to individuals and companies alike. Confirm there is a **real place of business**, using map and navigation platforms or a site visit. It must also **fit the activity**: a machinery supplier should have a yard or warehouse, not a desk in a shared office.
 
@@ -54,7 +54,7 @@ This applies to individuals and companies alike. Confirm there is a **real place
 
 The difference isn't the size of the business or the deal. It's that one buyer looked and the other didn't.
 
-### Check 3: Any red flags?
+### Which supplier red flags does the FTA expect you to spot?
 
 ![Three supplier risk indicators](/assets/images/fta-decision-13/p2-risk-flags.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 

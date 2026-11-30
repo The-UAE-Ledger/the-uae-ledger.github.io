@@ -65,11 +65,11 @@ This is a week-by-week plan to get there. Every rule in it comes from the Minist
 - **Check the first invoices daily** in the first week: delivered, accepted, reported.
 - **Start an outage log.** There's no longer a duty to report system failures, but an outage doesn't stop the 14-day clock.
 
-### If you're not going to make it
+### What if you won't be ready for e-invoicing by 1 January?
 
 Say so early, and keep going. The penalty for failing to implement is **AED 5,000 for the first instance, then AED 5,000 for each month or part of a month** it continues, capped at **AED 50,000 in any 12 months**. Every month you're live sooner saves money. The per-invoice penalty, AED 100 an invoice capped at AED 5,000 a month, matters less than the commercial cost: customers' payables teams may not process invoices that don't come through the system.
 
-### Not Phase 1?
+### What if you're not in Phase 1?
 
 Businesses under AED 50 million appoint an ASP by **31 March 2027** and go live by **1 July 2027**. The same six steps apply, with more time. The [Deadline Planner]({{ '/tax-deadlines/' | relative_url }}) puts both dates in your calendar.
 

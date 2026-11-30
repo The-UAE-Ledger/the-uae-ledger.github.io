@@ -24,7 +24,7 @@ Two partners. Each owns 50% of a trading company and 50% of a property company. 
 
 It can't. The FTA has published two Corporate Tax public clarifications, **CTP013** and **CTP014**, on the conditions for transferring a Tax Loss from one company to another under **Article 38** of the Corporate Tax Law. Both are short, and both close off assumptions that a lot of family and partner-owned groups are making.
 
-### The conditions for moving a loss
+### What are the conditions to transfer a tax loss between UAE companies?
 
 A Tax Loss, or part of it, can be offset against another company's Taxable Income only if all of these are met:
 
@@ -37,7 +37,7 @@ A Tax Loss, or part of it, can be offset against another company's Taxable Incom
 
 CTP013 is about condition 2. CTP014 is about condition 3.
 
-### CTP013: one owner, not several added together
+### Can two 50/50 owners add their holdings together? (CTP013)
 
 ![FTA CTP013: two partners holding 50% each of two companies don't meet the 75% test for transferring tax losses](/assets/images/tax-losses/ltx-5050.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -53,7 +53,7 @@ That single owner can be almost anyone. CTP013 confirms the common owner can be:
 
 This is one of the most common structures in the UAE: two or three partners, the same split across several companies. If that describes your group, losses stay where they arise. Each company carries forward its own losses, subject to the usual 75%-of-taxable-income limit.
 
-### CTP014: the 75% has to be there on day one of the loss year
+### When must the 75% ownership exist? (CTP014)
 
 ![FTA CTP014: the 75% ownership must be held from the start of the tax period in which the loss arose](/assets/images/tax-losses/ltx-timeline.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -75,7 +75,7 @@ Ownership didn't exist on 1 January 2024, so neither direction works for that ye
 
 **Losses carried forward follow the same rule.** If the transferring company is passing on a loss from an earlier year, the 75% must have held since the start of the year that loss arose, not just the year it's used.
 
-### Only the 75% test is continuous
+### Which conditions must hold continuously?
 
 CTP014 makes one helpful point. The continuity requirement applies **only** to the 75% ownership condition. The other conditions (resident, not exempt, not a Qualifying Free Zone Person, same year-end, same accounting standards) are tested **in the tax period in which the loss is used**.
 

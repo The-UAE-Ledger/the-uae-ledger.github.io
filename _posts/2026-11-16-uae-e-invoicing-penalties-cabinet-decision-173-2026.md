@@ -23,7 +23,7 @@ On 30 October 2026, the Ministry of Finance announced **Cabinet Decision No. 173
 
 Overall it's softer. But one penalty now also applies to recipients, and the largest one still starts the day you miss your date.
 
-### The four penalties
+### What are the UAE e-invoicing penalties under Cabinet Decision No. 173 of 2026?
 
 ![The four e-invoicing penalties under Cabinet Decision No. 173 of 2026](/assets/images/e-invoicing/ei-pen-table.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -36,7 +36,7 @@ Overall it's softer. But one penalty now also applies to recipients, and the lar
 
 The decision takes effect the day after it's published in the Official Gazette.
 
-### What changed from Decision No. 106 of 2025
+### What changed from Cabinet Decision No. 106 of 2025?
 
 - **The implementation penalty is now capped** at AED 50,000 in any 12 months. Under the old table it ran at AED 5,000 a month with no overall cap.
 - **Recipients are now covered.** The implementation penalty applies to an issuer **or** a recipient that fails to implement. It also catches a recipient that went live but stopped meeting its obligations.
@@ -46,7 +46,7 @@ The decision takes effect the day after it's published in the Official Gazette.
 
 What hasn't changed: **voluntary e-invoicing is never penalised.** If you go live before your mandatory date, mistakes made before that date don't attract these penalties.
 
-### What it costs in practice
+### How much can e-invoicing penalties cost in practice?
 
 ![Three worked examples of e-invoicing penalties](/assets/images/e-invoicing/ei-pen-examples.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -58,7 +58,7 @@ What hasn't changed: **voluntary e-invoicing is never penalised.** If you go liv
 
 These sit **on top of** ordinary VAT penalties. If an invoice wasn't issued properly, the VAT questions (output tax timing, your customer's input tax claim) still apply under the VAT rules. For those, see the [penalty calculator]({{ '/penalty-calculator/' | relative_url }}).
 
-### Where the risk really is
+### Where is the real risk from e-invoicing penalties?
 
 The per-invoice penalties are capped at AED 5,000 a month, which a large business could almost ignore. The bigger cost is commercial. If your invoices don't arrive through the system, your **customers' accounts payable teams may not process them**, and that delays your cash.
 

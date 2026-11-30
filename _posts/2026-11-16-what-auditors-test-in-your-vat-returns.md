@@ -20,7 +20,7 @@ A statutory audit isn't a VAT audit. But VAT runs through almost every balance a
 
 Below are the six checks that find most of the issues, why each one matters, and what to have ready before fieldwork starts.
 
-### Why your auditor cares about VAT at all
+### Why does a financial statement auditor test VAT?
 
 The auditor's job is to give an opinion on your financial statements. VAT affects them in three ways:
 
@@ -28,7 +28,7 @@ The auditor's job is to give an opinion on your financial statements. VAT affect
 - **Errors in VAT usually mean errors in revenue or expenses.** Output VAT that doesn't match sales often points to sales that are missing or misclassified.
 - **Unreported mistakes mean penalties.** Under the auditing standards, the auditor has to consider whether you're complying with laws that affect the financial statements, and whether you need a provision for penalties.
 
-### The six checks
+### What do auditors check in your VAT returns?
 
 ![Six tests auditors run on the VAT position](/assets/images/audit/vat-audit-six-tests.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -83,7 +83,7 @@ Finally, the auditor reads your FTA correspondence, voluntary disclosures, penal
 
 **From our audits:** the most common exposure is **documentation**. The VAT treatment is often right, but the evidence to prove it isn't on file: export documents, tax invoices, contracts. Without it, a correct position can still be challenged, and that's an exposure the auditor has to weigh.
 
-### What to have ready before fieldwork
+### What VAT working papers should you have ready for the audit?
 
 - **The year's VAT returns**, with the ledger reconciliation already done and every difference explained.
 - **A VAT control account roll-forward**, agreed to the EmaraTax balance at year end.

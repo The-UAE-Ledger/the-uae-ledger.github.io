@@ -24,13 +24,13 @@ Families are increasingly holding wealth, property and investments through found
 
 The FTA's **Basic Tax Information Bulletin on the Treatment of a Family Foundation** (October 2026) sets out how that choice works. Here is what it means in practice.
 
-### What counts as a family foundation
+### What counts as a family foundation for UAE Corporate Tax?
 
 For Corporate Tax, a **Family Foundation** is any foundation, trust or similar entity set up to hold and manage family wealth for its beneficiaries, and that meets the conditions below.
 
 One exception matters: **a company such as an LLC is not "similar to a foundation or trust"**, so it can't be a Family Foundation, unless it is wholly owned and controlled by one.
 
-### Route 1: taxed like a company (the default)
+### How is a family foundation taxed by default?
 
 A family foundation that is a **juridical person** is, by default, a Taxable Person in its own right. It:
 
@@ -38,7 +38,7 @@ A family foundation that is a **juridical person** is, by default, a Taxable Per
 - pays Corporate Tax at **0% on Taxable Income up to AED 375,000 and 9% above**, or, if it is a Qualifying Free Zone Person, 0% on Qualifying Income and 9% on the rest, and
 - **files a Tax Return** within 9 months of the end of each Tax Period.
 
-### Route 2: transparent, with FTA approval
+### Can a family foundation be treated as transparent?
 
 A transparent foundation isn't taxed itself. It's treated as an **Unincorporated Partnership**, and its members are taxed on their share of its assets, liabilities, income and expenses.
 
@@ -47,7 +47,7 @@ A foundation that is **not a juridical person** is transparent already, and regi
 ![Family foundations: opaque and taxed by default, or transparent with FTA approval]({{ '/assets/images/family-foundations/ff-two-routes.webp' | relative_url }})
 {: width="1600" height="900" loading="lazy" decoding="async"}
 
-### The five conditions to be transparent
+### What are the five conditions for a family foundation to be transparent?
 
 Under **Ministerial Decision No. 261 of 2024** and **FTA Decision No. 5 of 2025**, a family foundation that is a juridical person is treated as transparent only if **all five** are met:
 
@@ -66,7 +66,7 @@ Miss any one, or don't get approval, and the foundation stays taxable.
 
 Condition 3 is the one to test hardest. The question isn't what the foundation calls itself, but whether the same activity, done by the founder or a beneficiary personally, would count as a Business for Corporate Tax. A foundation running a trading operation, for example, would fail it.
 
-### Registration and filing, side by side
+### Does a family foundation need to register and file?
 
 | | Taxed (opaque) | Transparent |
 |---|---|---|
@@ -77,12 +77,12 @@ Condition 3 is the one to test hardest. The question isn't what the foundation c
 
 **Every family foundation formed under UAE law has to register**, one way or the other. A juridical-person foundation registers as a Taxable Person first, and can then apply for transparency.
 
-### What beneficiaries need to do
+### What do beneficiaries of a family foundation need to do?
 
 - **Individual beneficiaries** only register and file if they run a business in the UAE outside the foundation and its turnover is **over AED 1 million** in a calendar year.
 - **Beneficiaries that are Taxable Persons**, such as a public benefit entity, register in their own right and include their share of a transparent foundation's results in their own Tax Return.
 
-### Penalties
+### What penalties apply to family foundations?
 
 Missing a registration, return or annual confirmation can attract administrative penalties under the Corporate Tax penalty rules. The [Penalty Estimator]({{ '/penalty-calculator/' | relative_url }}) estimates Corporate Tax penalties for late filing and late payment.
 

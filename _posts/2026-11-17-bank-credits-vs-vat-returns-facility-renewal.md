@@ -30,7 +30,7 @@ We reconciled the bank credits to the sales in the returns. Most of the gap had 
 
 After those, a balance was left that was **sales which hadn't been reported in the VAT returns**. The client filed a **voluntary disclosure** to correct the returns, and the reconciliation went back to the bank with the explanation.
 
-### What the reconciliation looks like
+### How do you reconcile bank credits to VAT returns?
 
 ![Bank credits vs VAT returns reconciliation](/assets/images/audit/ac-bank-recon.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -49,7 +49,7 @@ With illustrative figures:
 
 Compare like with like. Bank receipts include VAT, so compare them with sales **including** VAT. And include zero-rated and exempt sales, which are reported in their own boxes of the return.
 
-### The usual reconciling items
+### What are the usual differences between bank credits and VAT returns?
 
 ![Common reasons bank credits and VAT returns don't match](/assets/images/audit/ac2-items.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
@@ -62,7 +62,7 @@ Compare like with like. Bank receipts include VAT, so compare them with sales **
 
 Keep a document for every line. "Loan from shareholder" with nothing behind it won't satisfy a bank, an auditor or the FTA.
 
-### When the gap is unreported sales
+### What if the gap is unreported sales?
 
 Unreported sales mean the VAT returns were wrong, so this stops being only a bank matter. The Tax Procedures rules decide how to correct it:
 
