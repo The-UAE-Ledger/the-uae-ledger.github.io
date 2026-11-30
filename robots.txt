@@ -18,4 +18,4 @@ User-agent: Bingbot
 Allow: /
 Disallow: /downloads/
 
-Sitemap: https://the-uae-ledger.github.io/sitemap.xml
+Sitemap: https://camelvinjose.com/sitemap.xml

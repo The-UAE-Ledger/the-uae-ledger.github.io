@@ -13,7 +13,7 @@ jobs:
         run: sleep 150
       - name: Submit sitemap URLs to IndexNow
         env:
-          HOST: the-uae-ledger.github.io
+          HOST: camelvinjose.com
           KEY: 3e83cceaf1b24002bb4f1a398668e6b0
         run: |
           curl -sf "https://$HOST/$KEY.txt" | grep -q "$KEY" || { echo "Key file not live yet"; exit 1; }

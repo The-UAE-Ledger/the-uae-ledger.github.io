@@ -1,4 +1,4 @@
-/* UAE tax calculation engine for the-uae-ledger.github.io
+/* UAE tax calculation engine for camelvinjose.com
  * Pure functions, no DOM. Used by /calculator/ and /penalty-calculator/, and unit-tested in Node.
  *
  * Sources:
@@ -293,8 +293,8 @@
     var now = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
     var L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//The UAE Ledger//Tax deadlines//EN", "CALSCALE:GREGORIAN", "X-WR-CALNAME:" + esc(calName || "UAE tax deadlines")];
     items.forEach(function (x, i) { var nx = fmtDate(addDays(parseDate(x.due), 1));
-      L.push("BEGIN:VEVENT", "UID:" + d8(x.due) + "-" + x.kind + "-" + i + "@the-uae-ledger.github.io", "DTSTAMP:" + now, "DTSTART;VALUE=DATE:" + d8(x.due), "DTEND;VALUE=DATE:" + d8(nx),
-        "SUMMARY:" + esc("Deadline: " + x.title), "DESCRIPTION:" + esc(x.detail + "\nFrom the-uae-ledger.github.io/tax-deadlines/"),
+      L.push("BEGIN:VEVENT", "UID:" + d8(x.due) + "-" + x.kind + "-" + i + "@camelvinjose.com", "DTSTAMP:" + now, "DTSTART;VALUE=DATE:" + d8(x.due), "DTEND;VALUE=DATE:" + d8(nx),
+        "SUMMARY:" + esc("Deadline: " + x.title), "DESCRIPTION:" + esc(x.detail + "\nFrom camelvinjose.com/tax-deadlines/"),
         "BEGIN:VALARM", "TRIGGER:-P7D", "ACTION:DISPLAY", "DESCRIPTION:" + esc(x.title + " due in 7 days"), "END:VALARM", "END:VEVENT"); });
     L.push("END:VCALENDAR"); return L.join("\r\n");
   }
