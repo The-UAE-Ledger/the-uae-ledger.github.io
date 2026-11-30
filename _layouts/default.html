@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>document.documentElement.className='js';try{document.documentElement.dataset.theme=localStorage.getItem('t')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')}catch(e){}</script>
+{% include head.html %}
+{% feed_meta %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{% assign u = page.url %}{% assign sec = '' %}{% if page.layout == 'post' or page.layout == 'topic' or u == '/guides/' %}{% assign sec = 'guides' %}{% elsif page.app or u == '/tools/' or u == '/policy-template/' %}{% assign sec = 'tools' %}{% elsif u == '/faq/' %}{% assign sec = 'faq' %}{% elsif u == '/about/' %}{% assign sec = 'about' %}{% endif %}
+<header class="top" id="top"><div class="wrap">
+  <a class="brand" href="{{ '/' | relative_url }}"><img class="bm bm-l" src="{{ '/assets/brand/mark.svg' | relative_url }}" alt="" width="49" height="32"><img class="bm bm-d" src="{{ '/assets/brand/mark-dark.svg' | relative_url }}" alt="" width="49" height="32">{{ site.title | escape }}</a>
+  <nav class="mainnav" id="mainnav" aria-label="Main">
+    <div class="dd">
+      <button class="ddb{% if sec == 'guides' %} on{% endif %}" type="button" aria-expanded="false" aria-controls="dd-guides">Guides<svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path fill="currentColor" d="M6 8.2 1.8 4l1-1L6 6.2 9.2 3l1 1z"/></svg></button>
+      <div class="ddp" id="dd-guides">
+        <div class="ddg">{% for t in site.data.topics %}{% assign n = site.posts | where: "topic", t.name | size %}<a class="ddi t-{{ t.slug }}" href="{{ '/' | append: t.slug | append: '/' | relative_url }}"><b>{{ t.name }}</b><span>{{ t.summary }}</span><em>{{ n }} guide{% if n != 1 %}s{% endif %}</em></a>{% endfor %}</div>
+        <div class="ddf"><a href="{{ '/guides/' | relative_url }}">All {{ site.posts | size }} guides →</a><a href="{{ '/faq/' | relative_url }}">FAQ →</a></div>
+      </div>
+    </div>
+    <div class="dd">
+      <button class="ddb{% if sec == 'tools' %} on{% endif %}" type="button" aria-expanded="false" aria-controls="dd-tools">Toolkit<svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path fill="currentColor" d="M6 8.2 1.8 4l1-1L6 6.2 9.2 3l1 1z"/></svg></button>
+      <div class="ddp" id="dd-tools">
+        <div class="ddg">{% for t in site.data.tools %}<a class="ddi" href="{{ t.url | relative_url }}"><b>{{ t.name }}</b><span>{{ t.short }}</span></a>{% endfor %}</div>
+        <div class="ddf"><a href="{{ '/tools/' | relative_url }}">All tools →</a><a href="{{ '/policy-template/' | relative_url }}">Free policy template →</a></div>
+      </div>
+    </div>
+    <a class="nl{% if sec == 'faq' %} on{% endif %}" href="{{ '/faq/' | relative_url }}">FAQ</a>
+    <a class="nl{% if sec == 'about' %} on{% endif %}" href="{{ '/about/' | relative_url }}">About</a>
+    <div class="mextra"><a href="{{ '/follow/' | relative_url }}">Follow by email or RSS</a>{% if site.newsletter_url and site.newsletter_url != "" %}<a href="{{ site.newsletter_url }}" rel="noopener">Newsletter</a>{% endif %}<a class="btn" href="{{ '/contact/' | relative_url }}">Ask a question</a></div>
+  </nav>
+  <div class="hact">
+    <button class="sbtn" type="button" data-search-open aria-label="Search the site (press /)" title="Search (press /)"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg><span>Search</span></button>
+    <button class="tt" id="tt" type="button" aria-label="Switch light or dark theme">◐</button>
+    <a class="btn hcta" href="{{ '/contact/' | relative_url }}">Ask a question</a>
+    <button class="mbtn" id="mbtn" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</div></header>
+<main id="main" class="wrap">
+{{ content }}
+</main>
+<footer class="foot">
+  {% assign au = site.data.author %}
+  <div class="wrap fgrid">
+    <div class="fbrand">
+      <a class="brand" href="{{ '/' | relative_url }}"><img class="bm bm-l" src="{{ '/assets/brand/mark.svg' | relative_url }}" alt="" width="49" height="32"><img class="bm bm-d" src="{{ '/assets/brand/mark-dark.svg' | relative_url }}" alt="" width="49" height="32">{{ site.title | escape }}</a>
+      <p>Plain-English guides on UAE tax and audit.</p>
+      <p class="fby">Every guide is built from the official FTA or Ministry of Finance source. <a href="{{ '/about/' | relative_url }}">How we work</a></p>
+      {% if site.newsletter_url and site.newsletter_url != "" %}<a class="btn fsub" href="{{ site.newsletter_url }}" target="_blank" rel="noopener">Get new guides by email</a>{% endif %}
+      <ul class="social" aria-label="Elsewhere">
+        <li><a href="{{ au.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.94 8.5H3.56V20h3.38V8.5zM5.25 3a1.97 1.97 0 1 0 0 3.94 1.97 1.97 0 0 0 0-3.94zM20.44 13.4c0-3.1-1.65-4.55-3.86-4.55-1.78 0-2.58.98-3.02 1.67V8.5h-3.38V20h3.38v-6.2c0-1.64.31-3.22 2.34-3.22 2 0 2.03 1.87 2.03 3.33V20h3.38l-.87-6.6z"/></svg></a></li>
+        {% if au.substack %}<li><a href="{{ au.substack }}" target="_blank" rel="noopener" aria-label="Substack"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4 3h16v2.4H4zM4 7.3h16v2.4H4zM4 11.6h16V21l-8-4.4L4 21z"/></svg></a></li>{% endif %}
+        <li><a href="{{ '/follow/' | relative_url }}" aria-label="Follow by email or RSS"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M5 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM3 10v3a8 8 0 0 1 8 8h3A11 11 0 0 0 3 10zm0-6v3a14 14 0 0 1 14 14h3A17 17 0 0 0 3 4z"/></svg></a></li>
+      </ul>
+    </div>
+    <div><h4>Topics</h4><ul>{% for t in site.data.topics %}<li><a href="{{ '/' | append: t.slug | append: '/' | relative_url }}">{{ t.name }}</a></li>{% endfor %}</ul></div>
+    <div><h4>Toolkit</h4><ul><li><a href="{{ '/compliance-check/' | relative_url }}">Compliance Checker</a></li><li><a href="{{ '/calculator/' | relative_url }}">Tax Calculator</a></li><li><a href="{{ '/tax-deadlines/' | relative_url }}">Deadline Planner</a></li><li><a href="{{ '/penalty-calculator/' | relative_url }}">Penalty Estimator</a></li><li><a href="{{ '/supplier-check/' | relative_url }}">Supplier Verification</a></li><li><a href="{{ '/gratuity/' | relative_url }}">Gratuity Calculator</a></li></ul></div>
+    <div><h4>The site</h4><ul><li><a href="{{ '/guides/' | relative_url }}">All guides</a></li><li><a href="{{ '/about/' | relative_url }}">About</a></li><li><a href="{{ '/faq/' | relative_url }}">FAQ</a></li><li><a href="{{ '/contact/' | relative_url }}">Ask a question</a></li><li><a href="{{ '/follow/' | relative_url }}">Follow (email / RSS)</a></li>{% if site.newsletter_url and site.newsletter_url != "" %}<li><a href="{{ site.newsletter_url }}" target="_blank" rel="noopener">Newsletter</a></li>{% endif %}<li><a href="{{ au.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="wrap legal"><p>Educational content only, not tax, legal or financial advice. Rules change, so confirm details with the Federal Tax Authority or a qualified adviser.</p><p>© {{ 'now' | date: '%Y' }} {{ au.name }}</p></div>
+</footer>
+<script>
+(function(){
+var d=document,r=d.documentElement,tb=d.getElementById('tt');
+d.querySelectorAll('.body img, .gallery img').forEach(function(i){if(i.closest('a'))return;var a=d.createElement('a');a.href=i.currentSrc||i.src;a.className='zoom';a.setAttribute('aria-label','Open larger image: '+(i.alt||'image'));i.parentNode.insertBefore(a,i);a.appendChild(i);});
+(function(){var box,img,sc,last,upright=false;
+var phone=function(){return matchMedia('(max-width:820px) and (orientation:portrait)').matches};
+function layout(){if(!box||box.hidden)return;var rot=phone()&&!upright;sc.classList.toggle('rot',rot);box.querySelector('.lb-turn').hidden=!phone();
+box.querySelector('.lb-turn').textContent=rot?'Show upright':'Show sideways';box.querySelector('.lb-hint').textContent=rot?'Turn your phone sideways to read':'Pinch to zoom';
+if(rot&&img.naturalWidth){var r=img.naturalWidth/img.naturalHeight,H=sc.clientHeight-16,W=sc.clientWidth-16;img.style.width=Math.min(H,W*r)+'px'}else img.style.width=''}
+function close(){if(!box)return;box.hidden=true;d.documentElement.classList.remove('lb-open');if(last)last.focus()}
+function open(src,alt,from){last=from;upright=false;if(!box){box=d.createElement('div');box.className='lb';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Image viewer');
+box.innerHTML='<div class="lb-bar"><span class="lb-hint"></span><button type="button" class="lb-turn"></button><a class="lb-full" target="_blank" rel="noopener">Original</a><button type="button" class="lb-x" aria-label="Close">✕</button></div><div class="lb-scroll"><img alt=""></div>';
+d.body.appendChild(box);img=box.querySelector('img');sc=box.querySelector('.lb-scroll');box.querySelector('.lb-x').addEventListener('click',close);
+box.querySelector('.lb-turn').addEventListener('click',function(){upright=!upright;layout()});
+box.addEventListener('click',function(e){if(e.target===box||e.target===sc)close()});
+img.addEventListener('load',layout);addEventListener('resize',layout);
+d.addEventListener('keydown',function(e){if(e.key==='Escape')close()})}
+img.src=src;img.alt=alt||'';box.querySelector('.lb-full').href=src;box.hidden=false;d.documentElement.classList.add('lb-open');layout();box.querySelector('.lb-x').focus()}
+d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.zoom');if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();var i=a.querySelector('img');open(a.href,i&&i.alt,a)});
+})();
+if(tb)tb.addEventListener('click',function(){var t=r.dataset.theme==='dark'?'light':'dark';r.dataset.theme=t;try{localStorage.setItem('t',t)}catch(e){}});
+(function(){var top=d.getElementById('top'),mb=d.getElementById('mbtn'),dds=[].slice.call(d.querySelectorAll('.mainnav .dd'));
+function shut(x){dds.forEach(function(o){if(o!==x){o.classList.remove('open');o.querySelector('.ddb').setAttribute('aria-expanded','false')}})}
+dds.forEach(function(o){var b=o.querySelector('.ddb');b.addEventListener('click',function(){if(top.classList.contains('navopen'))return;var on=!o.classList.contains('open');shut();o.classList.toggle('open',on);b.setAttribute('aria-expanded',on)})});
+if(mb)mb.addEventListener('click',function(){var on=!top.classList.contains('navopen');top.classList.toggle('navopen',on);mb.setAttribute('aria-expanded',on);r.classList.toggle('nav-lock',on)});
+d.addEventListener('click',function(e){if(!e.target.closest('.mainnav .dd'))shut()});
+d.addEventListener('keydown',function(e){if(e.key==='Escape'){shut();if(top.classList.contains('navopen')){top.classList.remove('navopen');mb.setAttribute('aria-expanded','false');r.classList.remove('nav-lock');mb.focus()}}});
+})();
+var q=d.getElementById('q'),cards=[].slice.call(d.querySelectorAll('.card')),f='all';
+function ap(){var t=q?q.value.toLowerCase().trim():'',n=0;cards.forEach(function(c){var ok=(f==='all'||c.dataset.topic===f)&&c.dataset.text.indexOf(t)>-1;c.hidden=!ok;if(ok)n++});var m=d.getElementById('none');if(m)m.hidden=n>0}
+if(q)q.addEventListener('input',ap);
+d.querySelectorAll('[data-f]').forEach(function(b){b.addEventListener('click',function(){f=b.dataset.f;d.querySelectorAll('[data-f]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});ap()})});
+})();
+</script>
+<!-- Cloudflare Web Analytics -->{% if jekyll.environment == "production" %}<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "21ab1053149047e182d82d1be9aa85b6"}'></script>{% endif %}<!-- End Cloudflare Web Analytics -->
+<link rel="search-index" href="{{ '/search.json' | relative_url }}?v={{ site.time | date: '%s' }}">
+<script src="{{ '/assets/search.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+</body>
+</html>

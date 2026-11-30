@@ -1,0 +1,12 @@
+# LinkedIn posts shown on the home page, newest first. The home page shows the first 3.
+# url:    link to the post (or use urn)
+# urn:    from LinkedIn's "Embed this post" code (urn:li:share:... or urn:li:activity:...)
+# hook:   the opening lines of the post (plain text, keep it to 2-3 short lines)
+# image:  an image on this site (optional)
+# guide:  related article on this site (optional)
+- url: "https://www.linkedin.com/feed/update/urn:li:activity:7533098674898464768/"
+  date: 2026-11-30
+  hook: "One VAT Group. Five companies. One TRN. How many e-invoicing identities do they need? Five."
+  image: /assets/images/e-invoicing/vg-fields.webp
+  image_alt: "VAT Group e-invoicing fields: group TRN on the invoice, each member's own TIN and Peppol ID"
+  guide: /guides/uae-e-invoicing-vat-group-trn-tin-onboarding/

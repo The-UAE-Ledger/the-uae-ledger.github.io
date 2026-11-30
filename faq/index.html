@@ -1,0 +1,57 @@
+---
+layout: default
+title: Frequently asked questions
+permalink: /faq/
+seo_title: "UAE VAT, Corporate Tax and E-Invoicing FAQ"
+description: "Short answers to common questions on UAE VAT, Corporate Tax Groups, FTA Decision No. 13, e-invoicing and audit, each linked to the full guide."
+---
+{% assign withfaq = site.posts | where_exp: "p", "p.faq" %}
+{% assign total = site.data.site_faq | size %}{% for p in withfaq %}{% assign total = total | plus: p.faq.size %}{% endfor %}
+<div class="fq-hero">
+  <p class="fq-kick">Help centre</p>
+  <h1 class="pagetitle">Frequently asked questions</h1>
+  <p class="deck">Short, plain-English answers on UAE tax. Each one links to the guide with the full explanation, the FTA's examples and the official source.</p>
+  <div class="fq-search">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.3 12.9l5.4 5.4-1.4 1.4-5.4-5.4A8 8 0 1 1 10 2zm0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/></svg>
+    <input id="fq-q" type="search" placeholder="Filter {{ total }} questions, e.g. Tax Group, ASP, input VAT" aria-label="Filter questions" autocomplete="off">
+    <span class="fq-count" id="fq-count" aria-live="polite">{{ total }} questions</span>
+  </div>
+</div>
+<div class="fq-layout">
+  <aside class="fq-side" aria-label="FAQ topics">
+    <p class="fq-sidehead">Topics</p>
+    {% for t in site.data.topics %}{% assign tp = withfaq | where: "topic", t.name %}{% if tp.size == 0 %}{% continue %}{% endif %}{% assign n = 0 %}{% for p in tp %}{% assign n = n | plus: p.faq.size %}{% endfor %}<a class="t-{{ t.slug }}" href="#{{ t.slug }}"><i></i>{{ t.name }}<em>{{ n }}</em></a>{% endfor %}
+    <a href="#about-the-site"><i></i>About the site<em>{{ site.data.site_faq | size }}</em></a>
+    <button type="button" class="fq-all" id="fq-all">Expand all</button>
+  </aside>
+  <div class="fq-main">
+    {% for t in site.data.topics %}{% assign tp = withfaq | where: "topic", t.name | reverse %}{% if tp.size == 0 %}{% continue %}{% endif %}
+    <section class="fq-sec t-{{ t.slug }}" id="{{ t.slug }}">
+      <header><span class="fq-tag">{{ t.name }}</span><a href="{{ '/' | append: t.slug | append: '/' | relative_url }}">All {{ t.name }} guides →</a></header>
+      {% for p in tp %}{% for f in p.faq %}
+      <details class="fq"><summary><span class="fq-q">{{ f.q }}</span><span class="fq-ic" aria-hidden="true"></span></summary>
+        <div class="fq-a"><p>{{ f.a }}</p><a class="fq-guide" href="{{ p.url | relative_url }}"><small>Full guide</small>{{ p.title }} →</a></div></details>
+      {% endfor %}{% endfor %}
+    </section>
+    {% endfor %}
+    <section class="fq-sec" id="about-the-site">
+      <header><span class="fq-tag">About the site</span><a href="{{ '/about/' | relative_url }}">About The UAE Ledger →</a></header>
+      {% for f in site.data.site_faq %}<details class="fq"><summary><span class="fq-q">{{ f.q }}</span><span class="fq-ic" aria-hidden="true"></span></summary><div class="fq-a"><p>{{ f.a }}</p></div></details>{% endfor %}
+    </section>
+    <div class="fq-none" id="fq-none" hidden><p>No question matches that yet.</p><a class="btn" href="{{ '/contact/' | relative_url }}">Ask it, and it may become the next guide</a></div>
+    <div class="fq-ask"><div><h2>Didn't find your question?</h2><p>Send it in. Every message is read and answered personally.</p></div><a class="btn" href="{{ '/contact/' | relative_url }}">Ask a question</a></div>
+  </div>
+</div>
+<script>
+(function(){var d=document,q=d.getElementById('fq-q'),items=[].slice.call(d.querySelectorAll('.fq')),secs=[].slice.call(d.querySelectorAll('.fq-sec')),cnt=d.getElementById('fq-count'),none=d.getElementById('fq-none'),all=d.getElementById('fq-all');
+items.forEach(function(i){i.dataset.t=i.textContent.toLowerCase()});
+function run(){var t=q.value.toLowerCase().trim(),n=0;items.forEach(function(i){var ok=!t||t.split(/\s+/).every(function(w){return i.dataset.t.indexOf(w)>-1});i.hidden=!ok;if(ok)n++;if(t)i.open=ok&&n<=3});
+secs.forEach(function(s){s.hidden=!s.querySelector('.fq:not([hidden])')});cnt.textContent=n+(n===1?' question':' questions');none.hidden=n>0}
+q.addEventListener('input',run);
+all.addEventListener('click',function(){var open=all.textContent==='Expand all';items.forEach(function(i){if(!i.hidden)i.open=open});all.textContent=open?'Collapse all':'Expand all'});
+if(location.hash){var h=d.querySelector(location.hash);if(h&&h.classList.contains('fq'))h.open=true}
+})();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","url":"{{ page.url | absolute_url }}","mainEntity":[{% for p in withfaq %}{% for f in p.faq %}{"@type":"Question","name":{{ f.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | jsonify }},"url":"{{ p.url | absolute_url }}"}},{% endfor %}{% endfor %}{% for f in site.data.site_faq %}{"@type":"Question","name":{{ f.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>

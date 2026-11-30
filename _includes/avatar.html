@@ -1,0 +1,1 @@
+{% assign au = site.data.author %}<img class="avatar logo {{ include.cls }}" src="{{ au.logo | relative_url }}" alt="{{ au.name }}" width="{% if include.big %}160{% else %}64{% endif %}" height="{% if include.big %}160{% else %}64{% endif %}"{% unless include.eager %} loading="lazy"{% endunless %} decoding="async">

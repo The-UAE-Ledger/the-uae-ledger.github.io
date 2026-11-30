@@ -1,0 +1,14 @@
+name: The UAE Ledger
+initials: UL
+title: UAE tax guides
+city: UAE
+logo: /assets/brand/icon-192.png
+linkedin: https://www.linkedin.com/company/the-uae-ledger/
+substack: https://theuaeledger.substack.com
+bio: "The UAE Ledger publishes plain-English guides on UAE VAT, Corporate Tax, e-invoicing and audit. Every guide is built from the official FTA or Ministry of Finance source, names it, and shows when it was last reviewed."
+# Shown in the proof strip on the home page.
+stats:
+  - value: "6"
+    label: free compliance tools
+  - value: "4"
+    label: "topics: VAT, Corporate Tax, E-Invoicing and Audit"

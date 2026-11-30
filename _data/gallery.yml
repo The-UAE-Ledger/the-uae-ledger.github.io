@@ -1,0 +1,161 @@
+# Infographics shown in each topic page's Gallery. Fields: image, caption, topic (must match a topic name), post (optional link).
+- image: /assets/images/fta-decision-13/p1-test.webp
+  caption: "The 'should have been aware' test for input VAT"
+  topic: "VAT"
+  post: /guides/tax-invoice-no-longer-enough-fta-decision-13/
+- image: /assets/images/fta-decision-13/p2-risk-flags.webp
+  caption: "Three supplier red flags under Decision No. 13"
+  topic: "VAT"
+  post: /guides/supplier-verification-identity-premises-red-flags/
+- image: /assets/images/fta-decision-13/p3-ladder.webp
+  caption: "AED 10K, 100K and 375K: how deep to check suppliers"
+  topic: "VAT"
+  post: /guides/input-vat-verification-spend-thresholds/
+- image: /assets/images/fta-decision-13/p4-payment-rules.webp
+  caption: "Payment rules for input VAT recovery"
+  topic: "VAT"
+  post: /guides/input-vat-transaction-red-flags-payment-price-licence-origin/
+- image: /assets/images/fta-decision-13/p5-scorecard.webp
+  caption: "All 8 FTA examples: 4 lost, 4 safe"
+  topic: "VAT"
+  post: /guides/input-vat-documentation-policy-action-plan/
+- image: /assets/images/fta-decision-13/p5-evidence.webp
+  caption: "The evidence file and written verification policy"
+  topic: "VAT"
+  post: /guides/input-vat-documentation-policy-action-plan/
+- image: /assets/images/tax-groups/tg1-separate-vs-group.webp
+  caption: "Separate filing vs a Tax Group"
+  topic: "Corporate Tax"
+  post: /guides/uae-corporate-tax-group-explained/
+- image: /assets/images/tax-groups/tg2-nine-conditions.webp
+  caption: "Nine conditions to form a Tax Group"
+  topic: "Corporate Tax"
+  post: /guides/tax-group-95-percent-conditions/
+- image: /assets/images/tax-groups/tg2-indirect.webp
+  caption: "Indirect ownership: multiply down the chain"
+  topic: "Corporate Tax"
+  post: /guides/tax-group-95-percent-conditions/
+- image: /assets/images/tax-groups/tg3-whole-period.webp
+  caption: "Seven days out = a whole year out"
+  topic: "Corporate Tax"
+  post: /guides/tax-group-joining-leaving-timing-rules/
+- image: /assets/images/tax-groups/tg4-vs-consolidation.webp
+  caption: "Aggregated vs consolidated financial statements"
+  topic: "Corporate Tax"
+  post: /guides/tax-group-aggregated-financial-statements/
+- image: /assets/images/tax-groups/tg5-ex20.webp
+  caption: "The 2-year clawback, step by step"
+  topic: "Corporate Tax"
+  post: /guides/tax-group-two-year-clawback-asset-transfers/
+- image: /assets/images/tax-groups/tg6-shared.webp
+  caption: "What a Tax Group shares and what stays ring-fenced"
+  topic: "Corporate Tax"
+  post: /guides/tax-group-losses-interest-reliefs/
+- image: /assets/images/e-invoicing/md197-changes.webp
+  caption: "Five changes in Ministerial Decision No. 197 of 2026"
+  topic: "E-Invoicing"
+  post: /guides/uae-e-invoicing-ministerial-decision-197-2026/
+- image: /assets/images/e-invoicing/md197-tax-group.webp
+  caption: "The exclusion follows the VAT group, not the CT group"
+  topic: "E-Invoicing"
+  post: /guides/uae-e-invoicing-ministerial-decision-197-2026/
+- image: /assets/images/e-invoicing/md197-timeline.webp
+  caption: "Key e-invoicing dates, 2026 to 2029"
+  topic: "E-Invoicing"
+  post: /guides/uae-e-invoicing-ministerial-decision-197-2026/
+- image: /assets/images/e-invoicing/ei-scope-who.webp
+  caption: "In scope or not? UAE e-invoicing"
+  topic: "E-Invoicing"
+  post: /guides/uae-e-invoicing-who-must-comply/
+- image: /assets/images/e-invoicing/ei-scope-phases.webp
+  caption: "E-invoicing phases: ASP and go-live dates"
+  topic: "E-Invoicing"
+  post: /guides/uae-e-invoicing-who-must-comply/
+- image: /assets/images/e-invoicing/ei-five-corner.webp
+  caption: "The five-corner e-invoicing model"
+  topic: "E-Invoicing"
+  post: /guides/uae-e-invoicing-five-corner-model/
+- image: /assets/images/e-invoicing/ei-buyer-not-ready.webp
+  caption: "When your customer isn't on the system yet"
+  topic: "E-Invoicing"
+  post: /guides/uae-e-invoicing-five-corner-model/
+- image: /assets/images/e-invoicing/ei-asp-checklist.webp
+  caption: "Six things to check when choosing an ASP"
+  topic: "E-Invoicing"
+  post: /guides/choosing-uae-e-invoicing-asp/
+- image: /assets/images/e-invoicing/ei-pen-table.webp
+  caption: "E-invoicing penalties under Cabinet Decision No. 173"
+  topic: "E-Invoicing"
+  post: /guides/uae-e-invoicing-penalties-cabinet-decision-173-2026/
+- image: /assets/images/audit/vat-audit-six-tests.webp
+  caption: "Six tests auditors run on your VAT position"
+  topic: "Audit"
+  post: /guides/what-auditors-test-in-your-vat-returns/
+- image: /assets/images/audit/vat-audit-control-account.webp
+  caption: "Rolling forward the VAT control account"
+  topic: "Audit"
+  post: /guides/what-auditors-test-in-your-vat-returns/
+- image: /assets/images/audit/ac-bank-recon.webp
+  caption: "Bank credits vs VAT returns: the reconciliation a bank asked for"
+  topic: "Audit"
+  post: /guides/bank-credits-vs-vat-returns-facility-renewal/
+- image: /assets/images/audit/ac-sales-file.webp
+  caption: "What to have ready for every sale"
+  topic: "Audit"
+  post: /guides/fta-query-customer-tax-evasion/
+- image: /assets/images/audit/ac1-respond.webp
+  caption: "Five steps when the FTA asks for the detail behind your returns"
+  topic: "Audit"
+  post: /guides/fta-query-customer-tax-evasion/
+- image: /assets/images/audit/ac2-items.webp
+  caption: "Common reasons bank credits and VAT returns don't match"
+  topic: "Audit"
+  post: /guides/bank-credits-vs-vat-returns-facility-renewal/
+- image: /assets/images/free-zones/dz-four.webp
+  caption: "One location, four answers: the Free Zone and Designated Zone tests"
+  topic: "Corporate Tax"
+  post: /guides/free-zone-vs-designated-zone-uae-tax/
+- image: /assets/images/free-zones/dz-distribution.webp
+  caption: "When distribution earns a Qualifying Free Zone Person 0%"
+  topic: "Corporate Tax"
+  post: /guides/free-zone-vs-designated-zone-uae-tax/
+- image: /assets/images/family-foundations/ff-two-routes.webp
+  caption: "Family foundations: opaque by default, transparent with FTA approval"
+  topic: "Corporate Tax"
+  post: /guides/uae-family-foundation-corporate-tax/
+- image: /assets/images/family-foundations/ff-conditions.webp
+  caption: "Five conditions for a family foundation to be transparent"
+  topic: "Corporate Tax"
+  post: /guides/uae-family-foundation-corporate-tax/
+- image: /assets/images/e-invoicing/ei-golive-plan.webp
+  caption: "Six weeks to e-invoicing go-live: one job a week"
+  topic: "E-Invoicing"
+  post: /guides/uae-e-invoicing-go-live-checklist/
+- image: /assets/images/vat/vm-rules.webp
+  caption: "Vending machine sales under FTA Directive No. 8 of 2026"
+  topic: "VAT"
+  post: /guides/uae-vat-vending-machines-directive-8-2026/
+- image: /assets/images/free-zones/qfzp-conditions.webp
+  caption: "Six conditions to be a Qualifying Free Zone Person"
+  topic: "Corporate Tax"
+  post: /guides/qualifying-free-zone-person-conditions/
+- image: /assets/images/free-zones/qfzp-activities.webp
+  caption: "Qualifying and excluded activities under Ministerial Decision 229 of 2025"
+  topic: "Corporate Tax"
+  post: /guides/qualifying-free-zone-person-conditions/
+- image: /assets/images/sbr/sbr-test.webp
+  caption: "Small Business Relief: the AED 3m test looks at every previous period"
+  topic: "Corporate Tax"
+  post: /guides/uae-small-business-relief-2029/
+- image: /assets/images/tax-losses/ltx-5050.webp
+  caption: "Transfer of Tax Losses: two 50/50 partners don't meet the 75% test (CTP013)"
+  topic: "Corporate Tax"
+  post: /guides/uae-transfer-tax-losses-75-percent-ownership/
+- image: /assets/images/tax-losses/ltx-timeline.webp
+  caption: "Transfer of Tax Losses: the 75% must hold from day one of the loss year (CTP014)"
+  topic: "Corporate Tax"
+  post: /guides/uae-transfer-tax-losses-75-percent-ownership/
+- image: /assets/images/e-invoicing/vg-fields.webp
+  caption: "VAT Group members: group TRN on the invoice, member TIN and Peppol ID on the network"
+  topic: "E-Invoicing"
+  post: /guides/uae-e-invoicing-vat-group-trn-tin-onboarding/

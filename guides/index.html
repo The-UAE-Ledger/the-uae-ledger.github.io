@@ -1,0 +1,14 @@
+---
+layout: default
+title: Archive
+permalink: /guides/
+seo_title: "All Guides: UAE VAT, Corporate Tax, Audit"
+description: "Every guide on The UAE Ledger, newest first: plain-English explainers on UAE VAT, Corporate Tax, e-invoicing and audit."
+---
+<h1 class="pagetitle">Archive</h1>
+<p class="sub">Every guide, newest first.</p>
+{% include filters.html %}
+<div class="grid" style="margin-top:2rem">
+{% for p in site.posts %}{% include card.html p=p %}{% endfor %}
+</div>
+<p id="none" class="empty" hidden>No guides match that search. Try another word.</p>

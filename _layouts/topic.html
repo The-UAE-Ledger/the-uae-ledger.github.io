@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{% assign t = site.data.topics | where: "name", page.topic | first %}
+{% assign gs = site.posts | where: "topic", page.topic | where_exp: "p", "p.kind != 'update'" %}
+{% assign ups = site.posts | where: "topic", page.topic | where: "kind", "update" %}
+{% assign gal = site.data.gallery | where: "topic", page.topic %}
+<div class="hub t-{{ page.topic | slugify }}">
+  {% include crumbs.html %}
+  <h1 class="pagetitle">{{ page.title }}</h1>
+  <p class="deck">{{ t.summary }}</p>
+  <nav class="anchors" aria-label="{{ page.topic }} sections"><a href="#overview">Overview</a><a href="#guides">Guides &amp; blog</a>{% if ups.size > 0 %}<a href="#updates">Updates</a>{% endif %}<a href="#newsletter">Newsletter</a>{% if gal.size > 0 %}<a href="#gallery">Gallery</a>{% endif %}</nav>
+  <section id="overview" class="hsec"><div class="body">{{ content }}</div></section>
+  <section id="guides" class="hsec"><h2>Guides &amp; blog</h2>
+    {% if gs.size > 0 %}<div class="grid">{% for p in gs %}{% include card.html p=p %}{% endfor %}</div>{% else %}<p class="empty">No guides here yet. Check back soon.</p>{% endif %}</section>
+  {% if ups.size > 0 %}<section id="updates" class="hsec"><h2>Updates</h2>
+    <div class="grid">{% for p in ups %}{% include card.html p=p %}{% endfor %}</div></section>{% endif %}
+  <section id="newsletter" class="hsec"><h2>Newsletter</h2>
+    <div class="sub-box"><p>A short email when a {{ page.topic }} guide or update is published, with a link to the full article.</p>
+    {% if site.newsletter_url and site.newsletter_url != "" %}<a class="btn" href="{{ site.newsletter_url }}" rel="noopener">Subscribe</a>{% else %}<p class="empty">The newsletter is coming soon.</p>{% endif %}
+    <p class="meta" style="margin-top:.8rem">Prefer a feed reader? <a href="{{ '/feed.xml' | relative_url }}">Use the RSS feed</a>.</p></div></section>
+  {% if gal.size > 0 %}<section id="gallery" class="hsec"><h2>Gallery</h2><div class="gallery">{% for g in gal %}<figure><img src="{{ g.image | relative_url }}" alt="{{ g.caption | escape }}" width="1600" height="900" loading="lazy" decoding="async"><figcaption>{{ g.caption }}{% if g.post %} · <a href="{{ g.post | relative_url }}">Read the guide</a>{% endif %}</figcaption></figure>{% endfor %}</div></section>{% endif %}
+</div>

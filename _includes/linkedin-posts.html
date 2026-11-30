@@ -1,0 +1,25 @@
+{% assign posts = site.data.linkedin | slice: 0, include.limit %}
+{% if posts.size > 0 %}{% assign a = site.data.author %}
+{% unless include.bare %}<section class="sec li-sec" aria-labelledby="li-h">
+  <h2 id="li-h">From LinkedIn</h2>
+  <p class="li-lede">Short takes on UAE tax and audit, posted on LinkedIn first.</p>
+  <div class="li-grid">
+{% endunless %}  {% for p in posts %}{% if p.url %}{% assign url = p.url %}{% else %}{% assign url = 'https://www.linkedin.com/feed/update/' | append: p.urn | append: '/' %}{% endif %}
+    <article class="li-card">
+      <header class="li-head">
+        {% include avatar.html cls="li-av" %}
+        <span><b>{{ a.name }}</b><span class="li-meta">LinkedIn · {{ p.date | date: "%-d %b %Y" }}</span></span>
+        <svg class="li-logo" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#0A66C2"/><path fill="#fff" d="M7.1 9.4H4.6V19h2.5V9.4zM5.9 5a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9zM19.4 13.4c0-2.6-1.4-4.2-3.6-4.2-1.3 0-2.1.7-2.5 1.3V9.4h-2.4V19h2.5v-5c0-1.3.6-2.1 1.7-2.1 1 0 1.6.7 1.6 2.1v5h2.6v-5.6z"/></svg>
+      </header>
+      <p class="li-hook">{{ p.hook }}</p>
+      {% if p.image %}<a href="{{ url }}" target="_blank" rel="noopener" class="li-img"><img src="{{ p.image | relative_url }}" alt="{{ p.image_alt | default: '' | escape }}" width="1600" height="900" loading="lazy" decoding="async"></a>{% endif %}
+      <footer class="li-foot">
+        <a href="{{ url }}" target="_blank" rel="noopener">Read on LinkedIn ↗</a>
+        {% if p.guide %}<a href="{{ p.guide | relative_url }}">Full guide →</a>{% endif %}
+      </footer>
+    </article>
+  {% endfor %}
+{% unless include.bare %}  </div>
+  <p class="more"><a href="{{ a.linkedin }}" target="_blank" rel="noopener">Follow on LinkedIn →</a></p>
+</section>
+{% endunless %}{% endif %}

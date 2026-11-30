@@ -1,0 +1,179 @@
+---
+layout: default
+app: true
+title: Supplier Verification
+permalink: /supplier-check/
+seo_title: "Supplier Verification Checker (FTA Decision 13)"
+description: "Free supplier due diligence checklist for UAE input VAT under FTA Decision No. 13 of 2026: spend tier, required checks, red flags, and a printable evidence record."
+---
+<h1 class="pagetitle">Supplier Verification</h1>
+<p class="deck">Work out which checks FTA Decision No. 13 of 2026 expects for a supplier, spot the red flags from the FTA's own examples, and save a signed evidence record for your file. New to the rules? Start with <a href="{% post_url 2026-11-14-tax-invoice-no-longer-enough-fta-decision-13 %}">the 5-part guide</a>.</p>
+
+<div class="calc dd">
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" aria-selected="true" data-tab="one">Check a supplier</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="list">Tier your supplier list</button>
+  </div>
+
+  <div data-panel="one">
+    <h2 class="dd-h">1. Supplier and spend</h2>
+    <div class="fgrid2">
+      <div><label for="d-name">Supplier name</label><input id="d-name" placeholder="Al Noor Building Materials LLC"></div>
+      <div><label for="d-type">Supplier is</label><select id="d-type"><option value="company">A company</option><option value="individual">An individual (freelancer, sole trader)</option></select></div>
+      <div><label for="d-supply">This supply, excluding VAT (AED)</label><input id="d-supply" type="number" min="0" step="any" value="20000"></div>
+      <div><label for="d-date">Date of this check</label><input id="d-date" type="date"></div>
+      <div><label for="d-past">Spend with this supplier, past 12 months, incl. this supply (AED)</label><input id="d-past" type="number" min="0" step="any" value="20000"></div>
+      <div><label for="d-next">Expected spend, next 12 months, e.g. contract value (AED)</label><input id="d-next" type="number" min="0" step="any" value="0"></div>
+    </div>
+    <div class="dd-tier" id="d-tier" aria-live="polite"></div>
+
+    <div id="d-rest">
+    <h2 class="dd-h">2. Risk indicators</h2>
+    <div class="fgrid2">
+      <div><label for="d-addr">Address changes in the last 12 months</label><input id="d-addr" type="number" min="0" step="1" value="0"></div>
+      <div><label for="d-staff">Key employee or manager changes in the last 12 months</label><input id="d-staff" type="number" min="0" step="1" value="0"></div>
+      <div><label for="d-pay">How will you pay?</label><select id="d-pay"><option value="own">Bank transfer to the supplier's own UAE account</option><option value="cash">Cash</option><option value="third">To a third party, not the supplier</option><option value="foreign">To a foreign bank account</option></select></div>
+      <div><label for="d-lic">Is this supply within the supplier's licensed activity?</label><select id="d-lic"><option value="yes">Yes, checked the licence</option><option value="unknown">Not checked yet</option><option value="no">No, it's outside the licence</option></select></div>
+      <div><label for="d-offer">Price offered per unit (AED, optional)</label><input id="d-offer" type="number" min="0" step="any" placeholder="200"></div>
+      <div class="pair"><div><label for="d-low">Market price, low (AED)</label><input id="d-low" type="number" min="0" step="any" placeholder="400"></div><div><label for="d-high">Market price, high (AED)</label><input id="d-high" type="number" min="0" step="any" placeholder="800"></div></div>
+    </div>
+    <div class="dd-ticks">
+      <label class="tick"><input type="checkbox" id="d-disp"> The deal looks large for the supplier's size or track record</label>
+      <label class="tick"><input type="checkbox" id="d-split"> One purchase is billed as several invoices or by several companies</label>
+      <label class="tick"><input type="checkbox" id="d-goods"> The supply is goods (not services)</label>
+      <label class="tick"><input type="checkbox" id="d-inter"> A middleman or agent is involved</label>
+    </div>
+    <div id="d-flags"></div>
+
+    <h2 class="dd-h">3. Checks done and evidence on file</h2>
+    <div id="d-items"></div>
+
+    <h2 class="dd-h">4. Sign-off</h2>
+    <div class="fgrid2">
+      <div><label for="d-by">Checked by</label><input id="d-by" placeholder="Name, role"></div>
+      <div><label for="d-rev">Reviewed by</label><input id="d-rev" placeholder="Name, role"></div>
+    </div>
+    </div>
+
+    <div class="dd-result" id="d-result" aria-live="polite"></div>
+    <div class="dd-actions">
+      <button type="button" class="btn" id="d-print">Save evidence record (PDF)</button>
+      <button type="button" class="btn ghost" id="d-reset">Start a new supplier</button>
+    </div>
+    <p class="note">Nothing you enter leaves your browser. To save the record, choose "Save as PDF" in the print window and file it with the supplier's documents. The price flag is this tool's rule of thumb (more than 20% outside the market range), not a figure set by the FTA.</p>
+  </div>
+
+  <div data-panel="list" hidden>
+    <p class="dd-lede">Paste your suppliers from Excel (three columns: name, spend in the past 12 months, expected spend in the next 12 months, excluding VAT) to see which tier each one falls into.</p>
+    <label for="l-in">Supplier list</label>
+    <textarea id="l-in" rows="8" placeholder="Al Noor Building Materials&#9;420000&#9;300000&#10;Swift Cleaning Services; 114000; 114000&#10;City Stationery; 6500; 6000"></textarea>
+    <div class="dd-actions"><button type="button" class="btn" id="l-go">Sort into tiers</button><button type="button" class="btn ghost" id="l-csv" hidden>Download as CSV</button></div>
+    <div id="l-out"></div>
+  </div>
+</div>
+
+<section class="hsec body" style="margin-top:2.5rem">
+  <h2>How the tiers work</h2>
+  <table>
+    <thead><tr><th>Spend with the supplier</th><th>What Decision No. 13 expects</th></tr></thead>
+    <tbody>
+      <tr><td>A supply under AED 10,000, and not over AED 100,000 with that supplier in the past or next 12 months</td><td>Checks may be skipped for that supply</td></tr>
+      <tr><td>Everything else</td><td>Supplier checks (identity, place of business, risk indicators) and supply checks (reason, payment, price, licence, origin)</td></tr>
+      <tr><td>Over AED 375,000 with that supplier in the past or next 12 months</td><td>All of the above, plus written confirmation of its UAE bank account and a review of its public reputation</td></tr>
+    </tbody>
+  </table>
+  <p>Re-verify recurring suppliers at least every 12 months, and keep a written policy naming who runs, reviews and supervises the checks. More detail: <a href="{% post_url 2026-11-14-input-vat-verification-spend-thresholds %}">the three spend thresholds</a> and <a href="{% post_url 2026-11-14-input-vat-documentation-policy-action-plan %}">the evidence file and policy</a>.</p>
+</section>
+
+<aside class="band" style="margin-top:2.5rem"><div><h2>Need the written policy too?</h2><p>Article 5(4) expects one. Get a ready-to-edit Word template, free.</p></div><div class="band-cta"><a class="btn" href="{{ '/policy-template/' | relative_url }}">Get the policy template</a></div></aside>
+
+<div class="dd-record" id="d-record" aria-hidden="true"></div>
+
+<script src="{{ '/assets/dd.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script>
+(function(){
+var D=window.DD,$=function(s){return document.querySelector(s)},esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var aed=function(x){return 'AED '+Number(x||0).toLocaleString('en-AE',{maximumFractionDigits:0})};
+var fmtD=function(iso){if(!iso)return '';var d=new Date(iso+'T00:00:00');return d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})};
+var checks={},expl={};
+$('#d-date').value=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+
+document.querySelectorAll('.dd .tabs button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('.dd .tabs button').forEach(function(x){x.setAttribute('aria-selected',x===b)});
+  document.querySelectorAll('.dd [data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==b.dataset.tab});
+})});
+
+function state(){return {name:$('#d-name').value.trim(),type:$('#d-type').value,supply:$('#d-supply').value,past12:$('#d-past').value,next12:$('#d-next').value,date:$('#d-date').value,
+  addrChanges:$('#d-addr').value,staffChanges:$('#d-staff').value,payment:$('#d-pay').value,inLicence:$('#d-lic').value,offered:$('#d-offer').value,mktLow:$('#d-low').value,mktHigh:$('#d-high').value,
+  disproportionate:$('#d-disp').checked,split:$('#d-split').checked,goods:$('#d-goods').checked,intermediary:$('#d-inter').checked,checks:checks,expl:expl,by:$('#d-by').value.trim(),rev:$('#d-rev').value.trim()}}
+
+function render(){
+  var s=state(),r=D.evaluate(s);
+  var tl={exempt:['ok','Checks may be skipped for this supply'],standard:['std','Standard checks apply'],enhanced:['big','Enhanced checks apply']}[r.tier];
+  $('#d-tier').className='dd-tier '+tl[0];$('#d-tier').innerHTML='<b>'+tl[1]+'</b><span>'+esc(r.why)+'</span>';
+  $('#d-rest').hidden=r.tier==='exempt';
+  // flags
+  var fh='';r.flags.forEach(function(f){fh+='<div class="dd-flag"><div><b>Red flag:</b> '+esc(f.text)+' <span class="ex">'+esc(f.ex)+'</span></div><label for="x-'+f.id+'">Your explanation (needed on file)</label><textarea id="x-'+f.id+'" data-x="'+f.id+'" rows="2" placeholder="The reason, and the evidence that supports it">'+esc(expl[f.id]||'')+'</textarea></div>'});
+  if(s.inLicence==='no')fh+='<p class="dd-warn">In FTA Example 6 the restaurant declined the purchase when the licence didn’t cover it. Unless there’s a convincing reason, don’t proceed.</p>';
+  var fl=$('#d-flags'),foc=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.x:null;
+  if(fl.dataset.sig!==r.flags.map(function(f){return f.id}).join()+s.inLicence){fl.innerHTML=fh;fl.dataset.sig=r.flags.map(function(f){return f.id}).join()+s.inLicence;if(foc&&$('#x-'+foc))$('#x-'+foc).focus()}
+  // items
+  var ih='',g='';r.items.forEach(function(i){if(i.group!==g){g=i.group;ih+='<div class="dd-g">'+esc(g)+'</div>'}ih+='<label class="tick"><input type="checkbox" data-c="'+i.id+'"'+(checks[i.id]?' checked':'')+'> '+esc(i.label)+' <span class="ex">'+esc(i.art)+'</span></label>'});
+  var it=$('#d-items');if(it.dataset.sig!==r.items.map(function(i){return i.id}).join()){it.innerHTML=ih;it.dataset.sig=r.items.map(function(i){return i.id}).join()}
+  // result
+  var res=$('#d-result'),h;
+  if(r.status==='exempt'){h='<div class="dd-st ok"><b>No checks required for this supply</b><span>Keep the tax invoice. Re-run this check if spend with the supplier grows past AED 100,000 over 12 months.</span></div>'}
+  else if(r.status==='complete'){h='<div class="dd-st ok"><b>Evidence file complete</b><span>All '+r.items.length+' checks done'+(r.flags.length?', and '+r.flags.length+' red flag'+(r.flags.length>1?'s':'')+' explained':'')+'. Re-verify by '+esc(fmtD(r.nextReview))+'.</span></div>'}
+  else{h='<div class="dd-st bad"><b>'+r.pct+'% complete</b><span>'+(r.missing.length?r.missing.length+' check'+(r.missing.length>1?'s':'')+' still to do':'')+(r.missing.length&&r.unexplained.length?' · ':'')+(r.unexplained.length?r.unexplained.length+' red flag'+(r.unexplained.length>1?'s':'')+' without an explanation':'')+'.</span></div>';
+    if(r.missing.length)h+='<ul class="notes">'+r.missing.map(function(i){return '<li>'+esc(i.label)+'</li>'}).join('')+'</ul>'}
+  res.innerHTML=h;
+  record(s,r);
+}
+
+function record(s,r){
+  var rows=r.items.map(function(i){return '<tr><td>'+(checks[i.id]?'☑':'☐')+'</td><td>'+esc(i.label)+'</td><td>'+esc(i.art)+'</td></tr>'}).join('');
+  var fl=r.flags.length?r.flags.map(function(f){return '<tr><td>⚠</td><td><b>'+esc(f.text)+'</b><br>'+esc(expl[f.id]||'No explanation recorded')+'</td><td>'+esc(f.ex)+'</td></tr>'}).join(''):'<tr><td></td><td>None identified</td><td></td></tr>';
+  $('#d-record').innerHTML='<h1>Supplier verification record</h1><p class="sub">Input VAT checks under FTA Decision No. 13 of 2026</p>'+
+   '<table class="kv"><tr><th>Supplier</th><td>'+esc(s.name||'—')+' ('+(s.type==='individual'?'individual':'company')+')</td></tr><tr><th>Date of check</th><td>'+esc(fmtD(s.date))+'</td></tr>'+
+   '<tr><th>This supply (excl. VAT)</th><td>'+aed(s.supply)+'</td></tr><tr><th>Spend, past / next 12 months</th><td>'+aed(s.past12)+' / '+aed(s.next12)+'</td></tr>'+
+   '<tr><th>Tier</th><td>'+esc({exempt:'Under AED 10,000: checks may be skipped',standard:'Standard checks',enhanced:'Enhanced: over AED 375,000'}[r.tier])+'</td></tr>'+
+   '<tr><th>Payment</th><td>'+esc($('#d-pay').selectedOptions[0].text)+'</td></tr><tr><th>Status</th><td>'+(r.status==='complete'?'Complete':r.status==='exempt'?'Not required':r.pct+'% complete')+'</td></tr><tr><th>Next re-verification</th><td>'+esc(fmtD(r.nextReview))+'</td></tr></table>'+
+   (r.tier==='exempt'?'':'<h2>Checks</h2><table class="ck">'+rows+'</table><h2>Red flags and explanations</h2><table class="ck">'+fl+'</table>')+
+   '<table class="sign"><tr><td>Checked by<br><b>'+esc(s.by||'')+'</b></td><td>Reviewed by<br><b>'+esc(s.rev||'')+'</b></td><td>Signature</td></tr></table>'+
+   '<p class="foot">Prepared with the Supplier Verification tool at the-uae-ledger.github.io. Keep this record with the supporting documents at your designated tax records location (Art. 5).</p>';
+}
+
+document.querySelector('[data-panel=one]').addEventListener('input',function(e){
+  if(e.target.dataset.c){checks[e.target.dataset.c]=e.target.checked}
+  if(e.target.dataset.x){expl[e.target.dataset.x]=e.target.value}
+  render();
+});
+document.querySelector('[data-panel=one]').addEventListener('change',function(e){if(e.target.dataset.c){checks[e.target.dataset.c]=e.target.checked;render()}});
+$('#d-print').addEventListener('click',function(){render();window.print()});
+$('#d-reset').addEventListener('click',function(){
+  if(!confirm('Clear this supplier and start again?'))return;
+  checks={};expl={};document.querySelectorAll('[data-panel=one] input:not([type=date]),[data-panel=one] textarea').forEach(function(i){if(i.type==='checkbox')i.checked=false;else i.value=''});
+  $('#d-supply').value=$('#d-past').value='0';$('#d-next').value='0';$('#d-addr').value=$('#d-staff').value='0';$('#d-pay').value='own';$('#d-lic').value='yes';
+  $('#d-flags').dataset.sig='x';$('#d-items').dataset.sig='x';render();$('#d-name').focus();
+});
+render();
+
+// Bulk tiering
+var last=[];
+$('#l-go').addEventListener('click',function(){
+  last=D.parseList($('#l-in').value);
+  if(!last.length){$('#l-out').innerHTML='<p class="dd-warn">Paste at least one line: supplier name, then the two spend figures.</p>';$('#l-csv').hidden=true;return}
+  var c={enhanced:0,standard:0,small:0};last.forEach(function(x){c[x.tier]++});
+  var lab={enhanced:'Over AED 375k',standard:'Over AED 100k',small:'AED 100k or less'};
+  $('#l-out').innerHTML='<div class="dd-sum"><div class="big"><b>'+c.enhanced+'</b><span>enhanced checks</span></div><div class="std"><b>'+c.standard+'</b><span>full checks</span></div><div class="ok"><b>'+c.small+'</b><span>full checks from AED 10k per supply</span></div></div>'+
+   '<div class="dd-tablewrap"><table class="dd-list"><thead><tr><th>Supplier</th><th>Past 12 months</th><th>Next 12 months</th><th>Tier</th><th>What’s needed</th></tr></thead><tbody>'+
+   last.sort(function(a,b){return Math.max(b.past12,b.next12)-Math.max(a.past12,a.next12)}).map(function(x){return '<tr><td>'+esc(x.name)+'</td><td>'+aed(x.past12)+'</td><td>'+aed(x.next12)+'</td><td><span class="pill '+x.tier+'">'+lab[x.tier]+'</span></td><td>'+esc(x.needs)+'</td></tr>'}).join('')+'</tbody></table></div>';
+  $('#l-csv').hidden=false;
+});
+$('#l-csv').addEventListener('click',function(){
+  var q=function(v){return '"'+String(v).replace(/"/g,'""')+'"'};
+  var csv='Supplier,Past 12 months,Next 12 months,Tier,What is needed\n'+last.map(function(x){return [q(x.name),x.past12,x.next12,x.tier,q(x.needs)].join(',')}).join('\n');
+  var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='supplier-tiers.csv';a.click();
+});
+})();
+</script>

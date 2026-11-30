@@ -1,0 +1,52 @@
+---
+layout: default
+title: About
+seo_title: "About The UAE Ledger: How Our UAE Tax Guides Are Made"
+description: "The UAE Ledger publishes plain-English guides and free tools on UAE VAT, Corporate Tax, e-invoicing and audit, each built from the official FTA or Ministry of Finance source."
+permalink: /about/
+---
+{% assign a = site.data.author %}{% assign gcount = site.posts | size %}
+<div class="post about-brand">
+  <h1 class="pagetitle">About The UAE Ledger</h1>
+  <p class="deck">UAE tax rules, explained before they cost you.</p>
+
+  <div class="body">
+    <p>The UAE Ledger turns new FTA and Ministry of Finance decisions, public clarifications and deadlines into short, plain-English guides: what changed, who it affects, and what to do next.</p>
+
+    <h2>What we cover</h2>
+    <ul>
+      <li><strong>VAT:</strong> input tax recovery, supplier verification, returns, refunds and records.</li>
+      <li><strong>Corporate Tax:</strong> Free Zone rules, Tax Groups, Small Business Relief, losses and filing.</li>
+      <li><strong>E-Invoicing:</strong> scope, ASP onboarding, go-live readiness and penalties.</li>
+      <li><strong>Audit:</strong> what auditors test, year-end checks and keeping records ready.</li>
+    </ul>
+    <p>There are {{ gcount }} guides so far. <a href="{{ '/guides/' | relative_url }}">Browse them all</a>.</p>
+
+    <h2>How the guides are made</h2>
+    <ul>
+      <li><strong>Official source first.</strong> Every guide is built from the law, decision, clarification or guide it explains, and names it with a link under the title.</li>
+      <li><strong>Dated and reviewed.</strong> Each guide shows when it was published and when it was last reviewed. When the rules change, the guide is updated.</li>
+      <li><strong>Worked examples.</strong> Where the FTA gives an example, we use it. Any figures we add ourselves are marked as illustrative.</li>
+      <li><strong>Plain English.</strong> No jargon where a normal word works, and a short "What to do now" at the end of each guide.</li>
+    </ul>
+
+    <h2>Free tools</h2>
+    <p>Six tools that run entirely in your browser. Nothing you enter is sent anywhere.</p>
+    <ul>
+      <li><a href="{{ '/compliance-check/' | relative_url }}">Compliance Checker</a>: which obligations apply to a business.</li>
+      <li><a href="{{ '/calculator/' | relative_url }}">Tax Calculator</a>: VAT and Corporate Tax, including Small Business Relief.</li>
+      <li><a href="{{ '/tax-deadlines/' | relative_url }}">Deadline Planner</a>: your next filing dates, into your calendar.</li>
+      <li><a href="{{ '/penalty-calculator/' | relative_url }}">Penalty Estimator</a>: FTA penalties under the 2026 rules.</li>
+      <li><a href="{{ '/supplier-check/' | relative_url }}">Supplier Verification</a>: Decision No. 13 checks and an evidence record.</li>
+      <li><a href="{{ '/gratuity/' | relative_url }}">Gratuity Calculator</a>: end-of-service gratuity and year-end provisions.</li>
+    </ul>
+
+    <h2>Stay up to date</h2>
+    <p>Get new guides by email through the <a href="{{ '/newsletter/' | relative_url }}">newsletter</a>, or follow <a href="{{ a.linkedin }}" target="_blank" rel="noopener">The UAE Ledger on LinkedIn</a>.</p>
+
+    <h2>Questions</h2>
+    <p>Spotted something out of date, or have a question a guide doesn't answer? <a href="{{ '/contact/' | relative_url }}">Send it in</a>. Every message is read and answered.</p>
+
+    <p class="small"><strong>Disclaimer:</strong> The guides and tools are general information for educational purposes. They are not tax, legal or financial advice for any specific business or transaction. Confirm your position with the Federal Tax Authority or a qualified adviser before acting.</p>
+  </div>
+</div>

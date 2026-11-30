@@ -1,0 +1,62 @@
+---
+layout: default
+title: Contact
+seo_title: "Ask a UAE Tax Question"
+description: "Send a question about UAE VAT, Corporate Tax, e-invoicing or audit to The UAE Ledger."
+permalink: /contact/
+---
+{% assign au = site.data.author %}
+<div class="post contact">
+  <h1 class="pagetitle">Ask a question</h1>
+  <p class="deck">Questions about UAE VAT, Corporate Tax, e-invoicing or audit, or feedback on a guide. Every message is read and answered, usually within two working days.</p>
+
+  <form id="cform" class="cform" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="{{ site.web3forms_key }}">
+    <input type="hidden" name="subject" value="New question from the-uae-ledger.github.io">
+    <input type="hidden" name="from_name" value="The UAE Ledger">
+    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="fgrid2">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    </div>
+    <div class="fgrid2">
+      <label><span>Company <span class="opt">(optional)</span></span><input name="company" autocomplete="organization"></label>
+      <label>Topic
+        <select name="topic">
+          <option>VAT</option><option>Corporate Tax</option><option>E-Invoicing</option><option>Audit</option><option>Labour (gratuity)</option><option>Other</option>
+        </select>
+      </label>
+    </div>
+    <fieldset class="need"><legend>What do you need?</legend>
+      <label><input type="radio" name="need" value="General question" checked><span><b>A general question</b><small>How a rule works or applies</small></span></label>
+      <label><input type="radio" name="need" value="FTA letter, audit or penalty"><span><b>FTA letter, audit or penalty</b><small>A request, query or penalty to respond to</small></span></label>
+      <label><input type="radio" name="need" value="Help with compliance work"><span><b>Help with compliance work</b><small>Registration, filing, e-invoicing or audit prep</small></span></label>
+      <label><input type="radio" name="need" value="Feedback on a guide"><span><b>Feedback on a guide</b><small>A correction or a topic to cover</small></span></label>
+    </fieldset>
+    <label>Your question<textarea name="message" rows="7" required placeholder="Give the key facts: the type of business, the transaction, the dates and amounts involved."></textarea></label>
+    <p class="small">Please don't include TRNs, bank details or other confidential information. A reply is general information, not formal advice.</p>
+    <div class="csend"><button class="btn" type="submit">Send message</button><span class="reply"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm1 5h-2v6l5 3 1-1.7-4-2.3V7z"/></svg>Personal reply within 2 working days</span></div>
+    <p id="cstatus" class="cstatus" role="status" aria-live="polite"></p>
+  </form>
+
+  <p class="small alt">Prefer LinkedIn? <a href="{{ au.linkedin }}" target="_blank" rel="noopener">Message The UAE Ledger page</a>.</p>
+</div>
+<script>
+(function(){
+var f=document.getElementById('cform'),s=document.getElementById('cstatus'),b=f.querySelector('button');
+f.addEventListener('submit',function(e){
+  e.preventDefault();
+  if(f.botcheck.checked)return;
+  b.disabled=true;b.textContent='Sending…';s.className='cstatus';s.textContent='';
+  var data=Object.fromEntries(new FormData(f));data.subject='['+(data.need||'Question')+'] '+(data.topic||'')+' | the-uae-ledger.github.io';
+  fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
+   .then(function(r){return r.json()})
+   .then(function(j){
+     if(j.success){f.reset();s.className='cstatus ok';s.textContent='Thanks, your message has been sent. I’ll reply by email.'}
+     else{throw new Error(j.message||'error')}
+   })
+   .catch(function(){s.className='cstatus bad';s.innerHTML='Sorry, that didn’t send. Please try again, or message us on <a href="{{ au.linkedin }}">LinkedIn</a>.'})
+   .finally(function(){b.disabled=false;b.textContent='Send message'});
+});
+})();
+</script>
