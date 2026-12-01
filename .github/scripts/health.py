@@ -91,3 +91,4 @@ print(f"Pages checked: {len(urls)} | internal links: {len(internal)} | external 
 print(f"ISSUES ({len(issues)}):"); [print("  -", i) for i in issues]
 print(f"WARNINGS ({len(warns)}):"); [print("  -", w) for w in warns]
 print(f"SLOW (>3s) ({len(slow)}):"); [print("  -", s) for s in slow]
+sys.exit(1 if issues else 0)
