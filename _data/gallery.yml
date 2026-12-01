@@ -159,3 +159,11 @@
   caption: "VAT Group members: group TRN on the invoice, member TIN and Peppol ID on the network"
   topic: "E-Invoicing"
   post: /guides/uae-e-invoicing-vat-group-trn-tin-onboarding/
+- image: /assets/images/tax-groups/tga-audit.webp
+  caption: "What changed for Tax Group audits in 2025"
+  topic: "Corporate Tax"
+  post: /guides/uae-tax-group-one-return-one-more-audit/
+- image: /assets/images/tax-groups/tga-checklist.webp
+  caption: "Six checks before you form a Tax Group"
+  topic: "Corporate Tax"
+  post: /guides/uae-tax-group-one-return-one-more-audit/

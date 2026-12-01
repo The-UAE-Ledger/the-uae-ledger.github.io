@@ -47,7 +47,7 @@ There's no cap on the number of members. Each company can be in only one Tax Gro
 **What you give up:**
 - **One 0% band, not several.** The 0% rate applies to the first AED 375,000 of the *group's* Taxable Income, however many companies are in it. Five companies filing separately each get their own band.
 - **Small Business Relief is tested on the group.** The AED 3 million revenue test applies to the group's combined revenue.
-- **An extra audit.** The Aggregated Financial Statements need a special purpose audit every year (Part 4).
+- **An extra audit.** The Aggregated Financial Statements need a special purpose audit every year, whatever the group's revenue (Part 4, and [why that can tip the decision]({% post_url 2026-12-01-uae-tax-group-one-return-one-more-audit %})).
 
 The decision usually comes down to whether the pooled losses and eliminated intra-group charges are worth more than the extra 0% bands you give up, plus the cost of the audit.
 
