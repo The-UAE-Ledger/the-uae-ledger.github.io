@@ -83,4 +83,4 @@ The decisions require e-invoices and credit notes to be issued and transmitted *
 - **Agree a rejection process** with your ASP: who sees the failure, who fixes it, and how fast.
 - **Keep sending PDF tax invoices** to customers who aren't live yet.
 
-**Sources:** [UAE Electronic Invoicing Guidelines v2.1](https://mof.gov.ae/einvoicing/) (Ministry of Finance, 25 November 2026), Chapter 5, Sections 2, 3, 6, 10 and 12, and Appendix 6; [UAE Electronic Invoice Mandatory Fields v1.0](https://mof.gov.ae/wp-content/uploads/2026/02/UAE-Electronic-Invoice-mandatory-fields_V-1.0-23Feb2026.pdf).
+**Sources:** [UAE Electronic Invoicing Guidelines v2.1](https://mof.gov.ae/einvoicing/) (Ministry of Finance, 25 November 2026), Chapter 5, Sections 2, 3, 6, 10 and 12, and Appendix 6; [UAE Electronic Invoice Mandatory Fields v1.0](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoice-Mandatory-Field-Requirements.pdf).

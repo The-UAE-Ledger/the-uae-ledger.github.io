@@ -1,6 +1,6 @@
 import json, re, sys, time, urllib.request, urllib.error
 from html.parser import HTMLParser
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin, urlparse, quote
 BASE = "https://camelvinjose.com"
 UA = {"User-Agent": "Mozilla/5.0 (UAE Ledger health check)"}
 def get(url, method="GET", follow=True):
@@ -23,7 +23,7 @@ class P(HTMLParser):
         if tag == "a" and a.get("href"): s.links.append(a["href"])
         if tag == "img":
             if a.get("src"): s.imgs.append(a["src"])
-            if not a.get("alt"): s.noalt += 1
+            if "alt" not in a: s.noalt += 1
         if tag == "title": s._t = True
         if tag == "h1": s.h1 += 1
         if tag == "link" and a.get("rel") == "canonical": s.canon = a.get("href")
@@ -61,7 +61,7 @@ for u in urls:
         pass
     if re.search(rb"(?i)melvin(?!jose\.com|joseuae)", re.sub(rb"(?i)camelvinjose", b"", body)): issues.append(f"{u}: mentions 'Melvin'")
     for h in p.links + p.imgs:
-        full = urljoin(u, h).split("#")[0]
+        full = quote(urljoin(u, h).split("#")[0], safe=":/?=&%~+@,;")
         if full.startswith(("mailto:", "tel:", "javascript:")) or not full.startswith("http"): continue
         links.setdefault(full, u)
 for t, us in titles.items():
@@ -73,7 +73,7 @@ for l in internal:
     st, *_ = get(l, "HEAD")
     if st != 200: issues.append(f"Broken internal link {l} (HTTP {st}) on {links[l]}")
 for l in external:
-    if "linkedin.com" in l: continue
+    if "linkedin.com" in l or "substack.com" in l: continue
     st, *_ = get(l, "HEAD")
     if st in (405, 403, 0): st, *_ = get(l)
     if st >= 400 or st == 0: warns.append(f"External link {l} -> HTTP {st} (on {links[l]})")

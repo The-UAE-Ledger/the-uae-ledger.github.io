@@ -6,6 +6,7 @@ date: 2026-11-21 09:00:00 +0400
 seo_title: "Qualifying Free Zone Person (QFZP) Conditions in the UAE"
 topic: "Corporate Tax"
 description: "The six conditions to be a Qualifying Free Zone Person and get 0% UAE Corporate Tax, the qualifying and excluded activities under Ministerial Decision 229 of 2025, the de minimis test, and the five-year cost of failing."
+meta_description: "The six conditions to be a Qualifying Free Zone Person and pay 0% UAE Corporate Tax, the activities under Decision 229 of 2025, and the cost of failing."
 based_on: "Ministerial Decision No. 229 of 2025"
 based_on_date: "issued 28 August 2025, effective from 1 June 2023"
 based_on_url: "https://mof.gov.ae/wp-content/uploads/2025/09/EN-Ministerial-Decision-No.-229-of-2025-Regarding-Qualifying-Activities-and-Excluded-Activities.pdf"

@@ -1,6 +1,6 @@
 {% assign a = site.data.author %}
 {% if page.url == '/' %}{% assign pt = site.title | append: ': UAE VAT & Corporate Tax Guides' %}{% elsif page.layout == 'post' %}{% assign pt = page.seo_title | default: page.title %}{% elsif page.seo_title %}{% assign pt = page.seo_title | append: ' | ' | append: site.title %}{% elsif page.title %}{% assign pt = page.title | append: ' | ' | append: site.title %}{% else %}{% assign pt = site.title %}{% endif %}
-{% assign pd = page.description | default: site.description %}
+{% assign pd = page.meta_description | default: page.description | default: site.description %}
 {% assign cu = page.url | absolute_url %}
 {% if page.image %}{% assign oi = page.image | absolute_url %}{% assign ow = 1200 %}{% assign oh = 675 %}{% else %}{% assign oi = '/assets/og-default.png' | absolute_url %}{% assign ow = 1200 %}{% assign oh = 630 %}{% endif %}
 {% if page.layout == 'post' %}{% assign ot = page.title %}{% else %}{% assign ot = pt %}{% endif %}

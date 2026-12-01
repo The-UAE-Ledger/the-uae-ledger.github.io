@@ -4,6 +4,7 @@ date: 2026-11-27 11:00:00 +0400
 seo_title: "UAE Small Business Relief Extended to 2029: Who Qualifies"
 topic: "Corporate Tax"
 description: "UAE Small Business Relief now applies to tax periods ending by 31 December 2029. The AED 3 million test across every earlier period, who is excluded, what you give up by electing, and how to claim it."
+meta_description: "UAE Small Business Relief now runs to 31 December 2029. How the AED 3 million test works, who is excluded, what you give up and how to claim it."
 based_on: "Ministerial Decision No. 131 of 2026"
 based_on_date: "announced 7 August 2026, amending Ministerial Decision No. 73 of 2023"
 based_on_url: "https://mof.gov.ae/en/news/ministry-of-finance-announces-extension-of-small-business-relief-for-corporate-tax-purposes-until-31-december-2029/"

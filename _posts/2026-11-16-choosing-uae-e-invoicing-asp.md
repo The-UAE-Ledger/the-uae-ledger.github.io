@@ -6,7 +6,7 @@ topic: "E-Invoicing"
 description: "How to choose a UAE e-invoicing Accredited Service Provider: the Ministry of Finance's selection criteria, contract points to check, and the onboarding steps."
 based_on: "MoF Considerations for Selecting an Accredited Service Provider v1.0"
 based_on_date: "Ministry of Finance, February 2026"
-based_on_url: "https://mof.gov.ae/wp-content/uploads/2026/02/Considerations-for-selecting-an-Accredited-Service-Provider_V-1.0-23Feb2024.pdf"
+based_on_url: "https://mof.gov.ae/wp-content/uploads/2026/10/Considerations-for-selecting-an-Accredited-Service-Provider.pdf"
 reviewed: 2026-11-16
 image: /assets/images/e-invoicing/ei-asp-cover.png
 tldr: "A UAE business must appoint one accredited ASP for both sending and receiving e-invoices and onboard through EmaraTax. The Ministry of Finance says to check experience, the product, ERP integration, security and data location, support and uptime, and price. Contracts should also cover archive access and export, switching, rejection handling and data-change notices."
@@ -74,4 +74,4 @@ The guidelines set out the path:
 - Ask for 2 UAE client references of your size.
 - Compare the **total 3-year cost**, not the per-invoice price.
 
-**Sources:** [Considerations for Selecting an Accredited Service Provider v1.0](https://mof.gov.ae/wp-content/uploads/2026/02/Considerations-for-selecting-an-Accredited-Service-Provider_V-1.0-23Feb2024.pdf) (Ministry of Finance, 23 February 2026); [UAE Electronic Invoicing Guidelines v2.0](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf), Sections 5.4, 6.1, 9 and Appendix 1; [MoF list of accredited ASPs](https://mof.gov.ae/en/about-ministry/mof-initiatives/einvoicing/pre-approved-einvoicing-service-providers) (checked 16 November 2026).
+**Sources:** [Considerations for Selecting an Accredited Service Provider v1.0](https://mof.gov.ae/wp-content/uploads/2026/10/Considerations-for-selecting-an-Accredited-Service-Provider.pdf) (Ministry of Finance, 23 February 2026); [UAE Electronic Invoicing Guidelines v2.0](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf), Sections 5.4, 6.1, 9 and Appendix 1; [MoF list of accredited ASPs](https://mof.gov.ae/en/about-ministry/mof-initiatives/einvoicing/pre-approved-einvoicing-service-providers) (checked 16 November 2026).

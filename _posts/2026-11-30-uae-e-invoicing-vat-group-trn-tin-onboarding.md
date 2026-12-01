@@ -4,6 +4,7 @@ date: 2026-11-30 12:30:00 +0400
 seo_title: "UAE E-Invoicing for VAT Group Members: TRN vs TIN, Peppol ID, Tally Onboarding"
 topic: "E-Invoicing"
 description: "For UAE e-invoicing, a VAT Group member uses the group TRN on the invoice but its own TIN and Peppol ID. What to enter, a worked example, and how to onboard each member, including in TallyPrime."
+meta_description: "UAE e-invoicing for VAT Groups: the group TRN goes on the invoice, but each member uses its own TIN and Peppol ID. What to enter, including in TallyPrime."
 based_on: "UAE Electronic Invoicing Guidelines and MoF e-invoicing FAQ"
 based_on_date: "Ministry of Finance, 2026"
 based_on_url: "https://mof.gov.ae/einvoicing/"

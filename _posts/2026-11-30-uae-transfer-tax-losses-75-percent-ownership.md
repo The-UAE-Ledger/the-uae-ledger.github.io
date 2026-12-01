@@ -4,6 +4,7 @@ date: 2026-11-30 10:00:00 +0400
 seo_title: "Transfer of Tax Losses in the UAE: 75% Ownership Test (CTP013, CTP014)"
 topic: "Corporate Tax"
 description: "FTA clarifications CTP013 and CTP014 on transferring Corporate Tax losses between UAE companies: one owner must hold 75% of both, owners can't be added together, and the 75% must hold from the first day of the loss year."
+meta_description: "FTA clarifications CTP013 and CTP014: to move a tax loss between UAE companies, one owner must hold 75% of both from day one of the loss year."
 based_on: "FTA Public Clarifications CTP013 and CTP014"
 based_on_date: "November 2026"
 reviewed: 2026-11-30
