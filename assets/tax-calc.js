@@ -293,31 +293,31 @@
    * or "months" (calendar months). Calendar results that land on a non-business day move to the next business day
    * (Tax Procedures Law Art. 49(2)). Sources are shown to the user with each result. */
   var EVENTS = {
-    "vat-reg": { group: "Registration", label: "VAT registration (mandatory)", trigger: "Date you became required to register", n: 30, unit: "days",
+    "vat-reg": { pen: "reg", tax: "vat", group: "Registration", label: "VAT registration (mandatory)", trigger: "Date you became required to register", n: 30, unit: "days",
       rule: "Apply within 30 days of becoming required to register.", src: "FTA: VAT Registration", url: "https://www.tax.gov.ae/en/services/vat.registration.aspx",
       penalty: "Late registration: AED 10,000 (Cabinet Decision No. 40 of 2017, as amended)." },
-    "ct-reg-new": { group: "Registration", label: "Corporate Tax registration: UAE company set up on or after 1 March 2024", trigger: "Date of incorporation or establishment", n: 3, unit: "months",
+    "ct-reg-new": { pen: "reg", tax: "ct", group: "Registration", label: "Corporate Tax registration: UAE company set up on or after 1 March 2024", trigger: "Date of incorporation or establishment", n: 3, unit: "months",
       rule: "Apply within three months from the date of incorporation, establishment or recognition (FTA Decision No. 3 of 2024).", src: "FTA: Corporate Tax registration timelines", url: "https://tax.gov.ae/en/media.centre/news/federal.tax.authority.issues.public.clarification.on.registration.timelines.for.taxable.persons.for.corporate.tax.aspx",
       penalty: "Late registration attracts an administrative penalty." },
-    "ct-reg-nexus": { group: "Registration", label: "Corporate Tax registration: non-resident company with a UAE nexus", trigger: "Date the UAE nexus was established", n: 3, unit: "months",
+    "ct-reg-nexus": { pen: "reg", tax: "ct", group: "Registration", label: "Corporate Tax registration: non-resident company with a UAE nexus", trigger: "Date the UAE nexus was established", n: 3, unit: "months",
       rule: "Apply within three months from the date of establishing a nexus in the UAE (FTA Decision No. 3 of 2024).", src: "FTA: Corporate Tax registration timelines", url: "https://tax.gov.ae/en/media.centre/news/federal.tax.authority.issues.public.clarification.on.registration.timelines.for.taxable.persons.for.corporate.tax.aspx",
       penalty: "Late registration attracts an administrative penalty." },
-    "vat-dereg": { group: "Deregistration", label: "VAT deregistration (mandatory)", trigger: "Date the obligation to deregister started", n: 20, unit: "bd",
+    "vat-dereg": { pen: "dereg", tax: "vat", group: "Deregistration", label: "VAT deregistration (mandatory)", trigger: "Date the obligation to deregister started", n: 20, unit: "bd",
       rule: "Where deregistration is mandatory, apply within 20 business days from the date the obligation started.", src: "FTA: VAT Deregistration", url: "https://www.tax.gov.ae/en/services/vat.deregistration.aspx",
       penalty: "Late application: AED 1,000, then AED 1,000 on the same date each month, up to AED 10,000 (Cabinet Decision No. 40 of 2017, as amended by Cabinet Decision No. 129 of 2025)." },
-    "ct-dereg": { group: "Deregistration", label: "Corporate Tax deregistration", trigger: "Date of cessation, dissolution or liquidation", n: 3, unit: "months",
+    "ct-dereg": { pen: "dereg", tax: "ct", group: "Deregistration", label: "Corporate Tax deregistration", trigger: "Date of cessation, dissolution or liquidation", n: 3, unit: "months",
       rule: "Apply within three months of the date business ceases, or the entity is dissolved or liquidated (FTA Decision No. 6 of 2023).", src: "Corporate Tax Law, Article 52; FTA Decision No. 6 of 2023", url: "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx",
       penalty: "Late application attracts an administrative penalty." },
-    "record": { group: "Changes and corrections", label: "Update your tax record after a change", trigger: "Date of the change (name, address, activity, licence, legal form…)", n: 20, unit: "bd",
+    "record": { pen: "changes", tax: "vat", group: "Changes and corrections", label: "Update your tax record after a change", trigger: "Date of the change (name, address, activity, licence, legal form…)", n: 20, unit: "bd",
       rule: "Submit a Tax Records Amendment within 20 business days of any change in the information registered with the FTA.", src: "FTA: Tax Records Amendment", url: "https://www.tax.gov.ae/en/services/tax.records.amendment.2023.aspx",
       penalty: "Late notification attracts an administrative penalty." },
-    "vd": { group: "Changes and corrections", label: "Voluntary disclosure of an error (where one is required)", trigger: "Date you became aware of the error", n: 20, unit: "bd",
+    "vd": { pen: "vd", group: "Changes and corrections", label: "Voluntary disclosure of an error (where one is required)", trigger: "Date you became aware of the error", n: 20, unit: "bd",
       rule: "Where a voluntary disclosure is required, submit it within 20 business days of becoming aware of the error (Executive Regulation of the Tax Procedures Law, as amended).", src: "Cabinet Decision No. 74 of 2023, as amended by Cabinet Decision No. 17 of 2026", url: "https://mof.gov.ae/wp-content/uploads/2023/07/Cabinet-Decision-No-74-of-2023-On-Executive-Regulations-of-Federal-Decree-Law-No.-28-of-2023-Tax-Procedures-Law.pdf",
       penalty: "Whether a disclosure is required depends on the error and the amount. Late or missing disclosures attract penalties." },
-    "recon": { group: "Disputes", label: "Reconsideration request to the FTA", trigger: "Date you were notified of the FTA decision", n: 40, unit: "bd",
+    "recon": { pen: "none", group: "Disputes", label: "Reconsideration request to the FTA", trigger: "Date you were notified of the FTA decision", n: 40, unit: "bd",
       rule: "Submit the reconsideration request within 40 business days of the FTA decision.", src: "FTA: Reconsideration Request", url: "https://tax.gov.ae/en/services/reconsideration.request.aspx",
       penalty: "After the deadline, the decision can no longer be challenged by reconsideration." },
-    "tdrc": { group: "Disputes", label: "Objection to the Tax Disputes Resolution Committee", trigger: "Date you were notified of the FTA's reconsideration decision", n: 40, unit: "bd",
+    "tdrc": { pen: "none", group: "Disputes", label: "Objection to the Tax Disputes Resolution Committee", trigger: "Date you were notified of the FTA's reconsideration decision", n: 40, unit: "bd",
       rule: "Object to the Tax Disputes Resolution Committee within 40 business days of being notified of the FTA's decision on your reconsideration request.", src: "FTA: new reconsideration and objection procedures", url: "https://tax.gov.ae/en/media.centre/events/fta.begins.implementing.new.procedures.for.applications.requesting.reconsideration.and.objections.of.decisions.aspx",
       penalty: "A reconsideration request must have been made first." }
   };
@@ -336,6 +336,19 @@
     return { key: key, event: e, trigger: triggerISO, due: fmtDate(due), daysLeft: left, passed: left < 0, how: how, skipped: skipped,
              holidaysCovered: covered, usesExpected: expected, moved: moved, why: why, original: original ? fmtDate(original) : null };
   }
+
+  /* Estimated penalty if the application is made on submitISO. Uses the penalty functions above. */
+  function eventPenalty(key, dueISO, submitISO) {
+    var e = EVENTS[key]; if (!e) return null;
+    if (submitISO <= dueISO) return { late: false, total: 0, lines: [], notes: ["On time: no late-application penalty."] };
+    var r;
+    if (e.pen === "reg") r = fixedPenalty("lateRegistration", e.tax, false);
+    else if (e.pen === "dereg") r = lateDeregistration(dueISO, submitISO);
+    else if (e.pen === "changes") { r = fixedPenalty("changes", e.tax, false); r.notes = ["AED 5,000 if it is a repeat within 24 months. The same amounts apply to Corporate Tax records."]; }
+    else if (e.pen === "vd") return { late: true, total: null, lines: [], notes: ["The penalty depends on the tax difference and how many months have passed, so it can't be shown from dates alone. Use the Penalty Estimator."] };
+    else return { late: true, total: null, lines: [], notes: ["There is no money penalty, but once this deadline passes you generally lose the right to file, and the decision stands."] };
+    r.late = true; return r;
+  }
   function ics(items, calName) {
     function d8(s) { return s.replace(/-/g, ""); }
     function esc(t) { return String(t).replace(/\\/g, "\\\\").replace(/[,;]/g, function (m) { return "\\" + m; }).replace(/\n/g, "\\n"); }
@@ -351,5 +364,5 @@
            corporateTax: corporateTax, monthsOrPart: monthsOrPart, parseDate: parseDate, fmtDate: fmtDate,
            addBusinessDays: addBusinessDays, addBusinessDaysDetail: addBusinessDaysDetail, isBusinessDay: isBusinessDay, HOLIDAYS: HOLIDAYS, latePayment: latePayment, lateFiling: lateFiling,
            voluntaryDisclosure: voluntaryDisclosure, auditFinding: auditFinding, fixedPenalty: fixedPenalty,
-           lateDeregistration: lateDeregistration, rollForward: rollForward, ctReturnDue: ctReturnDue, vatDue: vatDue, deadlines: deadlines, ics: ics, EVENTS: EVENTS, eventDeadline: eventDeadline };
+           lateDeregistration: lateDeregistration, rollForward: rollForward, ctReturnDue: ctReturnDue, vatDue: vatDue, deadlines: deadlines, ics: ics, EVENTS: EVENTS, eventDeadline: eventDeadline, eventPenalty: eventPenalty };
 });

@@ -1,0 +1,97 @@
+---
+layout: default
+app: true
+title: Event Deadline Calculator
+permalink: /event-deadlines/
+seo_title: "UAE Tax Event Deadline Calculator: Registration, Deregistration, Disputes"
+description: "Deadlines that start from an event: VAT and Corporate Tax registration and deregistration, tax record changes and disputes, counted in UAE business days, with the penalty if late."
+---
+<h1 class="pagetitle">Event Deadline Calculator</h1>
+<p class="deck">Registration, deregistration, record changes and disputes all run from a trigger date. Pick what happened and when, and see the deadline, how it was counted, and what it costs if the application goes in late.</p>
+<p class="jump">Looking for your regular return dates? Use the <a href="{{ '/tax-deadlines/' | relative_url }}">Deadline Planner</a>.</p>
+
+<div class="calc ev">
+  <div class="fgrid2">
+    <div><label for="e-type">What happened?</label><select id="e-type"></select></div>
+    <div><label for="e-date" id="e-date-l">Trigger date</label><input type="date" id="e-date"></div>
+  </div>
+  <div id="e-out" aria-live="polite"></div>
+  <div id="e-pen" class="ev-pen" hidden>
+    <h2 class="dl-h">Estimated penalty</h2>
+    <div><label for="e-sub">If the application is submitted on</label><input type="date" id="e-sub"></div>
+    <div id="e-pen-out" aria-live="polite"></div>
+  </div>
+  <div class="dd-actions"><button type="button" class="btn" id="e-ics">Add to calendar (.ics)</button></div>
+  <p class="note">Business days exclude Saturdays, Sundays and UAE federal public holidays, and the count starts the day after the trigger date. Deadlines in calendar days or months that land on a non-business day move to the next business day (Tax Procedures Law, Article 49). Holidays are built in for 2026 and 2027; Islamic holidays in 2027 are expected dates. Penalties are estimates under the rules in force from 14 April 2026; the FTA's assessment is what counts. Getting the trigger date right is the hard part: if you're unsure which date applies, check it before you rely on the result.</p>
+</div>
+
+<section class="hsec body" style="margin-top:2.5rem">
+  <h2>The rules behind the dates</h2>
+  <table>
+    <thead><tr><th>Event</th><th>Deadline</th><th>If late</th></tr></thead>
+    <tbody>
+      <tr><td>VAT registration (mandatory)</td><td>Within 30 days of becoming required to register</td><td>AED 10,000</td></tr>
+      <tr><td>Corporate Tax registration, UAE company set up on or after 1 March 2024</td><td>Within 3 months of incorporation or establishment</td><td>AED 10,000 (waiver available in some cases)</td></tr>
+      <tr><td>Corporate Tax registration, non-resident with a UAE nexus</td><td>Within 3 months of the nexus starting</td><td>AED 10,000 (waiver available in some cases)</td></tr>
+      <tr><td>VAT deregistration (mandatory)</td><td>Within 20 business days of the obligation starting</td><td>AED 1,000, then AED 1,000 a month, up to AED 10,000</td></tr>
+      <tr><td>Corporate Tax deregistration</td><td>Within 3 months of cessation, dissolution or liquidation</td><td>AED 1,000, then AED 1,000 a month, up to AED 10,000</td></tr>
+      <tr><td>Tax record amendment</td><td>Within 20 business days of the change</td><td>AED 1,000; AED 5,000 if repeated within 24 months</td></tr>
+      <tr><td>Voluntary disclosure (where required)</td><td>Within 20 business days of becoming aware of the error</td><td>Depends on the tax difference</td></tr>
+      <tr><td>Reconsideration request</td><td>Within 40 business days of the FTA decision</td><td>No fine; the right to challenge is generally lost</td></tr>
+      <tr><td>Objection to the Tax Disputes Resolution Committee</td><td>Within 40 business days of the reconsideration decision</td><td>No fine; the right to object is generally lost</td></tr>
+      <tr><td>Any deadline on a weekend or public holiday</td><td>Moves to the next business day</td><td></td></tr>
+    </tbody>
+  </table>
+  <p>Need a penalty that depends on an amount, like late payment or a voluntary disclosure? The <a href="{{ '/penalty-calculator/' | relative_url }}">Penalty Estimator</a> works it out.</p>
+</section>
+
+<script src="{{ '/assets/tax-calc.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+<script>
+(function(){
+var T=window.TaxCalc,$=function(s){return document.querySelector(s)},E=T.EVENTS;
+var today=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10),cur=null;
+var fmt=function(iso){return new Date(iso+'T00:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long',year:'numeric'})};
+var sh=function(iso){return new Date(iso+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'})};
+var aed=function(n){return 'AED '+Number(n).toLocaleString('en-AE')};
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+var groups={};Object.keys(E).forEach(function(k){(groups[E[k].group]=groups[E[k].group]||[]).push(k)});
+Object.keys(groups).forEach(function(g){var og=document.createElement('optgroup');og.label=g;groups[g].forEach(function(k){var o=document.createElement('option');o.value=k;o.textContent=E[k].label;og.appendChild(o)});$('#e-type').appendChild(og)});
+$('#e-date').value=today;$('#e-sub').value=today;
+try{var sv=JSON.parse(localStorage.getItem('ev')||'null');if(sv&&E[sv.t]){$('#e-type').value=sv.t;if(sv.d)$('#e-date').value=sv.d}}catch(e){}
+var q=new URLSearchParams(location.search);if(E[q.get('event')])$('#e-type').value=q.get('event');if(/^\d{4}-\d\d-\d\d$/.test(q.get('date')||''))$('#e-date').value=q.get('date');
+function penalty(){
+  if(!cur){$('#e-pen').hidden=true;return}
+  var sub=$('#e-sub').value||today;$('#e-pen').hidden=false;
+  var p=T.eventPenalty(cur.key,cur.due,sub),h;
+  if(!p.late)h='<p class="ev-pen-total ok">No penalty</p><p class="ev-how">Submitted on '+esc(fmt(sub))+', on or before the deadline of '+esc(fmt(cur.due))+'.</p>';
+  else if(p.total==null)h='<p class="ev-pen-total">'+(cur.event.pen==='vd'?'Depends on the amount':'No fine')+'</p><p class="ev-how">'+esc(p.notes.join(' '))+(cur.event.pen==='vd'?' <a href="{{ '/penalty-calculator/' | relative_url }}">Penalty Estimator →</a>':'')+'</p>';
+  else h='<p class="ev-pen-total bad">'+aed(p.total)+'</p><p class="ev-how">If submitted on '+esc(fmt(sub))+', '+Math.round((T.parseDate(sub)-T.parseDate(cur.due))/864e5)+' days after the deadline.</p>'
+    +p.lines.map(function(l){return '<p class="ev-how">'+esc(l.label)+': <b>'+aed(l.amount)+'</b><br><small>'+esc(l.basis)+'</small></p>'}).join('')
+    +(p.notes.length?'<p class="ev-how">'+esc(p.notes.join(' '))+'</p>':'')
+    +(cur.event.pen==='dereg'&&p.total<10000?'<p class="ev-how">Each further month adds AED 1,000 until the AED 10,000 cap, so applying now stops it growing.</p>':'');
+  $('#e-pen-out').innerHTML=h;
+}
+function render(){
+  var k=$('#e-type').value,d=$('#e-date').value,e=E[k];$('#e-date-l').textContent=e.trigger;
+  try{localStorage.setItem('ev',JSON.stringify({t:k,d:d}))}catch(x){}
+  if(!d){$('#e-out').innerHTML='';cur=null;$('#e-ics').hidden=true;penalty();return}
+  var r=T.eventDeadline(k,d,today);cur=r;
+  var when=r.passed?'<span class="dl-when bad">Passed '+(-r.daysLeft)+' day'+(r.daysLeft===-1?'':'s')+' ago</span>':r.daysLeft===0?'<span class="dl-when bad">Today</span>':'<span class="dl-when'+(r.daysLeft<=10?' soon':'')+'">in '+r.daysLeft+' day'+(r.daysLeft===1?'':'s')+'</span>';
+  var notes=[];
+  if(r.skipped.length)notes.push('Public holidays skipped: '+r.skipped.map(function(h){return sh(h.date)+' ('+esc(h.name)+(h.status==='expected'?', expected':'')+')'}).join(', ')+'.');
+  if(r.moved)notes.push('The deadline would fall on '+esc(fmt(r.original))+' ('+esc(r.why.filter(function(v,i,a){return a.indexOf(v)===i}).join(', '))+'), so it moves to the next business day.');
+  if(!r.holidaysCovered)notes.push('Public holidays outside 2026–2027 are not built in, so only weekends were skipped. Check the result against the announced holidays.');
+  $('#e-out').innerHTML='<div class="ev-res'+(r.passed?' passed':'')+'"><div class="dl-date"><b>'+esc(fmt(r.due))+'</b>'+when+'</div>'
+    +'<p class="ev-rule">'+esc(e.rule)+'</p>'
+    +'<p class="ev-how"><b>How it was counted:</b> '+esc(r.how)+', from '+esc(fmt(d))+'.</p>'
+    +(notes.length?'<p class="ev-how">'+notes.join(' ')+'</p>':'')
+    +'<p class="ev-src">Source: <a href="'+e.url+'" target="_blank" rel="noopener">'+esc(e.src)+'</a></p></div>';
+  $('#e-ics').hidden=r.passed;
+  penalty();
+}
+var box=document.querySelector('.ev');box.addEventListener('change',render);box.addEventListener('input',render);
+$('#e-ics').addEventListener('click',function(){if(!cur)return;var x={due:cur.due,kind:'event',title:cur.event.label,detail:cur.event.rule+' Trigger date: '+cur.trigger+'. Source: '+cur.event.src};
+  var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([T.ics([x],'UAE tax deadlines')],{type:'text/calendar'}));a.download='uae-tax-deadline.ics';document.body.appendChild(a);a.click();a.remove();});
+render();
+})();
+</script>

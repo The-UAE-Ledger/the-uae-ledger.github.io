@@ -7,6 +7,9 @@
 - name: Deadline Planner
   url: /tax-deadlines/
   short: Holiday-adjusted filing dates, into your calendar
+- name: Event Deadline Calculator
+  url: /event-deadlines/
+  short: Registration, deregistration and dispute deadlines, with the penalty if late
 - name: Penalty Estimator
   url: /penalty-calculator/
   short: FTA penalties, disclosure vs audit
