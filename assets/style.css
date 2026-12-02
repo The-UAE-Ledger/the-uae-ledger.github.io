@@ -651,3 +651,8 @@ html{overflow-x:clip}
 
 .brand .bm{height:32px;width:auto;display:block}.brand .bm-d{display:none}:root[data-theme=dark] .brand .bm-l{display:none}:root[data-theme=dark] .brand .bm-d{display:block}
 .li-grid.el-two:has(> :only-child){grid-template-columns:minmax(0,560px)}
+
+.nl{white-space:nowrap}
+.howcases h2{font-size:1.35rem;margin:0 0 .8rem}
+.howcases ul{padding-left:1.2rem;margin:0 0 1rem}
+.howcases li{margin:.45rem 0;line-height:1.55}
