@@ -13,7 +13,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-{% assign u = page.url %}{% assign sec = '' %}{% if page.layout == 'post' or page.layout == 'topic' or u == '/guides/' %}{% assign sec = 'guides' %}{% elsif page.app or u == '/tools/' or u == '/policy-template/' %}{% assign sec = 'tools' %}{% elsif u == '/faq/' %}{% assign sec = 'faq' %}{% elsif u == '/about/' %}{% assign sec = 'about' %}{% endif %}
+{% assign u = page.url %}{% assign sec = '' %}{% if page.case %}{% assign sec = 'practice' %}{% elsif page.layout == 'post' or page.layout == 'topic' or u == '/guides/' %}{% assign sec = 'guides' %}{% elsif page.app or u == '/tools/' or u == '/policy-template/' %}{% assign sec = 'tools' %}{% elsif u == '/faq/' %}{% assign sec = 'faq' %}{% elsif u == '/from-practice/' or page.case %}{% assign sec = 'practice' %}{% elsif u == '/about/' %}{% assign sec = 'about' %}{% endif %}
 <header class="top" id="top"><div class="wrap">
   <a class="brand" href="{{ '/' | relative_url }}"><img class="bm bm-l" src="{{ '/assets/brand/mark.svg' | relative_url }}" alt="" width="49" height="32"><img class="bm bm-d" src="{{ '/assets/brand/mark-dark.svg' | relative_url }}" alt="" width="49" height="32">{{ site.title | escape }}</a>
   <nav class="mainnav" id="mainnav" aria-label="Main">
@@ -31,6 +31,7 @@
         <div class="ddf"><a href="{{ '/tools/' | relative_url }}">All tools →</a><a href="{{ '/policy-template/' | relative_url }}">Free policy template →</a></div>
       </div>
     </div>
+    <a class="nl{% if sec == 'practice' %} on{% endif %}" href="{{ '/from-practice/' | relative_url }}">From practice</a>
     <a class="nl{% if sec == 'faq' %} on{% endif %}" href="{{ '/faq/' | relative_url }}">FAQ</a>
     <a class="nl{% if sec == 'about' %} on{% endif %}" href="{{ '/about/' | relative_url }}">About</a>
     <div class="mextra"><a href="{{ '/follow/' | relative_url }}">Follow by email or RSS</a>{% if site.newsletter_url and site.newsletter_url != "" %}<a href="{{ site.newsletter_url }}" rel="noopener">Newsletter</a>{% endif %}<a class="btn" href="{{ '/contact/' | relative_url }}">Ask a question</a></div>
@@ -61,7 +62,7 @@
     </div>
     <div><h4>Topics</h4><ul>{% for t in site.data.topics %}<li><a href="{{ '/' | append: t.slug | append: '/' | relative_url }}">{{ t.name }}</a></li>{% endfor %}</ul></div>
     <div><h4>Toolkit</h4><ul><li><a href="{{ '/compliance-check/' | relative_url }}">Compliance Checker</a></li><li><a href="{{ '/calculator/' | relative_url }}">Tax Calculator</a></li><li><a href="{{ '/tax-deadlines/' | relative_url }}">Deadline Planner</a></li><li><a href="{{ '/penalty-calculator/' | relative_url }}">Penalty Estimator</a></li><li><a href="{{ '/supplier-check/' | relative_url }}">Supplier Verification</a></li><li><a href="{{ '/gratuity/' | relative_url }}">Gratuity Calculator</a></li></ul></div>
-    <div><h4>The site</h4><ul><li><a href="{{ '/guides/' | relative_url }}">All guides</a></li><li><a href="{{ '/about/' | relative_url }}">About</a></li><li><a href="{{ '/faq/' | relative_url }}">FAQ</a></li><li><a href="{{ '/contact/' | relative_url }}">Ask a question</a></li><li><a href="{{ '/follow/' | relative_url }}">Follow (email / RSS)</a></li>{% if site.newsletter_url and site.newsletter_url != "" %}<li><a href="{{ site.newsletter_url }}" target="_blank" rel="noopener">Newsletter</a></li>{% endif %}<li><a href="{{ au.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+    <div><h4>The site</h4><ul><li><a href="{{ '/guides/' | relative_url }}">All guides</a></li><li><a href="{{ '/from-practice/' | relative_url }}">From practice</a></li><li><a href="{{ '/about/' | relative_url }}">About</a></li><li><a href="{{ '/faq/' | relative_url }}">FAQ</a></li><li><a href="{{ '/contact/' | relative_url }}">Ask a question</a></li><li><a href="{{ '/follow/' | relative_url }}">Follow (email / RSS)</a></li>{% if site.newsletter_url and site.newsletter_url != "" %}<li><a href="{{ site.newsletter_url }}" target="_blank" rel="noopener">Newsletter</a></li>{% endif %}<li><a href="{{ au.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
   </div>
   <div class="wrap legal"><p>Educational content only, not tax, legal or financial advice. Rules change, so confirm details with the Federal Tax Authority or a qualified adviser.</p><p>© {{ 'now' | date: '%Y' }} {{ au.name }}</p></div>
 </footer>

@@ -5,7 +5,7 @@ layout: default
 {% assign rel = site.posts | where: "topic", page.topic | where_exp: "p", "p.url != page.url" | slice: 0, 3 %}
 <article class="post t-{{ page.topic | slugify }}">
   {% include crumbs.html %}
-  <span class="badge">{{ page.topic }}</span>
+  <span class="badge">{{ page.topic }}{% if page.case %} · From practice{% endif %}</span>
   <h1>{{ page.title }}</h1>
   <p class="deck">{{ page.description }}</p>
   <div class="byline">
@@ -13,6 +13,7 @@ layout: default
   {% if page.based_on %}<p class="srcl"><span>Based on</span> {% if page.based_on_url %}<a href="{{ page.based_on_url }}" rel="noopener" target="_blank">{{ page.based_on }}</a>{% else %}<b>{{ page.based_on }}</b>{% endif %}{% if page.based_on_date %} · {{ page.based_on_date }}{% endif %}</p>{% endif %}
   </div>
   {% if page.tldr %}<aside class="tldr" aria-label="In short"><strong>In short</strong><p>{{ page.tldr }}</p></aside>{% endif %}
+  {% if page.case %}<aside class="tldr casenote" aria-label="About this case"><strong>A real case, anonymised</strong><p>This happened on a real engagement. Names, dates and anything that could identify the client have been removed or generalised. The facts, the cost and what we changed are reported as they happened, including our own mistakes.</p></aside>{% endif %}
   <div class="body">{{ content }}</div>
   {% if page.faq %}<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Common questions</h2>{% for f in page.faq %}<h3>{{ f.q }}</h3><p>{{ f.a }}</p>{% endfor %}</section>{% endif %}
   <aside class="authorbox">{% include avatar.html %}<div><strong>{{ a.name }}</strong><span>Plain-English UAE tax guides</span><p>{{ a.bio }}</p><a class="ask" href="{{ '/contact/' | relative_url }}">Have a question about this? Ask us →</a></div></aside>
