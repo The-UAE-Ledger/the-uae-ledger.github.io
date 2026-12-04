@@ -1,7 +1,7 @@
 ---
 title: "UAE Voluntary Disclosure: When You Must File One, the 20-Day Deadline, and What It Costs"
 date: 2026-12-04 16:00:00 +0400
-seo_title: "UAE Voluntary Disclosure 2026: When It's Required, Deadline and Penalties (VAT and Corporate Tax)"
+seo_title: "UAE Voluntary Disclosure 2026: When Required, Deadline, Penalties"
 topic: "VAT"
 description: "Found an error in a filed VAT or Corporate Tax return? When a UAE voluntary disclosure is required, the 20-business-day deadline, the penalty if you disclose versus if the FTA finds it, and how to file."
 meta_description: "When a UAE voluntary disclosure is required, the 20-business-day deadline, and why disclosing before an FTA audit costs far less. VAT and Corporate Tax, 2026 rules."

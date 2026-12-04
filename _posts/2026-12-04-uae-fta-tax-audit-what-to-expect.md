@@ -1,7 +1,7 @@
 ---
 title: "FTA Tax Audit in the UAE: What Happens, What They Ask For, and How to Prepare"
 date: 2026-12-04 16:10:00 +0400
-seo_title: "FTA Tax Audit UAE: Process, Documents, Deadlines and Penalties (VAT and Corporate Tax)"
+seo_title: "FTA Tax Audit UAE: Process, Documents, Deadlines, Penalties"
 topic: "VAT"
 description: "How a UAE FTA tax audit works for VAT and Corporate Tax: the notice, what auditors ask for, how long the FTA can look back, the penalties, how to challenge the result, and a checklist to prepare before the letter arrives."
 meta_description: "How an FTA tax audit works in the UAE: notice, records requested, the 5-year look-back, penalties, and how to challenge the result. Plus a prep checklist."
