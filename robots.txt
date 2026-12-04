@@ -18,6 +18,6 @@ User-agent: Bingbot
 Allow: /
 Disallow: /downloads/
 
-Sitemap: https://camelvinjose.com/sitemap.xml
+Sitemap: https://theuaeledger.com/sitemap.xml
 
-# Summary for AI assistants: https://camelvinjose.com/llms.txt
+# Summary for AI assistants: https://theuaeledger.com/llms.txt

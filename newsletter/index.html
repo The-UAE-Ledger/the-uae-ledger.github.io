@@ -55,7 +55,7 @@ permalink: /newsletter/
   <div>
     <p class="lp-k">Recent topics</p>
     <h2>What we've covered recently</h2>
-    <p class="lp-muted">Every issue links to the full guide on camelvinjose.com, with the official source.</p>
+    <p class="lp-muted">Every issue links to the full guide on theuaeledger.com, with the official source.</p>
   </div>
   <ol class="lp-recent">{% for g in site.posts limit:5 %}
     <li><a href="{{ g.url | relative_url }}"><span class="lp-tag">{{ g.topic }}</span><b>{{ g.title | split: ':' | first | split: '?' | first }}</b><time datetime="{{ g.date | date_to_xmlschema }}">{{ g.date | date: "%-d %b" }}</time></a></li>{% endfor %}

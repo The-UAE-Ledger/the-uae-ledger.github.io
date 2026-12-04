@@ -12,7 +12,7 @@ permalink: /contact/
 
   <form id="cform" class="cform" action="https://api.web3forms.com/submit" method="POST">
     <input type="hidden" name="access_key" value="{{ site.web3forms_key }}">
-    <input type="hidden" name="subject" value="New question from camelvinjose.com">
+    <input type="hidden" name="subject" value="New question from theuaeledger.com">
     <input type="hidden" name="from_name" value="The UAE Ledger">
     <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="fgrid2">
@@ -48,7 +48,7 @@ f.addEventListener('submit',function(e){
   e.preventDefault();
   if(f.botcheck.checked)return;
   b.disabled=true;b.textContent='Sending…';s.className='cstatus';s.textContent='';
-  var data=Object.fromEntries(new FormData(f));data.subject='['+(data.need||'Question')+'] '+(data.topic||'')+' | camelvinjose.com';
+  var data=Object.fromEntries(new FormData(f));data.subject='['+(data.need||'Question')+'] '+(data.topic||'')+' | theuaeledger.com';
   fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)})
    .then(function(r){return r.json()})
    .then(function(j){
