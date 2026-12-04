@@ -8,7 +8,7 @@ substack: https://theuaeledger.substack.com
 bio: "The UAE Ledger publishes plain-English guides on UAE VAT, Corporate Tax, e-invoicing and audit. Every guide is built from the official FTA or Ministry of Finance source, names it, and shows when it was last reviewed."
 # Shown in the proof strip on the home page.
 stats:
-  - value: "6"
+  - value: "tools"   # filled in from _data/tools.yml
     label: free compliance tools
   - value: "4"
     label: "topics: VAT, Corporate Tax, E-Invoicing and Audit"

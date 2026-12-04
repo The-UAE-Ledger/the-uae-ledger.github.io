@@ -46,7 +46,7 @@ description: "Plain-English guides and updates on UAE Corporate Tax, VAT, e-invo
   </aside>
 </section>
 <ul class="proof" aria-label="At a glance">
-  {% for s in a.stats %}<li><b>{{ s.value }}</b><span>{{ s.label }}</span></li>{% endfor %}
+  {% for s in a.stats %}<li><b>{% if s.value == 'tools' %}{{ site.data.tools.size }}{% else %}{{ s.value }}{% endif %}</b><span>{{ s.label }}</span></li>{% endfor %}
   <li><b>{{ gcount }}</b><span>guides, each linked to the official source</span></li>
 </ul>
 <section class="sec">

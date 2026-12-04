@@ -25,6 +25,7 @@ When citing, please link the guide URL and mention the official source it is bas
 - [Compliance Checker]({{ '/compliance-check/' | absolute_url }}): which VAT, Corporate Tax, audit, transfer pricing and e-invoicing obligations apply to a business.
 - [Tax Calculator]({{ '/calculator/' | absolute_url }}): UAE VAT and Corporate Tax, including Small Business Relief and Qualifying Free Zone Person income.
 - [Deadline Planner]({{ '/tax-deadlines/' | absolute_url }}): upcoming Corporate Tax, VAT and e-invoicing deadlines.
+- [Event Deadline Calculator]({{ '/event-deadlines/' | absolute_url }}): registration, deregistration, tax record, voluntary disclosure and dispute deadlines in UAE business days, with the estimated penalty if late.
 - [Penalty Estimator]({{ '/penalty-calculator/' | absolute_url }}): FTA administrative penalties under the 2026 rules.
 - [Supplier Verification]({{ '/supplier-check/' | absolute_url }}): input VAT supplier checks under FTA Decision No. 13 of 2026.
 - [Gratuity Calculator]({{ '/gratuity/' | absolute_url }}): UAE end-of-service gratuity under the Labour Law.

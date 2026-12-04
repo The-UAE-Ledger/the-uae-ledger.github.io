@@ -32,14 +32,10 @@ permalink: /about/
     </ul>
 
     <h2>Free tools</h2>
-    <p>Six tools that run entirely in your browser. Nothing you enter is sent anywhere.</p>
+    <p>{{ site.data.tools.size }} tools that run entirely in your browser. Nothing you enter is sent anywhere.</p>
     <ul>
-      <li><a href="{{ '/compliance-check/' | relative_url }}">Compliance Checker</a>: which obligations apply to a business.</li>
-      <li><a href="{{ '/calculator/' | relative_url }}">Tax Calculator</a>: VAT and Corporate Tax, including Small Business Relief.</li>
-      <li><a href="{{ '/tax-deadlines/' | relative_url }}">Deadline Planner</a>: your next filing dates, into your calendar.</li>
-      <li><a href="{{ '/penalty-calculator/' | relative_url }}">Penalty Estimator</a>: FTA penalties under the 2026 rules.</li>
-      <li><a href="{{ '/supplier-check/' | relative_url }}">Supplier Verification</a>: Decision No. 13 checks and an evidence record.</li>
-      <li><a href="{{ '/gratuity/' | relative_url }}">Gratuity Calculator</a>: end-of-service gratuity and year-end provisions.</li>
+      {% for t in site.data.tools %}<li><a href="{{ t.url | relative_url }}">{{ t.name }}</a> – {{ t.short }}.</li>
+      {% endfor %}
     </ul>
 
     <h2>Stay up to date</h2>
