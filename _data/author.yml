@@ -11,4 +11,4 @@ stats:
   - value: "tools"   # filled in from _data/tools.yml
     label: free compliance tools
   - value: "4"
-    label: "topics: VAT, Corporate Tax, E-Invoicing and Audit"
+    label: "topics: VAT, Corporate Tax, E‑Invoicing and Audit"
