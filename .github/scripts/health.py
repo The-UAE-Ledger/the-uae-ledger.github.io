@@ -76,7 +76,8 @@ for l in external:
     if "linkedin.com" in l or "substack.com" in l: continue
     st, *_ = get(l, "HEAD")
     if st in (405, 403, 0): st, *_ = get(l)
-    if st >= 400 or st == 0: warns.append(f"External link {l} -> HTTP {st} (on {links[l]})")
+    if st in (404, 410): issues.append(f"Dead external link {l} -> HTTP {st} (on {links[l]})")
+    elif st >= 400 or st == 0: warns.append(f"External link {l} -> HTTP {st} (on {links[l]})")
 for path, want in [("/robots.txt", 200), ("/llms.txt", 200), ("/llms-full.txt", 200), ("/feed.xml", 200), ("/3e83cceaf1b24002bb4f1a398668e6b0.txt", 200), ("/no-such-page-xyz/", 404)]:
     st, *_ = get(BASE + path)
     if st != want: issues.append(f"{path}: HTTP {st}, expected {want}")

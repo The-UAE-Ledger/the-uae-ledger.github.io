@@ -8,7 +8,7 @@ date: 2026-12-02 22:00:00 +0400
 description: "During an audit we found an AED 47,000 journal labelled 'Miscellaneous', with no support, approval or narration. Two weeks of work showed it was a miscoded supplier payment. What happened, and the controls that would have made it a two-minute check."
 meta_description: "A real, anonymised audit case: an AED 47,000 'Miscellaneous' journal with no support took two weeks to trace. The five controls that prevent it."
 based_on: "ISA 240 on testing journal entries, and Article 56 of Federal Decree-Law No. 47 of 2022 on record keeping"
-based_on_url: "https://mof.gov.ae/wp-content/uploads/2025/04/Federal-Decree-Law-No.-47-of-2022-and-its-amendments.pdf"
+based_on_url: "https://uaelegislation.gov.ae/en/legislations/1582"
 image: /assets/og-default.png
 tldr: "An AED 47,000 journal labelled 'Miscellaneous' had no supporting document, no approval and no narration, and the accountant who posted it had left eight months earlier. It took two weeks to establish that it was a legitimate but miscoded supplier payment. The entry was fine; the missing documentation was the cost. Every manual journal needs a narration, a supporting document and an approver, recorded when it is posted."
 faq:
@@ -65,4 +65,4 @@ Pick five manual journals from last quarter at random. For each one, ask: **coul
 
 Document everything. Future you, and future auditors, will be grateful.
 
-**Sources:** [Federal Decree-Law No. 47 of 2022 and its amendments (MoF), Article 56](https://mof.gov.ae/wp-content/uploads/2025/04/Federal-Decree-Law-No.-47-of-2022-and-its-amendments.pdf); [ICAEW, management override and ISA 240](https://www.icaew.com/technical/audit-and-assurance/faculty-resources/implementing--isas-international/management-override); Cabinet Decision No. 75 of 2023 on administrative penalties for Corporate Tax.
+**Sources:** [Federal Decree-Law No. 47 of 2022, as amended (UAE Legislation), Article 56](https://uaelegislation.gov.ae/en/legislations/1582); [ICAEW, management override and ISA 240](https://www.icaew.com/technical/audit-and-assurance/faculty-resources/implementing--isas-international/management-override); Cabinet Decision No. 75 of 2023 on administrative penalties for Corporate Tax.

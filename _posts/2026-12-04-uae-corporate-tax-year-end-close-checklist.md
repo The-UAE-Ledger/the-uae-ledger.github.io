@@ -6,7 +6,7 @@ topic: "Corporate Tax"
 description: "A year-end checklist for UAE businesses with a 31 December year end: the balances to reconcile, the Corporate Tax adjustments to review, SBR and free zone checks, the documents to have ready, and a week-by-week December plan."
 meta_description: "UAE year-end close checklist for 2026: balances, Corporate Tax adjustments, SBR and free zone checks, documents, and a December plan before 31 Dec."
 based_on: "Federal Decree-Law No. 47 of 2022 on Corporate Tax, and the FTA's Determination of Taxable Income guide (CTGDTI1)"
-based_on_url: "https://mof.gov.ae/wp-content/uploads/2025/04/Federal-Decree-Law-No.-47-of-2022-and-its-amendments.pdf"
+based_on_url: "https://uaelegislation.gov.ae/en/legislations/1582"
 reviewed: 2026-12-04
 image: /assets/images/year-end/ye-cover.png
 tldr: "For a 31 December year end, December is the last chance to fix the accounts before they become the starting point for the 2026 Corporate Tax return, due 30 September 2027. Reconcile every balance, prepare a tax adjustment schedule from accounting profit to taxable income, check SBR and Qualifying Free Zone Person status against every condition, review related-party transactions, and make sure every figure has a document behind it. Records must be kept for 7 years."
@@ -197,4 +197,4 @@ Don't treat year end as just finalising the profit and loss account and the bala
 
 Do that, and the 2026 return becomes a matter of filling it in, not of discovering problems in August 2027.
 
-**Sources:** [Federal Decree-Law No. 47 of 2022 and its amendments (MoF)](https://mof.gov.ae/wp-content/uploads/2025/04/Federal-Decree-Law-No.-47-of-2022-and-its-amendments.pdf); [FTA Corporate Tax guides, including Determination of Taxable Income (CTGDTI1)](https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx); FTA Public Clarification VATP024 on bad debt relief; Ministerial Decision No. 73 of 2023 as amended (Small Business Relief).
+**Sources:** [Federal Decree-Law No. 47 of 2022, as amended (UAE Legislation)](https://uaelegislation.gov.ae/en/legislations/1582); [FTA Corporate Tax guides, including Determination of Taxable Income (CTGDTI1)](https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx); FTA Public Clarification VATP024 on bad debt relief; Ministerial Decision No. 73 of 2023 as amended (Small Business Relief).

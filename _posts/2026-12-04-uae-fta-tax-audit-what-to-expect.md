@@ -6,7 +6,7 @@ topic: "VAT"
 description: "How a UAE FTA tax audit works for VAT and Corporate Tax: the notice, what auditors ask for, how long the FTA can look back, the penalties, how to challenge the result, and a checklist to prepare before the letter arrives."
 meta_description: "How an FTA tax audit works in the UAE: notice, records requested, the 5-year look-back, penalties, and how to challenge the result. Plus a prep checklist."
 based_on: "Federal Decree-Law No. 28 of 2022 on Tax Procedures, as amended, and its Executive Regulation"
-based_on_url: "https://mof.gov.ae/wp-content/uploads/2025/07/Federal-Decree-Law-No.-28-of-2022.pdf"
+based_on_url: "https://uaelegislation.gov.ae/en/legislations/1625"
 reviewed: 2026-12-04
 image: /assets/images/tax-audit/audit-cover.png
 tldr: "The FTA can audit VAT and Corporate Tax records, generally for up to 5 years after the end of a tax period, and up to 15 years for tax evasion or failure to register. It gives advance notice, can ask for books, invoices, contracts and explanations, and can audit at its office or your premises. Errors it finds carry a 15% fixed penalty plus 1% a month; obstructing an audit costs AED 20,000. Results can be challenged by reconsideration within 40 business days, then at the Tax Disputes Resolution Committee. The cheapest preparation is fixing and disclosing errors before any notice arrives."
@@ -98,4 +98,4 @@ For how auditors approach VAT, see [what auditors test in your VAT returns](/gui
 3. Put the supporting documents for your largest and most unusual items in one place.
 4. Decide now who in the business will deal with the FTA if a letter arrives, and who advises them.
 
-**Sources:** [Federal Decree-Law No. 28 of 2022 on Tax Procedures, as amended (MoF)](https://mof.gov.ae/wp-content/uploads/2025/07/Federal-Decree-Law-No.-28-of-2022.pdf); [Cabinet Decision No. 74 of 2023 on the Executive Regulation, as amended (MoF)](https://mof.gov.ae/wp-content/uploads/2023/07/Cabinet-Decision-No-74-of-2023-On-Executive-Regulations-of-Federal-Decree-Law-No.-28-of-2023-Tax-Procedures-Law.pdf); [Cabinet Decision No. 40 of 2017 and its amendments (MoF)](https://mof.gov.ae/wp-content/uploads/2025/11/Cabinet-Decision-No.-40-of-2017-and-its-amendments-v14.11.25.pdf); Cabinet Decision No. 75 of 2023, as amended, for Corporate Tax penalties.
+**Sources:** [Federal Decree-Law No. 28 of 2022 on Tax Procedures, as amended (UAE Legislation)](https://uaelegislation.gov.ae/en/legislations/1625); [Cabinet Decision No. 74 of 2023 on the Executive Regulation, as amended (FTA)](https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Cabinet-Decision-No-74-of-2023-on-Executive-Regulation-of-Tax-Procedures-and-is-amendments-Publishing-01-04-2026.pdf); [Cabinet Decision No. 40 of 2017 and its amendments (MoF)](https://mof.gov.ae/wp-content/uploads/2025/11/Cabinet-Decision-No.-40-of-2017-and-its-amendments-v14.11.25.pdf); Cabinet Decision No. 75 of 2023, as amended, for Corporate Tax penalties.
