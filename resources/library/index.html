@@ -1,0 +1,20 @@
+---
+layout: default
+title: Your downloads
+permalink: /resources/library/
+robots: "noindex,nofollow"
+sitemap: false
+---
+<h1 class="pagetitle">Your downloads</h1>
+<p class="deck">Thanks for subscribing to The UAE Ledger. Everything below is yours to download and edit. New templates are added here and announced in the newsletter.</p>
+<div class="res-list">
+{% for r in site.data.resources %}
+  <div class="res">
+    <span class="res-meta">{{ r.topic }} · {{ r.format }}</span>
+    <h2>{{ r.name }}</h2>
+    <p>{{ r.short }}</p>
+    <a class="btn" href="{{ r.file | relative_url }}" download>Download</a>
+  </div>
+{% endfor %}
+</div>
+<p class="note" style="margin-top:2rem">General information, not tax advice. Check the latest FTA guidance before you rely on any template.</p>

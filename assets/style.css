@@ -662,3 +662,10 @@ html{overflow-x:clip}
 .ev-pen{margin-top:1.4rem;border-top:1px solid var(--line);padding-top:.6rem}.ev-pen .dl-h{margin-top:.6rem}
 .ev-pen-total{font-size:1.6rem;font-weight:700;margin:.8rem 0 .2rem}.ev-pen-total.bad{color:#B42318}.ev-pen-total.ok{color:#146C43}
 .calc input[type=date]{min-width:0;max-width:100%;box-sizing:border-box;-webkit-appearance:none;appearance:none}
+.res-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.1rem;margin-top:2rem}
+.res{display:flex;flex-direction:column;gap:.55rem;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:12px;padding:1.4rem;text-decoration:none;color:inherit}
+a.res:hover{border-color:var(--acc)}
+.res h2{font-size:1.2rem;margin:0}
+.res p{margin:0}
+.res-meta{font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;opacity:.7}
+.res .btn{align-self:flex-start;margin-top:.4rem}

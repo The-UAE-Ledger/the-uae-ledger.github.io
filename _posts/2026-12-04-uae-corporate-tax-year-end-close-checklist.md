@@ -187,6 +187,8 @@ These are the five we see most often:
 4. **Undocumented related-party payments.** Management fees, rent or other payments with no agreement or evidence.
 5. **Accounting treated as tax.** Every accounting expense deducted without checking its Corporate Tax treatment.
 
+**Free workbook:** all of this in one Excel file, with the tax adjustment schedule, loss relief and the 0%/9% calculation built in. [Get the Year-End Close Workbook]({{ '/year-end-workbook/' | relative_url }}).
+
 ### What's the takeaway?
 
 Don't treat year end as just finalising the profit and loss account and the balance sheet. **Treat it as a Corporate Tax readiness exercise.** Every business should finish December with three working papers:

@@ -1,0 +1,20 @@
+---
+layout: default
+title: Free downloads
+permalink: /resources/
+seo_title: "Free UAE Tax Templates and Workbooks"
+description: "Free downloadable UAE tax templates: a year-end close and Corporate Tax adjustment workbook, and a supplier verification policy for input VAT."
+---
+<h1 class="pagetitle">Free downloads</h1>
+<p class="deck">Templates and workbooks for UAE businesses, built from the FTA and Ministry of Finance rules. Free for newsletter subscribers.</p>
+<div class="res-list">
+{% for r in site.data.resources %}
+  <a class="res" href="{{ r.url | relative_url }}">
+    <span class="res-meta">{{ r.topic }} · {{ r.format }}</span>
+    <h2>{{ r.name }}</h2>
+    <p>{{ r.short }}</p>
+    <span class="go">See what's inside →</span>
+  </a>
+{% endfor %}
+</div>
+<p class="note" style="margin-top:2rem">Prefer tools you can use in the browser? See the <a href="{{ '/tools/' | relative_url }}">free toolkit</a>. Want a template we don't have? <a href="{{ '/contact/' | relative_url }}">Tell us</a>.</p>
