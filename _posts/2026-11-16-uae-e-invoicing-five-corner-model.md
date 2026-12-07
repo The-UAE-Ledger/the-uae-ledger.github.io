@@ -7,7 +7,7 @@ description: "How a UAE e-invoice moves from your ERP to your customer and the F
 based_on: "UAE Electronic Invoicing Guidelines v2.1"
 based_on_date: "Ministry of Finance, 25 November 2026"
 based_on_url: "https://mof.gov.ae/einvoicing/"
-reviewed: 2026-11-27
+reviewed: 2026-12-07
 image: /assets/images/e-invoicing/ei-flow-cover.png
 tldr: "A UAE e-invoice travels as PINT-AE XML through five corners: you send data to your Accredited Service Provider, which validates it and sends it over Peppol to your customer's ASP while reporting the tax data to the FTA. A PDF is no longer the invoice. The supplier stays responsible for every value, and e-invoices must be issued within 14 business days."
 faq:
@@ -19,7 +19,7 @@ faq:
     a: "You still issue the e-invoice through your ASP to the placeholder endpoint 0235:9900000098, and also send a normal tax invoice such as a PDF."
 ---
 
-From go-live, emailing a PDF doesn't count as issuing an invoice. The invoice has to travel as structured data through two service providers, with the tax data reported to the FTA on the way. Here's how that works, based on the Ministry of Finance's **Electronic Invoicing Guidelines v2.0**.
+From go-live, emailing a PDF doesn't count as issuing an invoice. The invoice has to travel as structured data through two service providers, with the tax data reported to the FTA on the way. Here's how that works, based on the Ministry of Finance's **Electronic Invoicing Guidelines v2.1** (25 November 2026).
 
 ### What is the UAE e-invoicing five-corner model?
 
@@ -83,4 +83,4 @@ The decisions require e-invoices and credit notes to be issued and transmitted *
 - **Agree a rejection process** with your ASP: who sees the failure, who fixes it, and how fast.
 - **Keep sending PDF tax invoices** to customers who aren't live yet.
 
-**Sources:** [UAE Electronic Invoicing Guidelines v2.1](https://mof.gov.ae/einvoicing/) (Ministry of Finance, 25 November 2026), Chapter 5, Sections 2, 3, 6, 10 and 12, and Appendix 6; [UAE Electronic Invoice Mandatory Fields v1.0](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoice-Mandatory-Field-Requirements.pdf).
+**Sources:** [UAE Electronic Invoicing Guidelines v2.1](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf) (Ministry of Finance, 25 November 2026), Chapter 5, Sections 2, 3, 6, 10 and 12, and Appendix 6; [UAE Electronic Invoice Mandatory Fields v1.1](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoice-Mandatory-Field-Requirements.pdf) (28 October 2026).

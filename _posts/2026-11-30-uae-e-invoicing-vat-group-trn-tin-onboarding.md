@@ -8,7 +8,7 @@ meta_description: "UAE e-invoicing for VAT Groups: the group TRN goes on the inv
 based_on: "UAE Electronic Invoicing Guidelines and MoF e-invoicing FAQ"
 based_on_date: "Ministry of Finance, 2026"
 based_on_url: "https://mof.gov.ae/einvoicing/"
-reviewed: 2026-11-30
+reviewed: 2026-12-07
 image: /assets/images/e-invoicing/vg-cover.png
 tldr: "Every member of a UAE VAT Group is onboarded for e-invoicing separately. On the invoice, the VAT Group's TRN is used. To identify the company on the Peppol network, each member uses its own TIN, which is the first 10 digits of its own TRN, never the representative member's. Each member gets its own Peppol ID (0235 followed by its TIN) through an Accredited Service Provider. In TallyPrime, open each member's own company data and register it with the group TRN and that member's TIN."
 faq:
@@ -108,4 +108,4 @@ Tally confirms registration has to be completed **separately for each TIN**. Onc
 5. Update customer and supplier masters with **member-level** TINs, not group TRNs.
 6. Test one invoice per member before go-live.
 
-**Sources:** [Ministry of Finance, UAE e-invoicing FAQ](https://mof.gov.ae/?p=29493); [Ministry of Finance, UAE Electronic Invoicing Guidelines](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf); [Ministry of Finance, Electronic Invoice Mandatory Field Requirements](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoice-Mandatory-Field-Requirements.pdf); [TallyHelp, Register for UAE e-Invoicing](https://help.tallysolutions.com/register-for-uae-e-invoicing/); [TallyHelp, UAE e-Invoicing FAQ](https://help.tallysolutions.com/?p=191362).
+**Sources:** [Ministry of Finance, UAE e-invoicing FAQ](https://mof.gov.ae/?p=29493); [Ministry of Finance, UAE Electronic Invoicing Guidelines v2.1](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf) (25 November 2026); [Ministry of Finance, Electronic Invoice Mandatory Field Requirements v1.1](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoice-Mandatory-Field-Requirements.pdf) (28 October 2026); [TallyHelp, Register for UAE e-Invoicing](https://help.tallysolutions.com/register-for-uae-e-invoicing/); [TallyHelp, UAE e-Invoicing FAQ](https://help.tallysolutions.com/?p=191362).
