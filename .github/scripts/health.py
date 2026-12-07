@@ -1,6 +1,8 @@
+import os
 import json, re, sys, time, urllib.request, urllib.error
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlparse, quote
+LEAK_TERMS = [t.strip().lower().encode() for t in os.environ.get("LEAK_TERMS", "").split(",") if t.strip()]
 BASE = "https://theuaeledger.com"
 UA = {"User-Agent": "Mozilla/5.0 (UAE Ledger health check)"}
 def get(url, method="GET", follow=True):
@@ -57,9 +59,8 @@ for u in urls:
     for blk in p.ld:
         try: json.loads(blk)
         except Exception as e: issues.append(f"{u}: invalid JSON-LD ({e})")
-    if re.search(rb"melvin", body, re.I) and b"camelvinjose" not in re.sub(rb"(?i)camelvinjose", b"", body):
-        pass
-    if re.search(rb"(?i)melvin", body): issues.append(f"{u}: mentions 'Melvin' (or the old domain)")
+    for term in LEAK_TERMS:
+        if term in body.lower(): issues.append(f"{u}: contains a private term (see LEAK_TERMS secret)")
     for h in p.links + p.imgs:
         full = quote(urljoin(u, h).split("#")[0], safe=":/?=&%~+@,;")
         if full.startswith(("mailto:", "tel:", "javascript:")) or not full.startswith("http"): continue
@@ -81,7 +82,7 @@ for l in external:
 for path, want in [("/robots.txt", 200), ("/llms.txt", 200), ("/llms-full.txt", 200), ("/feed.xml", 200), ("/3e83cceaf1b24002bb4f1a398668e6b0.txt", 200), ("/no-such-page-xyz/", 404)]:
     st, *_ = get(BASE + path)
     if st != want: issues.append(f"{path}: HTTP {st}, expected {want}")
-for src, dst in [("http://theuaeledger.com/vat/", BASE + "/vat/"), ("https://www.theuaeledger.com/vat/", BASE + "/vat/"), ("https://camelvinjose.com/vat/", BASE + "/vat/"), ("https://the-uae-ledger.github.io/vat/", BASE + "/vat/"), (BASE + "/guides/qfzp/", None)]:
+for src, dst in [("http://theuaeledger.com/vat/", BASE + "/vat/"), ("https://www.theuaeledger.com/vat/", BASE + "/vat/"), ("https://the-uae-ledger.github.io/vat/", BASE + "/vat/"), (BASE + "/guides/qfzp/", None)]:
     st, final, body, *_ = get(src)
     ok = st == 200 and (dst is None or final.rstrip("/") == dst.rstrip("/") or dst.encode() in body)
     if not ok: issues.append(f"Redirect {src} ended at {final} (HTTP {st})")
