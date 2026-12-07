@@ -8,7 +8,7 @@ meta_description: "Since 2025 every UAE Tax Group needs audited aggregated finan
 based_on: "Ministerial Decision No. 84 of 2025 on Audited Financial Statements"
 based_on_date: "applies to tax periods starting on or after 1 January 2025"
 based_on_url: "https://mof.gov.ae/wp-content/uploads/2025/04/Ministerial-Decision-No.-84-of-2025-on-Audited-Financial-Statements.pdf"
-reviewed: 2026-12-01
+reviewed: 2026-12-07
 image: /assets/images/tax-groups/tga-cover.png
 tldr: "Under Ministerial Decision No. 84 of 2025, every UAE Tax Group must prepare audited special purpose aggregated financial statements for tax periods starting on or after 1 January 2025, whatever its revenue. The AED 50 million threshold no longer applies to groups. The statements add up the members' standalone accounts and eliminate intra-group transactions, are audited under ISAs and go to the FTA with the Tax Return. A group of small companies that never needed a Corporate Tax audit can need one once it groups."
 faq:
@@ -70,12 +70,12 @@ No. The Tax Group is one Taxable Person, so it gets **one AED 375,000 0% band**,
 
 ### Can the group use losses a member had before joining?
 
-Not freely. A member's **pre-Grouping Tax Losses** can only be set against the group's Taxable Income **that is attributable to that member**. Under Ministerial Decision No. 125 of 2023, as amended, the amount used each period is the lower of:
+Not freely. A member's **pre-Grouping Tax Losses** can only be set against the group's Taxable Income **that is attributable to that member**. Under Article 7 of Ministerial Decision No. 301 of 2024 (which replaced Ministerial Decision No. 125 of 2023 for tax periods starting on or after 1 January 2025), the amount used each period is the lower of:
 
 - the group's Taxable Income attributable to that member, and
 - the amount the normal loss rules allow, including the cap of **75%** of Taxable Income.
 
-The usual loss-relief conditions still apply on top. The group also has to use these losses **to the fullest extent possible**: if it could use them but doesn't attribute the income, they're forfeited.
+The usual loss-relief conditions still apply on top. The group also has to use these losses **to the fullest extent possible** before carrying any forward. Since 2025 a group can instead choose to forfeit them, which saves calculating the income attributable to each member.
 
 How this works with FTA Examples 36, 37 and 39: [losses, interest and reliefs in a Tax Group]({% post_url 2026-11-11-tax-group-losses-interest-reliefs %}).
 
@@ -102,4 +102,4 @@ If you're in a Tax Group, confirm your auditor is engaged for the **aggregated**
 
 **Get new guides by email:** subscribe free at [theuaeledger.substack.com](https://theuaeledger.substack.com).
 
-**Sources:** Federal Decree-Law No. 47 of 2022 (Corporate Tax Law), Article 40; [Ministerial Decision No. 84 of 2025 on Audited Financial Statements](https://mof.gov.ae/wp-content/uploads/2025/04/Ministerial-Decision-No.-84-of-2025-on-Audited-Financial-Statements.pdf); Ministerial Decision No. 82 of 2023; FTA Decision No. 7 of 2025 and Public Clarification CTP007; Ministerial Decision No. 125 of 2023 on Tax Groups, as amended by Ministerial Decision No. 301 of 2024; [FTA Corporate Tax Guide on Tax Groups](https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx).
+**Sources:** Federal Decree-Law No. 47 of 2022 (Corporate Tax Law), Article 40; [Ministerial Decision No. 84 of 2025 on Audited Financial Statements](https://mof.gov.ae/wp-content/uploads/2025/04/Ministerial-Decision-No.-84-of-2025-on-Audited-Financial-Statements.pdf); Ministerial Decision No. 82 of 2023; FTA Decision No. 7 of 2025 and Public Clarification CTP007; Ministerial Decision No. 301 of 2024 on Tax Groups (replacing Ministerial Decision No. 125 of 2023 from 1 January 2025), Article 7; [FTA Corporate Tax Guide on Tax Groups](https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx).
