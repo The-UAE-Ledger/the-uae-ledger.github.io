@@ -1,6 +1,6 @@
 ---
 title: "E-Invoicing for Businesses Under AED 50 Million: Appoint Your Provider by 31 March 2027"
-date: 2026-12-08 18:00:00 +0400
+date: 2026-12-08 16:00:00 +0400
 seo_title: "UAE E-Invoicing Phase 2: ASP by 31 March 2027, Live 1 July"
 topic: "E-Invoicing"
 description: "UAE businesses with revenue under AED 50 million must appoint an Accredited Service Provider by 31 March 2027 and go live by 1 July 2027. A month-by-month plan, what happens from 1 January, and the mistakes to avoid."
