@@ -71,6 +71,6 @@ Say so early, and keep going. The penalty for failing to implement is **AED 5,00
 
 ### What if you're not in Phase 1?
 
-Businesses under AED 50 million appoint an ASP by **31 March 2027** and go live by **1 July 2027**. The same six steps apply, with more time. The [Deadline Planner]({{ '/tax-deadlines/' | relative_url }}) puts both dates in your calendar.
+Businesses under AED 50 million appoint an ASP by **31 March 2027** and go live by **1 July 2027**. Here's [the month-by-month plan for businesses under AED 50 million]({% post_url 2026-12-08-uae-e-invoicing-phase-2-under-aed-50-million %}). The [Deadline Planner]({{ '/tax-deadlines/' | relative_url }}) puts both dates in your calendar.
 
 **Sources:** [UAE Electronic Invoicing Guidelines v2.1](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf) (Ministry of Finance, 25 November 2026); Ministerial Decision No. 197 of 2026; Cabinet Decision No. 173 of 2026; Ministerial Decision No. 244 of 2025 as amended.

@@ -675,6 +675,6 @@ a.res:hover{border-color:var(--acc)}
 .subin-t span{font-size:.9rem;opacity:.8;line-height:1.45}
 .subin-f{display:flex;gap:.5rem}
 .subin-f input[type=email]{min-width:14rem;padding:.6rem .75rem;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--bg,#fff);color:inherit}
-.subin-f button{padding:.6rem 1rem;border:0;border-radius:8px;background:var(--acc);color:#fff;font:inherit;font-weight:600;cursor:pointer;white-space:nowrap}
+.subin-f button{padding:.6rem 1rem;border:0;border-radius:8px;background:var(--acc);color:var(--bg);font:inherit;font-weight:600;cursor:pointer;white-space:nowrap}
 @media (max-width:720px){.subin{grid-template-columns:1fr}.subin-f{flex-direction:column}.subin-f input[type=email]{min-width:0;width:100%}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
