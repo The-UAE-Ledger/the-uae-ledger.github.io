@@ -1,14 +1,14 @@
 ---
-title: "The FTA Asked About Our Client's Sales Because a Customer Evaded Tax"
+title: "When the FTA Asks About Your Sales Because a Customer Is Under Investigation"
 date: 2026-11-17 10:00:00 +0400
-seo_title: "FTA Query After a Customer's Tax Evasion: A Case"
+seo_title: "FTA Request About a Customer's Tax Evasion: What to Do"
 topic: "Audit"
-description: "A real case: a customer was found guilty of tax evasion and the FTA asked our client for the detail behind its VAT returns. Why documents ended it, and what to keep."
-reviewed: 2026-11-17
-image: /assets/images/audit/ac1-cover.png
+description: "If the FTA investigates one of your customers, it can ask you for the detail behind your VAT returns. Why it happens, the records to keep for every sale, and how to respond."
+reviewed: 2026-12-08
+image: /assets/og-default.png
 redirect_from:
   - /guides/vat-returns-checked-by-fta-and-banks/
-tldr: "When the FTA investigates a business for tax evasion, it can ask that business's suppliers and customers for the detail behind their VAT returns. In this case the client had invoices, delivery proof and payment matched to every sale, tied to the returns, so the request ended with no legal complications. Keep that file for every sale for the record-keeping period, generally five years."
+tldr: "When the FTA investigates a business for tax evasion, it can ask that business's suppliers and customers for the detail behind their VAT returns. A business with invoices, delivery proof and payment matched to every sale, tied to its returns, can answer in one reply. Keep that file for every sale for the record-keeping period, generally five years."
 faq:
   - q: "Why would the FTA ask about my VAT returns if I did nothing wrong?"
     a: "If one of your customers or suppliers is investigated for evasion, the FTA can ask every business in that chain for its side of the transactions."
@@ -20,25 +20,15 @@ faq:
 
 You can file every VAT return correctly and still get a letter from the FTA, because of something one of your customers did.
 
-This is a case from our practice, with the client's details left out.
+### Why would the FTA ask about my sales?
 
-### What happened
+When the FTA investigates a business for tax evasion, it looks at who that business bought from and sold to. Every supplier and customer in that chain can be asked to show its side of the transactions: a breakdown behind VAT returns already filed, and the documents behind each sale.
 
-A client received an email from the FTA asking for a detailed breakdown behind VAT returns it had already submitted. Our client hadn't done anything wrong. The reason for the request was that **one of the client's customers had been found guilty of tax evasion**, and the FTA was looking at the transactions connected to that customer.
+A request like this is not an accusation. It means your records are being used to check someone else's.
 
-When the FTA investigates one business, it looks at who that business bought from and sold to. Every supplier and customer in that chain can be asked to show their side of the transactions.
+### What decides how it ends?
 
-### How it ended
-
-The client had the documents. Every sale to that customer was backed by the invoice and its supporting records, and the sales tied to what was reported in the returns.
-
-The client faced no legal complications. The FTA asked for documents, the documents answered the question, and the matter ended there.
-
-### What the client took from it
-
-Their VAT had been right all along. What protected them was being able to **show** it was right: quickly, completely, and with paper behind every number.
-
-Without those records, the same email could have become a much longer review of their returns, at a time when the FTA was already looking closely at that customer.
+Whether you can **show** your VAT was right: quickly, completely, and with a document behind every number. A business whose sales file ties to its returns answers the request and the matter usually ends there. A business that can't produce the paper risks a much longer review of its own returns, at a time when the FTA is already looking closely at that customer.
 
 > You don't control who your customers are or what they do. You control whether your side of every transaction is documented.
 
@@ -77,8 +67,8 @@ If the request is unclear or covers a large volume, get help early rather than c
 
 ### What has changed on the purchase side?
 
-This case was about sales. On purchases, the bar has risen: since 1 October 2026, FTA Decision No. 13 lets the FTA reject your input VAT if a supplier in your chain evaded tax and you should have been aware of it. The [five-part Decision No. 13 series]({% post_url 2026-11-14-tax-invoice-no-longer-enough-fta-decision-13 %}) covers the checks, and the [Supplier Verification tool]({{ '/supplier-check/' | relative_url }}) builds the record for each supplier.
+This guide is about sales. On purchases, the bar has risen: since 1 October 2026, FTA Decision No. 13 lets the FTA reject your input VAT if a supplier in your chain evaded tax and you should have been aware of it. The [five-part Decision No. 13 series]({% post_url 2026-11-14-tax-invoice-no-longer-enough-fta-decision-13 %}) covers the checks, and the [Supplier Verification tool]({{ '/supplier-check/' | relative_url }}) builds the record for each supplier.
 
-The other case in this pair: [a bank that compared VAT returns with bank credits]({% post_url 2026-11-17-bank-credits-vs-vat-returns-facility-renewal %}).
+Related: [when your bank compares VAT returns with bank credits]({% post_url 2026-11-17-bank-credits-vs-vat-returns-facility-renewal %}).
 
-**Had a similar request?** [Ask us about it]({{ '/contact/' | relative_url }}).
+**Have a question about a request like this?** [Ask us]({{ '/contact/' | relative_url }}).

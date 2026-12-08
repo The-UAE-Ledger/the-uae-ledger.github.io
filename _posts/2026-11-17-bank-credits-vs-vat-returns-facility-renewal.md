@@ -1,12 +1,12 @@
 ---
-title: "The Bank Compared Our Client's VAT Returns With Its Bank Credits. They Didn't Match."
+title: "Your Bank May Compare Your VAT Returns With Your Bank Credits. Will They Match?"
 date: 2026-11-17 10:05:00 +0400
-seo_title: "Bank Credits vs VAT Returns: A Facility Renewal Case"
+seo_title: "Bank Credits vs VAT Returns: How to Reconcile Them"
 topic: "Audit"
-description: "A real case: a bank found VAT returns didn't match bank credits at facility renewal. How we reconciled it, why it led to a voluntary disclosure, and how to check first."
-reviewed: 2026-11-17
-image: /assets/images/audit/ac2-cover.png
-tldr: "UAE banks increasingly compare VAT returns with bank credits at facility renewal. Reconcile them by removing loans, capital, own-account transfers, refunds and timing, and compare against sales including VAT, with zero-rated and exempt sales. Any unexplained balance is likely unreported sales: over AED 10,000 of tax needs a voluntary disclosure within 20 business days."
+description: "Banks can compare your VAT returns with your bank credits at facility renewal. How to reconcile the two, the usual differences, and what to do if the gap is unreported sales."
+reviewed: 2026-12-08
+image: /assets/og-default.png
+tldr: "UAE banks can compare VAT returns with bank credits at facility renewal. Reconcile them by removing loans, capital, own-account transfers, refunds and timing, and compare against sales including VAT, with zero-rated and exempt sales. Any unexplained balance is likely unreported sales: over AED 10,000 of tax needs a voluntary disclosure within 20 business days."
 faq:
   - q: "Why would my bank compare VAT returns with bank credits?"
     a: "To check that the sales in your VAT returns are consistent with the money coming into your account before it renews or extends a facility."
@@ -16,19 +16,13 @@ faq:
     a: "Over AED 10,000 of tax: file a voluntary disclosure within 20 business days of becoming aware. AED 10,000 or less: correct it in the return for the period you found it."
 ---
 
-Banks used to look at your audited accounts. Many now also look at your VAT returns, and compare them with the money going into your account.
+Banks used to look at your audited accounts. Some now also look at your VAT returns, and compare them with the money going into your account.
 
-This is a case from our practice, with the client's details left out.
+### Why would a bank do this?
 
-### What happened
+Before renewing or extending a facility, a bank wants to know that the sales you report are consistent with the money you actually receive. If the sales in your VAT returns are well below your bank credits, it will ask why, and it may hold the facility until you explain.
 
-A client applied to renew a bank facility. As part of its review, the bank compared the sales in the client's **VAT returns** with the **credits in its bank statements**. The two didn't match, and the bank asked for an explanation before it would go ahead.
-
-### How we resolved it
-
-We reconciled the bank credits to the sales in the returns. Most of the gap had ordinary explanations: money coming in that wasn't sales, and timing.
-
-After those, a balance was left that was **sales which hadn't been reported in the VAT returns**. The client filed a **voluntary disclosure** to correct the returns, and the reconciliation went back to the bank with the explanation.
+Most of a gap usually has ordinary explanations: money coming in that isn't sales, and timing. What's left after those may be sales that were never reported, and that turns a bank question into a VAT correction.
 
 ### How do you reconcile bank credits to VAT returns?
 
@@ -80,6 +74,6 @@ A voluntary disclosure carries penalties, but they're lower than if the FTA find
 
 Your auditor runs the same test at year end: see [what your auditor actually tests in your VAT returns]({% post_url 2026-11-16-what-auditors-test-in-your-vat-returns %}).
 
-The other case in this pair: [the FTA query that followed a customer's tax evasion]({% post_url 2026-11-17-fta-query-customer-tax-evasion %}).
+Related: [when the FTA asks about your sales because a customer is under investigation]({% post_url 2026-11-17-fta-query-customer-tax-evasion %}).
 
 **Facing the same question from your bank?** [Ask us about it]({{ '/contact/' | relative_url }}).
