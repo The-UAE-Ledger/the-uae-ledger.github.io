@@ -47,7 +47,7 @@ Start with the books. Everything else depends on them.
 | Loans | Reconcile balances, interest and repayments |
 | Foreign currency | Record year-end exchange differences |
 
-**Don't carry unexplained balances into 2027 just to finish the close.** An unexplained balance doesn't go away; it becomes next year's audit query. We've seen a single "Miscellaneous" entry [take two weeks to trace](/from-practice/undocumented-journal-entry-audit/).
+**Don't carry unexplained balances into 2027 just to finish the close.** An unexplained balance doesn't go away; it becomes next year's audit query. A single unsupported manual journal can take weeks to trace once the person who posted it has left.
 
 ### 2. Which Corporate Tax adjustments should you review before closing?
 
