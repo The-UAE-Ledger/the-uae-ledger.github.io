@@ -14,12 +14,10 @@ layout: default
   </div>
   {% if page.tldr %}<aside class="tldr" aria-label="In short"><strong>In short</strong><p>{{ page.tldr }}</p></aside>{% endif %}
   {% if page.case %}<aside class="tldr casenote" aria-label="About this case"><strong>A real case, anonymised</strong><p>This happened on a real engagement. Names, dates and anything that could identify the client have been removed or generalised. The facts, the cost and what we changed are reported as they happened, including our own mistakes.</p></aside>{% endif %}
-  <div class="body">{{ content }}</div>
+  {% assign parts = content | split: "<h3" %}{% if parts.size > 4 %}<div class="body">{% for part in parts %}{% if forloop.first %}{{ part }}{% else %}{% if forloop.index == 4 %}{% include subscribe.html id="mid" %}{% endif %}<h3{{ part }}{% endif %}{% endfor %}</div>{% else %}<div class="body">{{ content }}</div>{% endif %}
   {% if page.faq %}<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Common questions</h2>{% for f in page.faq %}<h3>{{ f.q }}</h3><p>{{ f.a }}</p>{% endfor %}</section>{% endif %}
   <aside class="authorbox">{% include avatar.html %}<div><strong>{{ a.name }}</strong><span>Plain-English UAE tax guides</span><p>{{ a.bio }}</p><a class="ask" href="{{ '/contact/' | relative_url }}">Have a question about this? Ask us →</a></div></aside>
-  {% if site.newsletter_url and site.newsletter_url != "" %}
-  <aside class="sub-box"><p><strong>Get new guides by email.</strong> A short note when something is published.</p><a class="btn" href="{{ site.newsletter_url }}" rel="noopener">Subscribe</a></aside>
-  {% endif %}
+  {% include subscribe.html id="end" title="Found this useful? Get the next one by email" %}
   <p class="disc">This article is general information and may be out of date. Check the latest guidance from the Federal Tax Authority before acting.</p>
   {% if rel.size > 0 %}<section class="related"><h2>More on {{ page.topic }}</h2><div class="grid">{% for p in rel %}{% include card.html p=p %}{% endfor %}</div></section>{% endif %}
 </article>
