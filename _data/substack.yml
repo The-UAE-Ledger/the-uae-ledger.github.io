@@ -2,16 +2,16 @@
 # The section stays hidden while this list is empty.
 # To add a post, copy this block to the top and fill it in:
 #
-# - title: "UAE Corporate Tax Year-End Close: What to Fix Before 31 December 2026"
-  url: "https://theuaeledger.substack.com/p/uae-corporate-tax-year-end-close"
-  date: 2026-12-05
-  excerpt: "What to fix in your books before 31 December, so the 2026 tax return doesn't cost more than it should."
-  image: "/assets/images/year-end/ye-cover.png"
-- title: "Post title"
+# - title: "Post title"
 #   url: "https://theuaeledger.substack.com/p/post-slug"
 #   date: 2026-11-17
 #   excerpt: "One or two lines from the post."
 #   image: ""          # optional: an image URL, or a path on this site like /assets/images/...
+- title: "UAE Corporate Tax Year-End Close: What to Fix Before 31 December 2026"
+  url: "https://theuaeledger.substack.com/p/uae-corporate-tax-year-end-close"
+  date: 2026-12-05
+  excerpt: "What to fix in your books before 31 December, so the 2026 tax return doesn't cost more than it should."
+  image: "/assets/images/year-end/ye-cover.png"
 - title: "UAE Tax Groups: One Return, But Possibly One More Audit"
   url: "https://theuaeledger.substack.com/p/uae-tax-groups-one-return-but-possibly"
   date: 2026-12-01
