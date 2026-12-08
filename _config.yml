@@ -7,7 +7,7 @@ lang: en
 # Paste your newsletter signup page link here (Substack, Beehiiv, MailerLite...) to show a button on the home page
 newsletter_url: "https://theuaeledger.com/newsletter/"
 # Web3Forms access key for the /contact/ form. Safe to be public: it only delivers to the inbox it was created with.
-web3forms_key: "64d7a1b0-5464-4efe-ba51-5d36c078446b"
+web3forms_key: "93996921-9179-4e1b-9e13-8c12628541e4"
 permalink: /guides/:title/
 plugins:
   - jekyll-feed
