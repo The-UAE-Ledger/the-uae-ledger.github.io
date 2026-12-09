@@ -13,6 +13,7 @@ layout: default
   {% if page.based_on %}<p class="srcl"><span>Based on</span> {% if page.based_on_url %}<a href="{{ page.based_on_url }}" rel="noopener" target="_blank">{{ page.based_on }}</a>{% else %}<b>{{ page.based_on }}</b>{% endif %}{% if page.based_on_date %} · {{ page.based_on_date }}{% endif %}</p>{% endif %}
   </div>
   {% if page.tldr %}<aside class="tldr" aria-label="In short"><strong>In short</strong><p>{{ page.tldr }}</p></aside>{% endif %}
+  {% if page.topic == "E-Invoicing" %}{% include einvoicing-timeline.html id="p" %}{% endif %}
   {% if page.case %}<aside class="tldr casenote" aria-label="About this case"><strong>A real case, anonymised</strong><p>This happened on a real engagement. Names, dates and anything that could identify the client have been removed or generalised. The facts, the cost and what we changed are reported as they happened, including our own mistakes.</p></aside>{% endif %}
   {% assign parts = content | split: "<h3" %}{% if parts.size > 4 %}<div class="body">{% for part in parts %}{% if forloop.first %}{{ part }}{% else %}{% if forloop.index == 4 %}{% include subscribe.html id="mid" %}{% endif %}<h3{{ part }}{% endif %}{% endfor %}</div>{% else %}<div class="body">{{ content }}</div>{% endif %}
   {% if page.faq %}<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">Common questions</h2>{% for f in page.faq %}<h3>{{ f.q }}</h3><p>{{ f.a }}</p>{% endfor %}</section>{% endif %}

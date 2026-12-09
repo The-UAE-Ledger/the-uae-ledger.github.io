@@ -1,0 +1,28 @@
+# UAE e-invoicing key dates. Source: Ministerial Decision No. 244 of 2025 (as amended),
+# Ministerial Decision No. 197 of 2026, MoF E-Invoicing Guidelines v2.1. Update here only.
+- date: 2026-07-01
+  label: "Pilot and voluntary adoption begin"
+  who: "Any business that chooses to start early"
+- date: 2026-10-30
+  label: "Appoint an Accredited Service Provider (ASP)"
+  who: "Revenue of AED 50 million or more"
+  link: /guides/choosing-uae-e-invoicing-asp/
+- date: 2027-01-01
+  label: "E-invoicing mandatory"
+  who: "Revenue of AED 50 million or more. Same-VAT-Group transactions excluded for 24 months"
+  link: /guides/uae-e-invoicing-go-live-checklist/
+- date: 2027-03-31
+  label: "Appoint an ASP"
+  who: "Revenue under AED 50 million, and government entities"
+  link: /guides/uae-e-invoicing-phase-2-under-aed-50-million/
+- date: 2027-07-01
+  label: "E-invoicing mandatory"
+  who: "Revenue under AED 50 million"
+  link: /guides/uae-e-invoicing-phase-2-under-aed-50-million/
+- date: 2027-10-01
+  label: "E-invoicing mandatory"
+  who: "Government entities"
+- date: 2028-12-31
+  label: "VAT Group exclusion ends"
+  who: "Transactions between members of the same VAT Group come into scope"
+  link: /guides/uae-e-invoicing-ministerial-decision-197-2026/

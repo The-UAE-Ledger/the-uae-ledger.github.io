@@ -1,0 +1,21 @@
+<section class="eit" aria-labelledby="eit-h{{ include.id }}">
+  <h2 class="eit-h" id="eit-h{{ include.id }}">UAE e-invoicing timeline</h2>
+  <ol class="eit-l">
+  {% for m in site.data.einvoicing_timeline %}
+    <li class="eit-i" data-d="{{ m.date | date: '%Y-%m-%d' }}">
+      <span class="eit-dot" aria-hidden="true"></span>
+      <time datetime="{{ m.date | date: '%Y-%m-%d' }}">{{ m.date | date: '%-d %b %Y' }}</time>
+      <span class="eit-t">{% if m.link and m.link != page.url %}<a href="{{ m.link | relative_url }}">{{ m.label }}</a>{% else %}{{ m.label }}{% endif %}<span class="eit-tag"></span></span>
+      <span class="eit-w">{{ m.who }}</span>
+    </li>
+  {% endfor %}
+  </ol>
+  <p class="eit-s">Dates from Ministerial Decisions No. 244 of 2025 and No. 197 of 2026. The Ministry of Finance can change them.</p>
+</section>
+<script>
+(function(){var s=document.currentScript.previousElementSibling;if(!s)return;
+var t=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Dubai'}));t.setHours(0,0,0,0);var nx=null;
+s.querySelectorAll('.eit-i').forEach(function(li){var p=li.dataset.d.split('-'),d=new Date(+p[0],p[1]-1,+p[2]);
+if(d<t){li.classList.add('done')}else if(!nx){nx=li;li.classList.add('next');var n=Math.round((d-t)/864e5);
+li.querySelector('.eit-tag').textContent=n===0?'Today':(n===1?'Tomorrow':n+' days left')}});})();
+</script>

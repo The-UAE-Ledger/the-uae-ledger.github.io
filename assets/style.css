@@ -678,3 +678,18 @@ a.res:hover{border-color:var(--acc)}
 .subin-f button{padding:.6rem 1rem;border:0;border-radius:8px;background:var(--acc);color:var(--bg);font:inherit;font-weight:600;cursor:pointer;white-space:nowrap}
 @media (max-width:720px){.subin{grid-template-columns:1fr}.subin-f{flex-direction:column}.subin-f input[type=email]{min-width:0;width:100%}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* e-invoicing timeline */
+.eit{border:1px solid var(--line);border-radius:10px;padding:1.1rem 1.25rem .6rem;margin:1.5rem 0;background:var(--surface)}
+.eit-h{font-size:1.05rem;margin:0 0 .9rem}
+.eit-l{list-style:none;margin:0;padding:0 0 0 1.1rem;border-left:2px solid var(--line);position:relative}
+.eit-i{position:relative;display:grid;grid-template-columns:7.2rem 1fr;column-gap:.9rem;padding:0 0 .85rem}
+.eit-dot{position:absolute;left:calc(-1.1rem - 7px);top:.3rem;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--mute)}
+.eit-i time{font-family:var(--ui);font-size:.85rem;font-weight:600;white-space:nowrap;padding-top:.08rem}
+.eit-t{font-weight:600;line-height:1.35}
+.eit-w{grid-column:2;color:var(--mute);font-size:.9rem;line-height:1.4}
+.eit-tag:not(:empty){display:inline-block;margin-left:.5rem;padding:.05rem .45rem;border-radius:99px;background:var(--acc);color:var(--bg);font-family:var(--ui);font-size:.72rem;font-weight:700;vertical-align:.1em}
+.eit-i.done{opacity:.55}.eit-i.done .eit-dot{background:var(--mute);border-color:var(--mute)}
+.eit-i.next .eit-dot{background:var(--acc);border-color:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 25%,transparent)}
+.eit-i.next time{color:var(--acc)}
+.eit-s{font-size:.8rem;color:var(--mute);margin:.2rem 0 .5rem}
+@media(max-width:560px){.eit-i{grid-template-columns:1fr}.eit-w,.eit-t{grid-column:1}}
