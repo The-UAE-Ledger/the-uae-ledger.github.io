@@ -4,6 +4,7 @@ date: 2026-11-19 08:00:00 +0400
 seo_title: "Free Zone vs Designated Zone for UAE Tax: FTA TAXP010"
 topic: "Corporate Tax"
 description: "FTA Public Clarification TAXP010 explained: the four Free Zone and Designated Zone tests for Corporate Tax, VAT and Excise Tax, and why distributors can lose the 0% rate."
+meta_description: "FTA clarification TAXP010: the four Free Zone and Designated Zone tests for Corporate Tax, VAT and Excise, and why distributors can lose 0%."
 based_on: "FTA Public Clarification TAXP010"
 based_on_date: "October 2026"
 reviewed: 2026-11-19

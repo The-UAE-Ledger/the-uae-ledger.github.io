@@ -1,7 +1,7 @@
 ---
 title: "UAE Corporate Tax Year-End Close: What to Fix Before 31 December 2026"
 date: 2026-12-04 10:00:00 +0400
-seo_title: "UAE Year-End Close Checklist 2026: Corporate Tax Review Before 31 December"
+seo_title: "UAE Year-End Close Checklist 2026: Corporate Tax Review"
 topic: "Corporate Tax"
 description: "A year-end checklist for UAE businesses with a 31 December year end: the balances to reconcile, the Corporate Tax adjustments to review, SBR and free zone checks, the documents to have ready, and a week-by-week December plan."
 meta_description: "UAE year-end close checklist for 2026: balances, Corporate Tax adjustments, SBR and free zone checks, documents, and a December plan before 31 Dec."

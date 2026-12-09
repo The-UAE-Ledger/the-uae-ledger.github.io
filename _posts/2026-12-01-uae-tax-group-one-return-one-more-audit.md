@@ -1,7 +1,7 @@
 ---
 title: "UAE Tax Groups: One Return, But Possibly One More Audit"
 date: 2026-12-01 13:30:00 +0400
-seo_title: "UAE Tax Group Audit: Aggregated Financial Statements Under MD 84 of 2025"
+seo_title: "UAE Tax Group Audit: Aggregated Accounts Under MD 84/2025"
 topic: "Corporate Tax"
 description: "Thinking of forming a Tax Group to cut compliance? Since 2025, it may actually add an audit. Who can join, what Ministerial Decision No. 84 of 2025 changed, and six checks before you group."
 meta_description: "Since 2025 every UAE Tax Group needs audited aggregated financial statements, whatever its revenue. What changed, who can join, and six checks before grouping."

@@ -4,6 +4,7 @@ date: 2026-11-16 13:05:00 +0400
 seo_title: "UAE E-Invoicing Five-Corner Model Explained"
 topic: "E-Invoicing"
 description: "How a UAE e-invoice moves from your ERP to your customer and the FTA, what your ASP does, what an e-invoice contains, and what to do when a customer isn't ready."
+meta_description: "How a UAE e-invoice moves from your ERP to your customer and the FTA, what your ASP does, and what to do when a customer isn't ready."
 based_on: "UAE Electronic Invoicing Guidelines v2.1"
 based_on_date: "Ministry of Finance, 25 November 2026"
 based_on_url: "https://mof.gov.ae/einvoicing/"

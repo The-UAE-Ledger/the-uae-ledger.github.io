@@ -4,6 +4,7 @@ date: 2026-11-20 10:30:00 +0400
 seo_title: "UAE E-Invoicing Go-Live 1 January 2027: Readiness Checklist"
 topic: "E-Invoicing"
 description: "A week-by-week plan for UAE businesses with AED 50 million+ revenue to be ready for mandatory e-invoicing on 1 January 2027: scope, data, testing, controls and cut-over."
+meta_description: "A week-by-week plan for businesses with AED 50m+ revenue to be ready for UAE e-invoicing on 1 January 2027: scope, data, testing and cut-over."
 based_on: "UAE Electronic Invoicing Guidelines v2.1"
 based_on_date: "Ministry of Finance, 25 November 2026"
 based_on_url: "https://mof.gov.ae/einvoicing/"

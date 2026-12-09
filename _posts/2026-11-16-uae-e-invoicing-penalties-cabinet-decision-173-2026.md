@@ -71,4 +71,6 @@ The penalty that matters most is the first one. **Not having an ASP** counts as 
 - **Make ASP notification a routine step** whenever your licence, address, legal name or other registered details change.
 - **Consider going live early.** Voluntary e-invoicing can't be penalised, so it's a free test run.
 
+If your revenue is AED 50 million or more, your date is 1 January 2027: use the [go-live checklist](/guides/uae-e-invoicing-go-live-checklist/). Under AED 50 million, see the [month-by-month plan to 31 March 2027](/guides/uae-e-invoicing-phase-2-under-aed-50-million/).
+
 **Sources:** [Cabinet Decision No. 173 of 2026](https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-173-of-2026-On-the-Violations-and-Administrative-Penalties-Resulting-from-Violation-of-the-Legislation-Regulating-the-Electronic-Invoicing-System_En.pdf) on violations and administrative penalties under the e-invoicing legislation (Ministry of Finance), Articles 2 to 5 and the annexed table; [UAE Electronic Invoicing Guidelines v2.1](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf) (25 November 2026), Chapter 11.
