@@ -6,6 +6,7 @@ topic: "Audit"
 description: "Banks can compare your VAT returns with your bank credits at facility renewal. How to reconcile the two, the usual differences, and what to do if the gap is unreported sales."
 meta_description: "Banks can compare your VAT returns with your bank credits at renewal. How to reconcile the two and explain the usual differences."
 reviewed: 2026-12-08
+last_modified_at: 2026-12-08T12:00:00+04:00
 image: /assets/og-default.png
 tldr: "UAE banks can compare VAT returns with bank credits at facility renewal. Reconcile them by removing loans, capital, own-account transfers, refunds and timing, and compare against sales including VAT, with zero-rated and exempt sales. Any unexplained balance is likely unreported sales: over AED 10,000 of tax needs a voluntary disclosure within 20 business days."
 faq:

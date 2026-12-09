@@ -9,6 +9,7 @@ based_on: "UAE Electronic Invoicing Guidelines v2.1"
 based_on_date: "Ministry of Finance, 25 November 2026"
 based_on_url: "https://mof.gov.ae/einvoicing/"
 reviewed: 2026-12-07
+last_modified_at: 2026-12-07T12:00:00+04:00
 image: /assets/images/e-invoicing/ei-golive-cover.png
 tldr: "UAE businesses with revenue of AED 50 million or more must be live on e-invoicing by 1 January 2027, through an Accredited Service Provider (ASP) they should already have appointed. With six weeks left, work through it a week at a time: confirm scope and the ASP, fix invoice data, test end to end, set controls for the 14-business-day rule and rejections, get the receiving side and archive ready, then cut over. Not being live counts as failing to implement: AED 5,000, then AED 5,000 a month, capped at AED 50,000 in 12 months."
 faq:

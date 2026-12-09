@@ -8,6 +8,7 @@ based_on: "MoF Considerations for Selecting an Accredited Service Provider"
 based_on_date: "Ministry of Finance, February 2026"
 based_on_url: "https://mof.gov.ae/wp-content/uploads/2026/10/Considerations-for-selecting-an-Accredited-Service-Provider.pdf"
 reviewed: 2026-12-07
+last_modified_at: 2026-12-07T12:00:00+04:00
 image: /assets/images/e-invoicing/ei-asp-cover.png
 tldr: "A UAE business must appoint one accredited ASP for both sending and receiving e-invoices and onboard through EmaraTax. The Ministry of Finance says to check experience, the product, ERP integration, security and data location, support and uptime, and price. Contracts should also cover archive access and export, switching, rejection handling and data-change notices."
 faq:

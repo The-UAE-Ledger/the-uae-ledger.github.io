@@ -9,6 +9,7 @@ based_on: "Ministerial Decision No. 84 of 2025 on Audited Financial Statements"
 based_on_date: "applies to tax periods starting on or after 1 January 2025"
 based_on_url: "https://mof.gov.ae/wp-content/uploads/2025/04/Ministerial-Decision-No.-84-of-2025-on-Audited-Financial-Statements.pdf"
 reviewed: 2026-12-07
+last_modified_at: 2026-12-07T12:00:00+04:00
 image: /assets/images/tax-groups/tga-cover.png
 tldr: "Under Ministerial Decision No. 84 of 2025, every UAE Tax Group must prepare audited special purpose aggregated financial statements for tax periods starting on or after 1 January 2025, whatever its revenue. The AED 50 million threshold no longer applies to groups. The statements add up the members' standalone accounts and eliminate intra-group transactions, are audited under ISAs and go to the FTA with the Tax Return. A group of small companies that never needed a Corporate Tax audit can need one once it groups."
 faq:

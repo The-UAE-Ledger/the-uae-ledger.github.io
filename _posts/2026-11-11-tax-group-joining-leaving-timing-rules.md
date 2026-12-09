@@ -8,6 +8,7 @@ based_on: "FTA Corporate Tax Guide on Tax Groups (CTGTGR1)"
 based_on_date: "updated November 2026"
 based_on_url: "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx"
 reviewed: 2026-11-14
+last_modified_at: 2026-11-14T12:00:00+04:00
 image: /assets/images/tax-groups/tg-part-3-cover.png
 tldr: "A Tax Group member must meet every condition throughout the Tax Period. If it fails for even a few days it is out of the group from the start of that period, and the FTA must be notified within 20 business days. Applications to form, join or leave must be made before the end of the Tax Period they apply to."
 faq:

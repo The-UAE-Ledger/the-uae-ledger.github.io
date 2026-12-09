@@ -8,6 +8,7 @@ based_on: "FTA Corporate Tax Guide on Tax Groups (CTGTGR1)"
 based_on_date: "updated November 2026"
 based_on_url: "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx"
 reviewed: 2026-11-14
+last_modified_at: 2026-11-14T12:00:00+04:00
 image: /assets/images/tax-groups/tg-part-1-cover.png
 tldr: "A UAE Corporate Tax Group is two or more UAE resident companies the FTA treats as one Taxable Person: one return, losses offset automatically and intra-group transactions eliminated. In exchange the group gets one AED 375,000 0% band, Small Business Relief is tested on combined revenue, the Aggregated Financial Statements need a special purpose audit, and every member is jointly and severally liable for the group's tax."
 faq:

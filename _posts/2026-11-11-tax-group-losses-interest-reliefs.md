@@ -8,6 +8,7 @@ based_on: "FTA Corporate Tax Guide on Tax Groups (CTGTGR1)"
 based_on_date: "updated November 2026"
 based_on_url: "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx"
 reviewed: 2026-11-14
+last_modified_at: 2026-11-14T12:00:00+04:00
 image: /assets/images/tax-groups/tg-part-6-cover.png
 tldr: "In a UAE Tax Group, current-year losses, the AED 375,000 0% band, Small Business Relief and the interest limit apply to the group as a whole. A member's pre-Grouping losses are ring-fenced: they can only be used against income attributed to that member, within the 75% cap, and they are forfeited if the group has room to use them but doesn't attribute the income."
 faq:

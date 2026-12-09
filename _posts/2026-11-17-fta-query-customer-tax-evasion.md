@@ -6,6 +6,7 @@ topic: "Audit"
 description: "If the FTA investigates one of your customers, it can ask you for the detail behind your VAT returns. Why it happens, the records to keep for every sale, and how to respond."
 meta_description: "If the FTA investigates one of your customers, it can ask for the detail behind your VAT returns. The records to keep and how to respond."
 reviewed: 2026-12-08
+last_modified_at: 2026-12-08T12:00:00+04:00
 image: /assets/og-default.png
 redirect_from:
   - /guides/vat-returns-checked-by-fta-and-banks/

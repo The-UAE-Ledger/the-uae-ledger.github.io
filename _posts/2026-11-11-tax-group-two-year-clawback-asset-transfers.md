@@ -8,6 +8,7 @@ based_on: "FTA Corporate Tax Guide on Tax Groups (CTGTGR1)"
 based_on_date: "updated November 2026"
 based_on_url: "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx"
 reviewed: 2026-11-14
+last_modified_at: 2026-11-14T12:00:00+04:00
 image: /assets/images/tax-groups/tg-part-5-cover.png
 tldr: "Moving an asset between Tax Group members has no tax effect, but if the transferor or transferee leaves the group within 2 years, the eliminated gain or loss is brought back into tax at market value at the date of transfer. There is no clawback where Qualifying Group Relief, Business Restructuring Relief or the Participation Exemption would have applied on their own terms."
 faq:

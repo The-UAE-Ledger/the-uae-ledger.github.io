@@ -9,6 +9,7 @@ based_on: "UAE Electronic Invoicing Guidelines v2.1"
 based_on_date: "Ministry of Finance, 25 November 2026"
 based_on_url: "https://mof.gov.ae/einvoicing/"
 reviewed: 2026-12-07
+last_modified_at: 2026-12-07T12:00:00+04:00
 image: /assets/images/e-invoicing/ei-flow-cover.png
 tldr: "A UAE e-invoice travels as PINT-AE XML through five corners: you send data to your Accredited Service Provider, which validates it and sends it over Peppol to your customer's ASP while reporting the tax data to the FTA. A PDF is no longer the invoice. The supplier stays responsible for every value, and e-invoices must be issued within 14 business days."
 faq:

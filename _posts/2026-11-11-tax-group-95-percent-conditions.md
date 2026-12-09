@@ -8,6 +8,7 @@ based_on: "FTA Corporate Tax Guide on Tax Groups (CTGTGR1)"
 based_on_date: "updated November 2026"
 based_on_url: "https://tax.gov.ae/en/taxes/corporate.tax/corporate.tax.guides.references.aspx"
 reviewed: 2026-11-14
+last_modified_at: 2026-11-14T12:00:00+04:00
 image: /assets/images/tax-groups/tg-part-2-cover.png
 tldr: "To form a UAE Tax Group, the Parent and every Subsidiary must be UAE resident juridical persons, not Exempt Persons or Qualifying Free Zone Persons, on the same Financial Year and accounting standards, with the Parent holding at least 95% of share capital, voting rights, and profits and net assets, continuously for the whole Tax Period. The 95% is measured by legal title and nominal value, multiplied down chains of group members."
 faq:

@@ -9,6 +9,7 @@ based_on: "UAE Electronic Invoicing Guidelines and MoF e-invoicing FAQ"
 based_on_date: "Ministry of Finance, 2026"
 based_on_url: "https://mof.gov.ae/einvoicing/"
 reviewed: 2026-12-07
+last_modified_at: 2026-12-07T12:00:00+04:00
 image: /assets/images/e-invoicing/vg-cover.png
 tldr: "Every member of a UAE VAT Group is onboarded for e-invoicing separately. On the invoice, the VAT Group's TRN is used. To identify the company on the Peppol network, each member uses its own TIN, which is the first 10 digits of its own TRN, never the representative member's. Each member gets its own Peppol ID (0235 followed by its TIN) through an Accredited Service Provider. In TallyPrime, open each member's own company data and register it with the group TRN and that member's TIN."
 faq:

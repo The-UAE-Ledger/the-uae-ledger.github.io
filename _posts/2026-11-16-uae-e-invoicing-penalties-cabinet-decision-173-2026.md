@@ -8,6 +8,7 @@ based_on: "Cabinet Decision No. 173 of 2026"
 based_on_date: "announced 30 October 2026"
 based_on_url: "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-173-of-2026-On-the-Violations-and-Administrative-Penalties-Resulting-from-Violation-of-the-Legislation-Regulating-the-Electronic-Invoicing-System_En.pdf"
 reviewed: 2026-12-07
+last_modified_at: 2026-12-07T12:00:00+04:00
 image: /assets/images/e-invoicing/ei-pen-cover.png
 tldr: "Cabinet Decision No. 173 of 2026 replaces the UAE e-invoicing penalties: AED 5,000 then AED 5,000 a month for failing to implement (including not appointing an ASP), capped at AED 50,000 in 12 months; AED 100 per e-invoice or credit note not issued, capped at AED 5,000 a month; and AED 250 a day for not telling your ASP about data changes, capped at AED 5,000 a month."
 faq:
