@@ -6,7 +6,8 @@ topic: "VAT"
 description: "Four transaction red flags that can cost you input VAT under FTA Decision No. 13 of 2026: payment, price, licence scope and goods origin (FTA Examples 4 to 7)."
 based_on: "FTA Decision No. 13 of 2026"
 based_on_date: "issued 22 July 2026, in force 1 October 2026"
-reviewed: 2026-11-14
+reviewed: 2026-12-09
+last_modified_at: 2026-12-09T21:30:00+04:00
 image: /assets/images/fta-decision-13/part-4-cover.png
 tldr: "Article 4 of FTA Decision No. 13 of 2026 requires checks on the supply itself: a genuine commercial reason, electronic payment to the supplier, a price not unjustifiably far from market, goods or services within the supplier's licence, evidence of goods origin, and a reason for any intermediary. Payments to third parties or foreign accounts, or prices far below market, need a written reason before you pay."
 faq:
@@ -43,7 +44,7 @@ A bakery orders furniture worth **AED 60,000 (including VAT)** from one manufact
 The payment rules in plain terms:
 
 - **Pay electronically.** This is the expected default.
-- **Cash only with a reason:** documented, easy to verify, and within limits still to be set by a Minister of Finance decision. Those limits haven't been published yet.
+- **Cash only with a reason:** documented, easy to verify, and within the limits now set by Ministerial Decision No. 256 of 2026. From 1 January 2027, there's no input VAT on a cash-paid supply over AED 100,000, or once your cash supplies pass AED 1 million in 12 months. See [the cash payment limit]({% post_url 2026-12-09-uae-cash-payment-input-vat-limit-ministerial-decision-256-2026 %}).
 - **Third parties or foreign accounts** need a reasonable commercial explanation that fits the evidence you hold.
 
 **Accounts payable is your last line of defence.** A change of payee, a foreign account or a split invoice should trigger a documented query *before* payment, not after.
