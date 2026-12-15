@@ -1,6 +1,6 @@
 ---
 title: "Transferring Part of Your Business for Shares: How to Do It With No VAT and No Corporate Tax"
-date: 2026-12-15 16:05:00 +0400
+date: 2026-12-15 15:55:00 +0400
 seo_title: "UAE Business Transfer for Shares: TOGC + Restructuring Relief"
 topic: "Corporate Tax"
 description: "Moving a division, branch or plant to another company in exchange for its shares can be free of both VAT and Corporate Tax. The conditions for a transfer of a going concern and Business Restructuring Relief, the 2-year clawback, and a worked example."
