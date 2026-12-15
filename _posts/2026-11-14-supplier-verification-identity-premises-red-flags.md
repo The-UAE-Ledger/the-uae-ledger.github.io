@@ -7,6 +7,7 @@ description: "The supplier checks under FTA Decision No. 13 of 2026: identity, p
 based_on: "FTA Decision No. 13 of 2026"
 based_on_date: "issued 22 July 2026, in force 1 October 2026"
 reviewed: 2026-11-14
+last_modified_at: 2026-12-15T08:30:00+04:00
 image: /assets/images/fta-decision-13/part-2-cover.png
 tldr: "Under Article 3 of FTA Decision No. 13 of 2026, a UAE business should verify each supplier's identity (ID for individuals, registry or licence plus the authorised person's ID for companies), confirm a real place of business that fits the activity, and check three red flags: more than two address changes or more than two key staff changes in 12 months, or a deal disproportionate to the supplier's size."
 faq:
@@ -94,5 +95,6 @@ For every new supplier, before the first VAT-able supply:
 - Address changes in last 12 months: ___ (flag if more than 2)
 - Key staff changes in last 12 months: ___ (flag if more than 2)
 - Deal size vs supplier size and track record: proportionate? If not, explanation attached
+- Payment by bank transfer, card or cheque from your own account, not cash. From 1 January 2027, a cash-paid supply over AED 100,000, or cash purchases over AED 1 million in 12 months, loses the input VAT: see [the cash payment limit]({% post_url 2026-12-09-uae-cash-payment-input-vat-limit-ministerial-decision-256-2026 %})
 
 **[Next, Part 3]({% post_url 2026-11-14-input-vat-verification-spend-thresholds %}):** how much of this you need depends on how much you spend. AED 10,000, 100,000 and 375,000 are the three numbers that set the depth of your checks.
