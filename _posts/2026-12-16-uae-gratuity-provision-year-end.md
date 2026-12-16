@@ -9,6 +9,7 @@ based_on: "Article 51, Federal Decree-Law No. 33 of 2021 on the Regulation of La
 based_on_date: "with Cabinet Resolution No. 96 of 2023 (alternative savings scheme) and FTA guide CTGDTI1"
 based_on_url: "https://uaelegislation.gov.ae/en/legislations/1541/download"
 reviewed: 2026-12-16
+last_modified_at: 2026-12-16T13:30:00+04:00
 tldr: "The year-end gratuity provision is what you would owe every employee if they all left on the balance sheet date. For each person: last basic salary ÷ 30 = daily wage; 21 days' wage for each of the first 5 years of service and 30 days' for each year after that, pro-rated for part years; unpaid leave doesn't count as service; the total is capped at two years' basic salary. Add up the team, compare with last year's provision, and the difference plus any gratuity paid during the year is this year's charge. Basic salary only, never allowances."
 faq:
   - q: "How do you calculate the gratuity provision at year end in the UAE?"
@@ -26,7 +27,7 @@ Every December the same line in the trial balance gets a quick top-up: **provisi
 
 The rules are simple enough to get right the first time. Here is how to build the provision for the whole team, with a worked example and the journal entries.
 
-You can run the numbers for your own staff list in the [gratuity calculator](/gratuity/) (use the "Year-end provision" tab).
+You can run the numbers for your own staff list in the [gratuity calculator](/gratuity/) (use the "Year-end provision" tab), or download the free [Gratuity Provision Template](/gratuity-template/) for Excel, which also builds the movement and journal entries.
 
 ### 1. What the provision is
 
