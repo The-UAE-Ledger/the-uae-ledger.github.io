@@ -1,5 +1,5 @@
 {% assign sub = site.data.author.substack %}<aside class="subin" aria-label="Get new guides by email">
-  <div class="subin-t"><strong>{{ include.title | default: "Get the next guide by email" }}</strong><span>One short email when the FTA or Ministry of Finance changes something. Subscribers also get the free Year-End Close Workbook and Supplier Verification Policy.</span></div>
+  <div class="subin-t"><strong>{{ include.title | default: "Get the next guide by email" }}</strong><span>One short email when the FTA or Ministry of Finance changes something. Subscribers also get every free template: the Cash Payment Tracker, Gratuity Provision Template, Year-End Close Workbook and Supplier Verification Policy.</span></div>
   <form class="subin-f" action="{{ sub }}/api/v1/free?nojs=true" method="post" target="_blank" rel="noopener">
     <label class="sr" for="subin-{{ include.id }}">Email address</label>
     <input id="subin-{{ include.id }}" type="email" name="email" placeholder="you@company.com" required autocomplete="email">
