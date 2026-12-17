@@ -9,6 +9,7 @@ based_on: "Ministerial Decision No. 256 of 2026"
 based_on_date: "Ministry of Finance, issued 25 November 2026, applies to supplies from 1 January 2027"
 based_on_url: "https://mof.gov.ae/wp-content/uploads/2026/12/Ministerial-Decision-No.-256-of-2026-On-the-Financial-Threshold-and-Controls-Relating-to-Disallowance-of-Input-Tax-Recovery-Where-the-Consideration-is-Paid-or-Intended-to-be-Paid-in-Cash-en.pdf"
 reviewed: 2026-12-09
+last_modified_at: 2026-12-17T08:40:00+04:00
 image: /assets/images/cash-payments/cash-cover.png
 tldr: "For supplies dated on or after 1 January 2027, you can't recover input VAT on a supply paid, or meant to be paid, in cash where it is over AED 100,000. There is a second limit of AED 1,000,000 for all your cash-paid supplies in any 12 consecutive months. Cash means notes and coins and any payment that can't be traced through a licensed financial institution. Splitting supplies, invoices or payments to stay under the limits isn't allowed, and you must be able to prove how you paid."
 faq:
@@ -84,7 +85,7 @@ A trading company pays several wholesalers in cash, **AED 90,000 a month in tota
 
 In December the 12-month total crosses AED 1,000,000. The limit is for **all** cash supplies, not per supplier, so it doesn't matter that the AED 90,000 was spread across five wholesalers.
 
-The decision doesn't say exactly which supplies lose recovery once you cross AED 1 million. Our reading is that it's at least the supplies that take you over the limit, and every cash supply after that until the rolling total falls back below AED 1 million. The practical answer is the same either way: **track the rolling 12-month total and stop paying cash well before it reaches AED 1 million.**
+The decision doesn't say exactly which supplies lose recovery once you cross AED 1 million. Our reading is that it's at least the supplies that take you over the limit, and every cash supply after that until the rolling total falls back below AED 1 million. The practical answer is the same either way: **track the rolling 12-month total and stop paying cash well before it reaches AED 1 million.** The free [Cash Payment Tracker](/cash-tracker/) keeps that total for you.
 
 Because the decision only applies to supplies dated from 1 January 2027, the earliest the rolling 12 months can start counting is January 2027.
 
@@ -120,7 +121,7 @@ Article 4(3): the taxable person must provide **evidence of the payment method w
 1. **List every supplier you paid in cash in 2026**, with totals. This shows how close you'd get to AED 1 million.
 2. **Add a payment-method field** to your purchase records or accounting system: transfer, card, cheque or cash.
 3. **Ban cash for any single purchase near AED 100,000**, and require approval for cash payments above a lower internal limit.
-4. **Run a rolling 12-month cash total** each month, across all suppliers.
+4. **Run a rolling 12-month cash total** each month, across all suppliers. Our free [Cash Payment Tracker](/cash-tracker/) for Excel does this for you, flags split orders and shows the VAT at risk.
 5. **Move cash-only suppliers to bank transfer**, or plan to lose the VAT on them.
 6. **File the bank evidence with the invoice** for every payment, so you can answer an FTA request quickly.
 7. **Check your VAT return process**: input VAT on a blocked cash purchase shouldn't be claimed. If it is claimed by mistake, it's an error to correct; see [voluntary disclosure]({% post_url 2026-12-04-uae-voluntary-disclosure-when-required-penalties %}).
