@@ -1,6 +1,6 @@
 ---
 title: "One Company, Two FTA Profiles: Which TIN Goes on Your E-Invoices?"
-date: 2026-12-19 11:40:00 +0400
+date: 2026-12-19 11:20:00 +0400
 seo_title: "UAE E-Invoicing TIN With Separate VAT and Corporate Tax Profiles"
 topic: "E-Invoicing"
 description: "Some UAE companies have one EmaraTax profile for VAT and another for Corporate Tax, each showing a different TIN. What the Ministry of Finance guidelines say, what is certain, and what to do before you onboard with an ASP."
