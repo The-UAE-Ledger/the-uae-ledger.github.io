@@ -1,7 +1,7 @@
 ---
 date: 2026-11-14 08:02:00 +0400
 title: "Who Are You Actually Buying From? The Supplier Checks the FTA Now Expects"
-seo_title: "Supplier Verification for Input VAT: FTA Examples 1 to 3"
+seo_title: "Know Your Supplier (UAE): The Checks FTA Decision No. 13 Expects"
 topic: "VAT"
 description: "The supplier checks under FTA Decision No. 13 of 2026: identity, place of business and three red flags, explained through FTA Examples 1, 2 and 3."
 based_on: "FTA Decision No. 13 of 2026"
