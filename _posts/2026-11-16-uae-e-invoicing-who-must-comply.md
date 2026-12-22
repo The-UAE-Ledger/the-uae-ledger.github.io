@@ -28,7 +28,7 @@ Short answer: if you do business in the UAE, assume you're in scope until you fi
 
 ![What is in and out of scope for UAE e-invoicing](/assets/images/e-invoicing/ei-scope-who.webp){: width="1600" height="900" loading="lazy" decoding="async"}
 
-E-invoicing applies to any person doing **business** in the UAE, **regardless of VAT registration**. That's the point most people miss. A business below the VAT threshold, or one making only exempt supplies, still has to issue e-invoices for its business-to-business sales.
+E-invoicing applies to any person doing **business** in the UAE, **regardless of VAT registration**. That's the point most people miss. A business below the VAT threshold, or one making only exempt supplies, still has to issue e-invoices for its business-to-business sales. The one exception, from [Ministerial Decision No. 269 of 2026](/guides/uae-e-invoicing-ministerial-decision-269-2026/): an individual (a natural person) who is not a VAT Taxable Person is excluded. Companies below the threshold are still in scope.
 
 A few cases the guidelines settle:
 
