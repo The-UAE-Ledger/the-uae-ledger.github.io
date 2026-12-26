@@ -8,7 +8,8 @@ meta_description: "Separate EmaraTax profiles for VAT and Corporate Tax can give
 based_on: "UAE Electronic Invoicing Guidelines v2.1, section 18.1"
 based_on_date: "Ministry of Finance, 25 November 2026"
 based_on_url: "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf"
-reviewed: 2026-12-19
+reviewed: 2026-12-26
+last_modified_at: 2026-12-26T10:55:00+04:00
 tldr: "Your e-invoicing identity is your TIN: the first 10 digits of your TRN. A company with one EmaraTax profile has one TIN. A company with a separate profile for VAT and another for Corporate Tax can show two different TINs, and the official guidelines do not say which one to use. Section 18.1.2 of the Ministry of Finance guidelines sends you to the FTA's paid clarification service or a tax adviser. Check your profiles now, don't pick a TIN yourself, don't onboard both, and apply for the clarification early: the FTA can take up to 60 business days to answer."
 faq:
   - q: "What is my TIN for UAE e-invoicing?"
@@ -50,7 +51,7 @@ Section 18.1.1 of the same guidelines settles the invoice fields, and these don'
 
 What stays open is the **TIN behind your Peppol participant identifier**, the address other businesses' systems send your invoices to. That is set once, when you onboard with your Accredited Service Provider (ASP), and changing it later means changing your network identity.
 
-If you are in a VAT group, there is a separate rule: each member uses **its own** TIN, never the representative member's. See [VAT Group members and e-invoicing](/guides/uae-e-invoicing-vat-group-trn-tin-onboarding/).
+If you are in a VAT group, there is a separate rule: each member uses **its own** TIN, never the representative member's. The FTA's [TIN search page](https://tax.gov.ae/en/tin.verification.by.name.aspx) now states that the Tax Group TIN cannot be used for e-invoicing. See [VAT Group members and e-invoicing](/guides/uae-e-invoicing-vat-group-trn-tin-onboarding/).
 
 ### Why the timing matters
 
@@ -65,7 +66,7 @@ Sixty business days from late December runs to roughly mid-March 2027, close to 
 3. **If they differ, don't choose one yourself.** The guidelines give no basis for picking either. Don't onboard both TINs either: each one would create a separate Peppol participant identifier for the same company.
 4. **Tell your ASP before onboarding.** Explain that you have two TINs and that a clarification is pending.
 5. **Apply for the clarification early.** Include both TRNs, the trade licence, which registrations sit on which profile, and how the second profile was created.
-6. **Check your customers too.** If a customer has the same problem, you won't know which TIN to put in its buyer fields. Ask which TIN it has onboarded with.
+6. **Check your customers too.** If a customer has the same problem, you won't know which TIN to put in its buyer fields. Ask which TIN it has onboarded with. The FTA's TIN search by legal name, on tax.gov.ae, will show you the TIN on record.
 7. **Prevent it next time.** When registering a company for another tax type, select its existing taxable person profile in EmaraTax rather than creating a new one.
 
 ### Checklist

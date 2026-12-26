@@ -8,8 +8,8 @@ meta_description: "UAE e-invoicing for VAT Groups: the group TRN goes on the inv
 based_on: "UAE Electronic Invoicing Guidelines and MoF e-invoicing FAQ"
 based_on_date: "Ministry of Finance, 2026"
 based_on_url: "https://mof.gov.ae/einvoicing/"
-reviewed: 2026-12-07
-last_modified_at: 2026-12-07T12:00:00+04:00
+reviewed: 2026-12-26
+last_modified_at: 2026-12-26T10:55:00+04:00
 image: /assets/images/e-invoicing/vg-cover.png
 tldr: "Every member of a UAE VAT Group is onboarded for e-invoicing separately. On the invoice, the VAT Group's TRN is used. To identify the company on the Peppol network, each member uses its own TIN, which is the first 10 digits of its own TRN, never the representative member's. Each member gets its own Peppol ID (0235 followed by its TIN) through an Accredited Service Provider. In TallyPrime, open each member's own company data and register it with the group TRN and that member's TIN."
 faq:
@@ -21,6 +21,10 @@ faq:
     a: "Yes. Each member must have its own endpoint through a UAE Accredited Service Provider. The Peppol participant ID is 0235 followed by the member's 10-digit TIN."
   - q: "Do all VAT Group members have to use the same ASP?"
     a: "No. Each member onboards separately and may choose a different Accredited Service Provider, although many groups use one provider for all members."
+  - q: "Can a VAT Group use its group TIN for e-invoicing?"
+    a: "No. The FTA states on its TIN search page that the Tax Group TIN cannot be used for e-invoicing purposes, and that each member of the Tax Group must comply with the e-invoicing requirements independently, using its own individual TIN."
+  - q: "How do I find a customer's or supplier's TIN?"
+    a: "The FTA website now has a TIN search by legal name, alongside TRN and TIN verification. Enter the company's legal name and the security code. For a company in a VAT Group, you need the member's own TIN, not the group's."
   - q: "Where can I find a member's TIN if its individual registration is suspended?"
     a: "TallyHelp notes that the FTA may suspend a member's individual registration under a Group VAT registration. Log in to the group account on EmaraTax, select the member from the Taxable Persons Details list and view its TIN there."
 ---
@@ -34,6 +38,8 @@ Onboarding a single company for e-invoicing is simple: one TRN, one TIN, one Pep
 The Ministry of Finance's FAQ says each VAT Group member should have an endpoint through a UAE Accredited Service Provider (ASP). When an invoice is issued, the group's TRN is provided, but the endpoint details must belong to the specific member carrying out the transaction.
 
 The UAE Electronic Invoicing Guidelines add the second half: even if you are part of a Tax Group, **your TIN is the first 10 digits of your own TRN**, not the first 10 digits of the representative member's TRN.
+
+**The FTA now says it on its own website too.** Its [TIN search by legal name](https://tax.gov.ae/en/tin.verification.by.name.aspx) page states that the **Tax Group TIN cannot be used for e-invoicing purposes**, and that each member of the Tax Group must comply with the e-invoicing requirements independently, using **its own individual TIN**.
 
 ### What do you enter for each VAT Group member?
 
@@ -67,6 +73,12 @@ Repeat this for Member B, Member C and every other member, each with **its own**
 The TRN tells the FTA who accounts for the VAT. The TIN tells the network **which company** sent or received the invoice. If every member used the representative's TIN, every invoice would appear to come from one company and route to one inbox. Customers sending invoices to Member B would reach the representative instead, and nothing would match.
 
 It also affects your **customers' and suppliers' master data**. When you buy from a company that is in a VAT Group, its invoices carry the group TRN, but its Peppol ID uses its own TIN. Ask each such supplier and customer for the **member-level TIN**, not just the TRN on their invoice.
+
+### How do you find a customer's or supplier's TIN?
+
+The FTA's **TRN/TIN verification** tool on tax.gov.ae now has three options: verify a **TRN**, verify a **TIN**, or search for a **TIN by legal name**. The search by name needs the company's legal name and the security code shown on the page.
+
+Use it to fill the gaps in your customer and supplier masters before go-live. For a company in a VAT Group, the result you want is the **member's own TIN**. The FTA's own note on that page says the group's TIN cannot be used.
 
 ### How do you onboard each VAT Group member?
 
@@ -106,7 +118,7 @@ Tally confirms registration has to be completed **separately for each TIN**. Onc
 2. Confirm which member is the representative.
 3. Onboard each member separately with its ASP.
 4. Record each member's Peppol ID (0235 + its TIN) in your ERP.
-5. Update customer and supplier masters with **member-level** TINs, not group TRNs.
+5. Update customer and supplier masters with **member-level** TINs, not group TRNs. Use the FTA's TIN search by legal name for any you are missing.
 6. Test one invoice per member before go-live.
 
-**Sources:** [Ministry of Finance, UAE e-invoicing FAQ](https://mof.gov.ae/?p=29493); [Ministry of Finance, UAE Electronic Invoicing Guidelines v2.1](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf) (25 November 2026); [Ministry of Finance, Electronic Invoice Mandatory Field Requirements v1.1](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoice-Mandatory-Field-Requirements.pdf) (28 October 2026); [TallyHelp, Register for UAE e-Invoicing](https://help.tallysolutions.com/register-for-uae-e-invoicing/); [TallyHelp, UAE e-Invoicing FAQ](https://help.tallysolutions.com/?p=191362).
+**Sources:** [Federal Tax Authority, TIN search by legal name](https://tax.gov.ae/en/tin.verification.by.name.aspx) (Tax Group TIN note, checked 26 December 2026); [Ministry of Finance, UAE e-invoicing FAQ](https://mof.gov.ae/?p=29493); [Ministry of Finance, UAE Electronic Invoicing Guidelines v2.1](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf) (25 November 2026); [Ministry of Finance, Electronic Invoice Mandatory Field Requirements v1.1](https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoice-Mandatory-Field-Requirements.pdf) (28 October 2026); [TallyHelp, Register for UAE e-Invoicing](https://help.tallysolutions.com/register-for-uae-e-invoicing/); [TallyHelp, UAE e-Invoicing FAQ](https://help.tallysolutions.com/?p=191362).

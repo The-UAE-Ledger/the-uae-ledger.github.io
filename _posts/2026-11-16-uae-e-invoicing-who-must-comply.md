@@ -8,7 +8,7 @@ based_on: "UAE Electronic Invoicing Guidelines v2.1"
 based_on_date: "Ministry of Finance, 25 November 2026"
 based_on_url: "https://mof.gov.ae/einvoicing/"
 reviewed: 2026-12-07
-last_modified_at: 2026-12-07T12:00:00+04:00
+last_modified_at: 2026-12-26T10:55:00+04:00
 image: /assets/images/e-invoicing/ei-scope-cover.png
 tldr: "UAE e-invoicing applies to every business doing B2B or B2G business in the UAE, whether or not it is VAT-registered, including free zone businesses. Businesses with revenue of AED 50 million or more had to appoint an ASP by 30 October 2026 and go live by 1 January 2027; smaller businesses appoint by 31 March 2027 and go live by 1 July 2027. Sales to consumers are excluded."
 faq:
@@ -45,7 +45,7 @@ A few cases the guidelines settle:
 - **International air cargo** with an airway bill, for 24 months.
 - **Exempt and zero-rated financial services** under Article 42 of the VAT Executive Regulation. Standard-rated financial services to UAE customers stay in scope.
 - **Imports** of goods and services.
-- **Transactions within the same VAT Tax Group**, until 31 December 2028. This is the [Ministerial Decision No. 197 exclusion]({% post_url 2026-11-16-uae-e-invoicing-ministerial-decision-197-2026 %}), and it covers VAT groups only, not Corporate Tax groups.
+- **Transactions within the same VAT Tax Group**, until 31 December 2028. This is the [Ministerial Decision No. 197 exclusion]({% post_url 2026-11-16-uae-e-invoicing-ministerial-decision-197-2026 %}), and it covers VAT groups only, not Corporate Tax groups. For invoices outside the group, each member uses its own TIN: the FTA states that the Tax Group TIN cannot be used for e-invoicing.
 
 One trap: the FTA's existing administrative exceptions for tax invoices (for example, approvals to issue simplified invoices) **don't carry over** to e-invoices.
 
