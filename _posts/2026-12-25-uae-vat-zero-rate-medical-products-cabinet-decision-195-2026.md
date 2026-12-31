@@ -7,8 +7,9 @@ description: "Cabinet Decision No. 195 of 2026 replaces Cabinet Decision No. 56 
 meta_description: "Cabinet Decision 195 of 2026: UAE medical products are zero-rated with an EDE import permit or approval, from 1 October 2026. Cosmetics and supplements stay at 5%."
 based_on: "Cabinet Decision No. 195 of 2026 on the Medical Products Subject to Value Added Tax at Zero Rate"
 based_on_date: "Ministry of Finance, announced 25 December 2026"
-based_on_url: "https://mof.gov.ae/en/news/uae-updates-scope-of-zero-rated-vat-treatment-for-medical-products/"
-reviewed: 2026-12-25
+based_on_url: "https://tax.gov.ae//Datafolder/Files/Legislation/2026/Cabinet%20Decision%20No.%20195%20of%202026%20on%20Medical%20Products.pdf"
+reviewed: 2026-12-31
+last_modified_at: 2026-12-31T09:30:00+04:00
 tldr: "Cabinet Decision No. 195 of 2026 sets out which medical products are zero-rated for UAE VAT. A supply or import of a Medical Product is zero-rated if it has an import permit or one of four approvals from the Emirates Drug Establishment: Marketing Approval, Conditional Marketing Approval, Emergency Use Approval or Exclusive Marketing Approval. Cosmetics, nutritional supplements and other products with no medical effect on human health are not zero-rated. The decision repeals Cabinet Decision No. 56 of 2017. It was issued on 11 December 2026, announced on 25 December 2026, and applies from 1 October 2026."
 faq:
   - q: "What is Cabinet Decision No. 195 of 2026?"
@@ -98,7 +99,7 @@ A wrong code in the master data repeats on every invoice from day one.
 ### Sources
 
 - Ministry of Finance: [UAE Updates Scope of Zero-Rated VAT Treatment for Medical Products](https://mof.gov.ae/en/news/uae-updates-scope-of-zero-rated-vat-treatment-for-medical-products/), 25 December 2026
-- Cabinet Decision No. 195 of 2026 on the Medical Products Subject to Value Added Tax at Zero Rate, issued 11 December 2026, Articles 1 to 5
+- [Cabinet Decision No. 195 of 2026 on the Medical Products Subject to Value Added Tax at Zero Rate](https://tax.gov.ae//Datafolder/Files/Legislation/2026/Cabinet%20Decision%20No.%20195%20of%202026%20on%20Medical%20Products.pdf), issued 11 December 2026, Articles 1 to 5
 - [Cabinet Decision No. 149 of 2026](https://mof.gov.ae/wp-content/uploads/2026/09/Cabinet-Decision-No.-149-of-2026-Amending-Certain-Provisions-of-The-Executive-Regulation-of-VAT-EN.pdf) amending the VAT Executive Regulation, Article 41(4)
 - [Cabinet Decision No. 56 of 2017](https://tax.gov.ae/DataFolder/Files/Legislation/04-Cabinet-Decision-No-56-of-2017-on-Medications-and-Medical-Equipment.pdf) on Medications and Medical Equipment Subject to Tax at Zero Rate (repealed)
 - [Federal Decree-Law No. 38 of 2024](https://uaelegislation.gov.ae/en/legislations/2751/download) on Medical Products, the Pharmacy Profession and Pharmaceutical Establishments
